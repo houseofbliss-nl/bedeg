@@ -24,7 +24,7 @@ export function Hero() {
           href={telegramUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 bg-black text-white font-semibold rounded-none px-8 py-4 hover:opacity-90 transition-opacity text-sm md:text-base"
+          className="inline-flex items-center gap-2 bg-[#FFC72C] text-[#0B0B0F] font-semibold rounded-none px-8 py-4 hover:opacity-90 transition-opacity text-sm md:text-base"
         >
           <Send className="h-4 w-4" strokeWidth={2} />
           Contact us on Telegram

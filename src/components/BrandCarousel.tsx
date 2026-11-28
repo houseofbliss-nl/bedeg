@@ -20,13 +20,13 @@ export function BrandCarousel() {
   return (
     <section className="space-y-4">
       <div className="flex items-center justify-between px-4 md:px-6">
-        <h2 className="text-xl md:text-2xl font-bold text-black">Top Brands</h2>
+        <h2 className="text-xl md:text-2xl font-bold text-[#F4F4F5]">Top Brands</h2>
         <div className="hidden md:flex items-center gap-2">
           <button
             type="button"
             onClick={() => scrollBy(-300)}
             aria-label="Scroll left"
-            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#F5F5F7]"
+            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#2A2A33]"
           >
             <ArrowLeft className="h-4 w-4" />
           </button>
@@ -34,7 +34,7 @@ export function BrandCarousel() {
             type="button"
             onClick={() => scrollBy(300)}
             aria-label="Scroll right"
-            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#F5F5F7]"
+            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#2A2A33]"
           >
             <ArrowRight className="h-4 w-4" />
           </button>

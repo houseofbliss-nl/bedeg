@@ -32,7 +32,7 @@ function ProductPage() {
     };
   }, [product]);
 
-  if (loading) return <div className="p-8 text-center text-[#6E6E73]">Loading…</div>;
+  if (loading) return <div className="p-8 text-center text-[#9CA3AF]">Loading…</div>;
   if (!product) throw notFound();
 
   return (

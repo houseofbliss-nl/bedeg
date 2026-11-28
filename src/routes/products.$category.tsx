@@ -182,9 +182,9 @@ function CategoryPage() {
     <div className="py-6 space-y-5 max-w-7xl mx-auto">
       <div className="px-4 md:px-6 space-y-2">
         <Breadcrumb category={cat} sub={sub} subsub={subsub} />
-        <h1 className="text-[28px] md:text-4xl font-extrabold capitalize text-black">{title}</h1>
+        <h1 className="text-[28px] md:text-4xl font-extrabold capitalize text-[#F4F4F5]">{title}</h1>
         {leaf && (
-          <p className="text-sm text-[#6E6E73]">
+          <p className="text-sm text-[#9CA3AF]">
             Showing {(safePage - 1) * PRODUCTS_PER_PAGE + 1}–
             {Math.min(safePage * PRODUCTS_PER_PAGE, sortedFiltered.length)} of {sortedFiltered.length} products
           </p>
@@ -222,38 +222,38 @@ function CategoryPage() {
 
         <div className="flex-1 min-w-0 space-y-4">
           {leaf && (
-            <div className="hidden md:flex items-center justify-end px-4 py-3 border-b border-[#F0F0F0]">
+            <div className="hidden md:flex items-center justify-end px-4 py-3 border-b border-[#26262E]">
               <div className="relative">
                 <button
                   type="button"
                   onClick={(e) => { e.stopPropagation(); setSortDropdownOpen((v) => !v); }}
-                  className="flex items-center gap-2 text-[14px] font-medium text-black border border-[#E5E7EB] px-4 py-2 hover:bg-[#FAFAFA]"
+                  className="flex items-center gap-2 text-[14px] font-medium text-[#F4F4F5] border border-[#26262E] px-4 py-2 hover:bg-[#2A2A33]"
                 >
                   <ArrowUpDown className="h-4 w-4" />
                   Sort by: {SORT_OPTIONS.find((o) => o.key === sort)?.short ?? "Default"}
-                  <ChevronDown className="h-4 w-4 text-[#6E6E73]" />
+                  <ChevronDown className="h-4 w-4 text-[#9CA3AF]" />
                 </button>
                 {sortDropdownOpen && (
-                  <div className="absolute right-0 top-full mt-1 bg-white border border-[#E5E7EB] shadow-lg z-50 min-w-[200px]" onClick={(e) => e.stopPropagation()}>
+                  <div className="absolute right-0 top-full mt-1 bg-[#14141A] border border-[#26262E] shadow-lg z-50 min-w-[200px]" onClick={(e) => e.stopPropagation()}>
                     <button
                       type="button"
                       onClick={() => { setSortDropdownOpen(false); navTo({ brand, series, sort: undefined }); }}
-                      className="w-full flex items-center justify-between px-5 py-3 border-b border-[#F5F5F5] hover:bg-[#FAFAFA]"
+                      className="w-full flex items-center justify-between px-5 py-3 border-b border-[#F5F5F5] hover:bg-[#2A2A33]"
                     >
-                      <span className={`text-[14px] ${!sort ? "font-bold text-black" : "text-[#6E6E73]"}`}>Default</span>
-                      {!sort && <span className="text-[#7C3AED] text-[13px] font-semibold">✓</span>}
+                      <span className={`text-[14px] ${!sort ? "font-bold text-[#F4F4F5]" : "text-[#9CA3AF]"}`}>Default</span>
+                      {!sort && <span className="text-[#FFC72C] text-[13px] font-semibold">✓</span>}
                     </button>
                     {SORT_OPTIONS.map((o) => (
                       <button
                         key={o.key}
                         type="button"
                         onClick={() => { setSortDropdownOpen(false); navTo({ brand, series, sort: o.key }); }}
-                        className="w-full flex items-center justify-between px-5 py-3 border-b border-[#F5F5F5] hover:bg-[#FAFAFA]"
+                        className="w-full flex items-center justify-between px-5 py-3 border-b border-[#F5F5F5] hover:bg-[#2A2A33]"
                       >
-                        <span className={`text-[14px] ${sort === o.key ? "font-bold text-black" : "text-[#6E6E73]"}`}>
+                        <span className={`text-[14px] ${sort === o.key ? "font-bold text-[#F4F4F5]" : "text-[#9CA3AF]"}`}>
                           {o.label}
                         </span>
-                        {sort === o.key && <span className="text-[#7C3AED] text-[13px] font-semibold">✓</span>}
+                        {sort === o.key && <span className="text-[#FFC72C] text-[13px] font-semibold">✓</span>}
                       </button>
                     ))}
                   </div>
@@ -262,9 +262,9 @@ function CategoryPage() {
             </div>
           )}
           {loading ? (
-            <p className="px-4 text-[#6E6E73] text-sm">Loading…</p>
+            <p className="px-4 text-[#9CA3AF] text-sm">Loading…</p>
           ) : !leaf ? null : sortedFiltered.length === 0 ? (
-            <p className="px-4 text-[#6E6E73] text-sm">No products match.</p>
+            <p className="px-4 text-[#9CA3AF] text-sm">No products match.</p>
           ) : (
             <>
               <ProductGrid products={visibleProducts} onProductClick={handleProductClick} />
@@ -329,8 +329,8 @@ function MobileFilters({
     <div className="md:hidden px-4 space-y-2">
       {/* Filters label */}
       <div className="flex items-center gap-1.5">
-        <SlidersHorizontal className="h-3 w-3 text-[#9E9E9E]" />
-        <span className="text-[11px] font-semibold uppercase tracking-widest text-[#9E9E9E]">
+        <SlidersHorizontal className="h-3 w-3 text-[#71717A]" />
+        <span className="text-[11px] font-semibold uppercase tracking-widest text-[#71717A]">
           Filters
         </span>
       </div>
@@ -344,7 +344,7 @@ function MobileFilters({
             params={{ category }}
             search={{ sub, subsub, sort }}
             replace
-            className="shrink-0 inline-flex items-center gap-1.5 bg-[#F0EEFF] text-[#5B3DF5] border border-[#DDD6FF] px-3 py-2 text-[13px] font-semibold"
+            className="shrink-0 inline-flex items-center gap-1.5 bg-[#26200C] text-[#FFC72C] border border-[#3A3A44] px-3 py-2 text-[13px] font-semibold"
           >
             {brand}
             <X className="h-3.5 w-3.5" />
@@ -353,11 +353,11 @@ function MobileFilters({
           <button
             type="button"
             onClick={() => { setBrandSearch(""); setBrandOpen(true); }}
-            className="shrink-0 flex-1 inline-flex items-center justify-center gap-2 bg-white border border-[#E0E0E0] px-4 py-2.5 text-[13px] font-medium text-black"
+            className="shrink-0 flex-1 inline-flex items-center justify-center gap-2 bg-[#14141A] border border-[#26262E] px-4 py-2.5 text-[13px] font-medium text-[#F4F4F5]"
           >
-            <Tag className="h-3.5 w-3.5 text-[#6E6E73]" />
+            <Tag className="h-3.5 w-3.5 text-[#9CA3AF]" />
             Brand
-            <ChevronDown className="h-3.5 w-3.5 text-[#6E6E73] ml-auto" />
+            <ChevronDown className="h-3.5 w-3.5 text-[#9CA3AF] ml-auto" />
           </button>
         )}
 
@@ -369,7 +369,7 @@ function MobileFilters({
               params={{ category }}
               search={{ sub, subsub, brand, sort }}
               replace
-              className="shrink-0 inline-flex items-center gap-1.5 bg-[#F0EEFF] text-[#5B3DF5] border border-[#DDD6FF] px-3 py-2 text-[13px] font-semibold"
+              className="shrink-0 inline-flex items-center gap-1.5 bg-[#26200C] text-[#FFC72C] border border-[#3A3A44] px-3 py-2 text-[13px] font-semibold"
             >
               {series}
               <X className="h-3.5 w-3.5" />
@@ -378,10 +378,10 @@ function MobileFilters({
             <button
               type="button"
               onClick={() => setSeriesOpen(true)}
-              className="shrink-0 inline-flex items-center gap-2 bg-white border border-[#E0E0E0] px-4 py-2.5 text-[13px] font-medium text-black"
+              className="shrink-0 inline-flex items-center gap-2 bg-[#14141A] border border-[#26262E] px-4 py-2.5 text-[13px] font-medium text-[#F4F4F5]"
             >
               Series
-              <ChevronDown className="h-3.5 w-3.5 text-[#6E6E73]" />
+              <ChevronDown className="h-3.5 w-3.5 text-[#9CA3AF]" />
             </button>
           )
         )}
@@ -393,7 +393,7 @@ function MobileFilters({
             params={{ category }}
             search={{ sub, subsub, brand, series }}
             replace
-            className="shrink-0 inline-flex items-center gap-1.5 bg-[#F0EEFF] text-[#5B3DF5] border border-[#DDD6FF] px-3 py-2 text-[13px] font-semibold"
+            className="shrink-0 inline-flex items-center gap-1.5 bg-[#26200C] text-[#FFC72C] border border-[#3A3A44] px-3 py-2 text-[13px] font-semibold"
           >
             {activeSortLabel}
             <X className="h-3.5 w-3.5" />
@@ -402,11 +402,11 @@ function MobileFilters({
           <button
             type="button"
             onClick={() => setSortOpen(true)}
-            className="shrink-0 flex-1 inline-flex items-center justify-center gap-2 bg-white border border-[#E0E0E0] px-4 py-2.5 text-[13px] font-medium text-black"
+            className="shrink-0 flex-1 inline-flex items-center justify-center gap-2 bg-[#14141A] border border-[#26262E] px-4 py-2.5 text-[13px] font-medium text-[#F4F4F5]"
           >
-            <ArrowUpDown className="h-3.5 w-3.5 text-[#6E6E73]" />
+            <ArrowUpDown className="h-3.5 w-3.5 text-[#9CA3AF]" />
             Sort by
-            <ChevronDown className="h-3.5 w-3.5 text-[#6E6E73] ml-auto" />
+            <ChevronDown className="h-3.5 w-3.5 text-[#9CA3AF] ml-auto" />
           </button>
         )}
       </div>
@@ -418,7 +418,7 @@ function MobileFilters({
           params={{ category }}
           search={{ sub, subsub }}
           replace
-          className="inline-flex items-center gap-1 text-[12px] text-[#9E9E9E] underline underline-offset-2"
+          className="inline-flex items-center gap-1 text-[12px] text-[#71717A] underline underline-offset-2"
         >
           Clear all filters
         </Link>
@@ -428,23 +428,23 @@ function MobileFilters({
       <Sheet open={brandOpen} onOpenChange={setBrandOpen}>
         <SheetContent
           side="bottom"
-          className="h-[78vh] bg-white border-0 p-0 [&>button]:hidden flex flex-col"
+          className="h-[78vh] bg-[#14141A] border-0 p-0 [&>button]:hidden flex flex-col"
         >
-          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#F0F0F0] shrink-0">
-            <h2 className="text-[18px] font-bold text-black">Brands</h2>
+          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#26262E] shrink-0">
+            <h2 className="text-[18px] font-bold text-[#F4F4F5]">Brands</h2>
             <button type="button" onClick={() => setBrandOpen(false)} className="p-1">
-              <X className="h-5 w-5 text-[#6E6E73]" />
+              <X className="h-5 w-5 text-[#9CA3AF]" />
             </button>
           </div>
-          <div className="px-4 py-3 border-b border-[#F0F0F0] shrink-0">
-            <div className="flex items-center gap-2 border border-[#E0E0E0] px-3 py-2.5">
-              <Search className="h-4 w-4 text-[#9E9E9E] shrink-0" />
+          <div className="px-4 py-3 border-b border-[#26262E] shrink-0">
+            <div className="flex items-center gap-2 border border-[#26262E] px-3 py-2.5">
+              <Search className="h-4 w-4 text-[#71717A] shrink-0" />
               <input
                 type="text"
                 placeholder="Search brand..."
                 value={brandSearch}
                 onChange={(e) => setBrandSearch(e.target.value)}
-                className="flex-1 text-[14px] outline-none bg-transparent placeholder:text-[#C0C0C0]"
+                className="flex-1 text-[14px] outline-none bg-transparent placeholder:text-[#71717A]"
               />
             </div>
           </div>
@@ -454,10 +454,10 @@ function MobileFilters({
                 key={b.slug}
                 type="button"
                 onClick={() => { setBrandOpen(false); navTo({ brand: b.name, series: undefined }); }}
-                className="w-full flex items-center px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#FAFAFA] active:bg-[#F5F5F5]"
+                className="w-full flex items-center px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#2A2A33] active:bg-[#F5F5F5]"
               >
-                <span className="flex-1 text-[15px] text-black text-left">{b.name}</span>
-                <span className="text-[14px] font-semibold text-[#5B3DF5]">{b.product_count}</span>
+                <span className="flex-1 text-[15px] text-[#F4F4F5] text-left">{b.name}</span>
+                <span className="text-[14px] font-semibold text-[#D4AF37]">{b.product_count}</span>
               </button>
             ))}
           </div>
@@ -468,12 +468,12 @@ function MobileFilters({
       <Sheet open={seriesOpen} onOpenChange={setSeriesOpen}>
         <SheetContent
           side="bottom"
-          className="h-[65vh] bg-white border-0 p-0 [&>button]:hidden flex flex-col"
+          className="h-[65vh] bg-[#14141A] border-0 p-0 [&>button]:hidden flex flex-col"
         >
-          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#F0F0F0] shrink-0">
-            <h2 className="text-[18px] font-bold text-black">Series — {brand}</h2>
+          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#26262E] shrink-0">
+            <h2 className="text-[18px] font-bold text-[#F4F4F5]">Series — {brand}</h2>
             <button type="button" onClick={() => setSeriesOpen(false)} className="p-1">
-              <X className="h-5 w-5 text-[#6E6E73]" />
+              <X className="h-5 w-5 text-[#9CA3AF]" />
             </button>
           </div>
           <div className="flex-1 overflow-y-auto">
@@ -482,9 +482,9 @@ function MobileFilters({
                 key={s}
                 type="button"
                 onClick={() => { setSeriesOpen(false); navTo({ brand, series: s }); }}
-                className="w-full flex items-center px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#FAFAFA] active:bg-[#F5F5F5]"
+                className="w-full flex items-center px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#2A2A33] active:bg-[#F5F5F5]"
               >
-                <span className="flex-1 text-[15px] text-black text-left uppercase tracking-wide">{s}</span>
+                <span className="flex-1 text-[15px] text-[#F4F4F5] text-left uppercase tracking-wide">{s}</span>
               </button>
             ))}
           </div>
@@ -495,34 +495,34 @@ function MobileFilters({
       <Sheet open={sortOpen} onOpenChange={setSortOpen}>
         <SheetContent
           side="bottom"
-          className="h-[45vh] bg-white border-0 p-0 [&>button]:hidden flex flex-col"
+          className="h-[45vh] bg-[#14141A] border-0 p-0 [&>button]:hidden flex flex-col"
         >
-          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#F0F0F0] shrink-0">
-            <h2 className="text-[18px] font-bold text-black">Sort by</h2>
+          <div className="flex items-center justify-between px-5 pt-5 pb-3 border-b border-[#26262E] shrink-0">
+            <h2 className="text-[18px] font-bold text-[#F4F4F5]">Sort by</h2>
             <button type="button" onClick={() => setSortOpen(false)} className="p-1">
-              <X className="h-5 w-5 text-[#6E6E73]" />
+              <X className="h-5 w-5 text-[#9CA3AF]" />
             </button>
           </div>
           <div className="flex-1 overflow-y-auto">
             <button
               type="button"
               onClick={() => { setSortOpen(false); navTo({ brand, series, sort: undefined }); }}
-              className="w-full flex items-center justify-between px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#FAFAFA] active:bg-[#F5F5F5]"
+              className="w-full flex items-center justify-between px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#2A2A33] active:bg-[#F5F5F5]"
             >
-              <span className={`text-[15px] ${!sort ? "font-bold text-black" : "text-[#6E6E73]"}`}>Default</span>
-              {!sort && <span className="text-[#7C3AED] text-[13px] font-semibold">✓</span>}
+              <span className={`text-[15px] ${!sort ? "font-bold text-[#F4F4F5]" : "text-[#9CA3AF]"}`}>Default</span>
+              {!sort && <span className="text-[#FFC72C] text-[13px] font-semibold">✓</span>}
             </button>
             {SORT_OPTIONS.map((o) => (
               <button
                 key={o.key}
                 type="button"
                 onClick={() => { setSortOpen(false); navTo({ brand, series, sort: o.key }); }}
-                className="w-full flex items-center justify-between px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#FAFAFA] active:bg-[#F5F5F5]"
+                className="w-full flex items-center justify-between px-5 py-4 border-b border-[#F5F5F5] hover:bg-[#2A2A33] active:bg-[#F5F5F5]"
               >
-                <span className={`text-[15px] ${sort === o.key ? "font-bold text-black" : "text-[#6E6E73]"}`}>
+                <span className={`text-[15px] ${sort === o.key ? "font-bold text-[#F4F4F5]" : "text-[#9CA3AF]"}`}>
                   {o.label}
                 </span>
-                {sort === o.key && <span className="text-[#7C3AED] text-[13px] font-semibold">✓</span>}
+                {sort === o.key && <span className="text-[#FFC72C] text-[13px] font-semibold">✓</span>}
               </button>
             ))}
           </div>
@@ -547,25 +547,25 @@ function Breadcrumb({
   const subMeta = sub ? category.subcategories.find((s) => s.slug === sub) : undefined;
   const subsubMeta = subsub ? subMeta?.sub_subcategories.find((x) => x.slug === subsub) : undefined;
   return (
-    <nav className="text-xs text-[#6E6E73] flex items-center gap-1.5 capitalize flex-wrap">
-      <Link to="/" className="text-[#7C3AED] hover:underline">Home</Link>
-      <ChevronRight className="h-3 w-3 text-[#9E9E9E]" />
+    <nav className="text-xs text-[#9CA3AF] flex items-center gap-1.5 capitalize flex-wrap">
+      <Link to="/" className="text-[#FFC72C] hover:underline">Home</Link>
+      <ChevronRight className="h-3 w-3 text-[#71717A]" />
       <Link
         to="/products/$category"
         params={{ category: category.slug }}
         search={{}}
-        className="text-[#7C3AED] hover:underline"
+        className="text-[#FFC72C] hover:underline"
       >
         {category.label}
       </Link>
       {subMeta && (
         <>
-          <ChevronRight className="h-3 w-3 text-[#9E9E9E]" />
+          <ChevronRight className="h-3 w-3 text-[#71717A]" />
           <Link
             to="/products/$category"
             params={{ category: category.slug }}
             search={{ sub: subMeta.slug }}
-            className={subsubMeta ? "text-[#7C3AED] hover:underline" : "text-[#6E6E73]"}
+            className={subsubMeta ? "text-[#FFC72C] hover:underline" : "text-[#9CA3AF]"}
           >
             {subMeta.label}
           </Link>
@@ -573,7 +573,7 @@ function Breadcrumb({
       )}
       {subsubMeta && (
         <>
-          <ChevronRight className="h-3 w-3 text-[#9E9E9E]" />
+          <ChevronRight className="h-3 w-3 text-[#71717A]" />
           <span>{subsubMeta.label}</span>
         </>
       )}
@@ -608,7 +608,7 @@ function BrandSeriesPanel({
         search={{ sub, subsub }}
         replace
         className={`block px-4 py-3.5 rounded-[10px] text-[15px] font-semibold text-center ${
-          !brand ? "bg-black text-white" : "bg-[#F5F5F7] text-black"
+          !brand ? "bg-[#FFC72C] text-[#0B0B0F]" : "bg-[#1C1C24] text-[#F4F4F5]"
         }`}
       >
         All products ({leaf.products.length})
@@ -629,11 +629,11 @@ function BrandSeriesPanel({
                   search={{ sub, subsub, brand: b.name }}
                   onClick={() => setExpanded(b.name)}
                   className={`flex-1 px-3 py-2.5 rounded-[10px] flex items-center gap-2 ${
-                    isActive ? "bg-[#F5F5F7] text-black font-semibold" : "hover:bg-[#F5F5F7]"
+                    isActive ? "bg-[#1C1C24] text-[#F4F4F5] font-semibold" : "hover:bg-[#2A2A33]"
                   }`}
                 >
-                  <span className="flex-1 truncate text-[15px] text-black">{b.name}</span>
-                  <span className="text-xs text-[#9E9E9E]">{b.product_count}</span>
+                  <span className="flex-1 truncate text-[15px] text-[#F4F4F5]">{b.name}</span>
+                  <span className="text-xs text-[#71717A]">{b.product_count}</span>
                 </Link>
               </div>
               {hasSeries && isExpanded && (
@@ -646,8 +646,8 @@ function BrandSeriesPanel({
                         search={{ sub, subsub, brand: b.name, series: s }}
                         className={`block px-3 py-1.5 text-[14px] rounded-md ${
                           brand === b.name && series === s
-                            ? "text-black font-semibold"
-                            : "text-[#6E6E73] hover:bg-[#F5F5F7]"
+                            ? "text-[#F4F4F5] font-semibold"
+                            : "text-[#9CA3AF] hover:bg-[#2A2A33]"
                         }`}
                       >
                         {s}
@@ -704,7 +704,7 @@ function CategoryPicker({
   if (entries.length === 0) return null;
 
   return (
-    <div className="mx-4 md:mx-6 rounded-2xl bg-[#F5F5F7] p-4">
+    <div className="mx-4 md:mx-6 rounded-2xl bg-[#1C1C24] p-4">
       <ul className="space-y-1">
         {entries.map((e) => (
           <li key={e.slug}>
@@ -712,7 +712,7 @@ function CategoryPicker({
               to="/products/$category"
               params={{ category: category.slug }}
               search={e.search}
-              className="flex items-center gap-3 p-2 rounded-lg hover:bg-white transition-colors"
+              className="flex items-center gap-3 p-2 rounded-lg hover:bg-[#26262E] transition-colors"
             >
               <img
                 src={e.parentSlug ? subSubImage(e.parentSlug, e.slug) : subcategoryImage(e.slug)}
@@ -720,8 +720,8 @@ function CategoryPicker({
                 className="h-9 w-9 object-contain shrink-0"
                 onError={onImageError}
               />
-              <span className="text-[15px] text-black capitalize flex-1">{e.label}</span>
-              <span className="text-xs text-[#9E9E9E]">{e.count}</span>
+              <span className="text-[15px] text-[#F4F4F5] capitalize flex-1">{e.label}</span>
+              <span className="text-xs text-[#71717A]">{e.count}</span>
             </Link>
           </li>
         ))}

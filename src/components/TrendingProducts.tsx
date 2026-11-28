@@ -53,29 +53,29 @@ export function TrendingProducts() {
   return (
     <section className="space-y-4">
       {/* Mobile header */}
-      <h2 className="lg:hidden text-xl md:text-2xl font-bold text-black px-4 md:px-6">
+      <h2 className="lg:hidden text-xl md:text-2xl font-bold text-[#F4F4F5] px-4 md:px-6">
         Trending Products
       </h2>
 
       {/* Desktop header with arrows */}
       <div className="hidden lg:flex items-center justify-between px-4 md:px-6">
-        <h2 className="text-2xl font-bold text-black">Trending Products</h2>
+        <h2 className="text-2xl font-bold text-[#F4F4F5]">Trending Products</h2>
         <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={() => scrollBy(-400)}
             aria-label="Scroll left"
-            className="h-9 w-9 rounded-full border border-[#E5E7EB] bg-white flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+            className="h-9 w-9 rounded-full border border-[#26262E] bg-[#14141A] flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
           >
-            <ArrowLeft className="h-4 w-4 text-black" strokeWidth={1.75} />
+            <ArrowLeft className="h-4 w-4 text-[#F4F4F5]" strokeWidth={1.75} />
           </button>
           <button
             type="button"
             onClick={() => scrollBy(400)}
             aria-label="Scroll right"
-            className="h-9 w-9 rounded-full border border-[#E5E7EB] bg-white flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+            className="h-9 w-9 rounded-full border border-[#26262E] bg-[#14141A] flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
           >
-            <ArrowRight className="h-4 w-4 text-black" strokeWidth={1.75} />
+            <ArrowRight className="h-4 w-4 text-[#F4F4F5]" strokeWidth={1.75} />
           </button>
         </div>
       </div>
@@ -105,7 +105,7 @@ export function TrendingProducts() {
             className="h-[3px] rounded-full transition-all duration-200"
             style={{
               width: activeDot === i ? "20px" : "10px",
-              backgroundColor: activeDot === i ? "#0A0A0A" : "#D1D5DB",
+              backgroundColor: activeDot === i ? "#FFC72C" : "#3A3A44",
             }}
           />
         ))}

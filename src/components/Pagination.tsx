@@ -25,13 +25,13 @@ export function Pagination({
 
   return (
     <div className="flex flex-col items-center gap-4 py-8 px-4">
-      <p className="text-sm text-[#6E6E73]">
+      <p className="text-sm text-[#9CA3AF]">
         Showing {shown} of {total}
       </p>
 
       <div className="w-full max-w-xs h-[3px] bg-[#E5E5E5] rounded-full overflow-hidden">
         <div
-          className="h-full bg-black transition-all duration-300"
+          className="h-full bg-[#FFC72C] transition-all duration-300"
           style={{ width: `${progress}%` }}
         />
       </div>
@@ -41,7 +41,7 @@ export function Pagination({
           type="button"
           onClick={() => onChange(page - 1)}
           disabled={isFirst}
-          className="px-8 py-3 border border-black text-black text-[15px] font-semibold rounded-none hover:bg-black hover:text-white transition-colors disabled:border-[#C0C0C0] disabled:text-[#C0C0C0] disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-[#C0C0C0]"
+          className="px-8 py-3 border border-[#FFC72C] text-[#F4F4F5] text-[15px] font-semibold rounded-none hover:bg-[#FFC72C] hover:text-[#0B0B0F] transition-colors disabled:border-[#3A3A44] disabled:text-[#52525B] disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-[#52525B]"
         >
           ← Previous
         </button>
@@ -49,7 +49,7 @@ export function Pagination({
           type="button"
           onClick={() => onChange(page + 1)}
           disabled={isLast}
-          className="px-8 py-3 border border-black text-black text-[15px] font-semibold rounded-none hover:bg-black hover:text-white transition-colors disabled:border-[#C0C0C0] disabled:text-[#C0C0C0] disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-[#C0C0C0]"
+          className="px-8 py-3 border border-[#FFC72C] text-[#F4F4F5] text-[15px] font-semibold rounded-none hover:bg-[#FFC72C] hover:text-[#0B0B0F] transition-colors disabled:border-[#3A3A44] disabled:text-[#52525B] disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-[#52525B]"
         >
           Next →
         </button>

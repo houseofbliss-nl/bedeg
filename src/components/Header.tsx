@@ -14,14 +14,14 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-white border-b border-[#F0F0F0]">
+      <header className="sticky top-0 z-40 bg-[#14141A] border-b border-[#26262E]">
         <div className="max-w-7xl mx-auto flex items-center px-4 md:px-6 h-[60px] md:h-[72px] gap-3">
           {/* Hamburger - left */}
           <button
             type="button"
             onClick={() => setSidebarOpen(true)}
             aria-label="Open menu"
-            className="p-1.5 text-black hover:opacity-70 transition-opacity shrink-0"
+            className="p-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity shrink-0"
           >
             <Menu className="h-6 w-6" strokeWidth={1.75} />
           </button>
@@ -44,7 +44,7 @@ export function Header() {
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="w-full max-w-xl flex items-center gap-3 h-11 px-4 rounded-full bg-[#F5F5F7] text-sm text-[#6E6E73] hover:bg-[#ECECEF] transition-colors"
+              className="w-full max-w-xl flex items-center gap-3 h-11 px-4 rounded-full bg-[#1C1C24] text-sm text-[#9CA3AF] hover:bg-[#2A2A33] transition-colors"
             >
               <Search className="h-4 w-4" strokeWidth={2} />
               <span>Search for products, brands…</span>
@@ -57,12 +57,12 @@ export function Header() {
             <Link
               to="/my-list"
               aria-label="My List"
-              className="relative p-2 md:px-3 md:py-2 flex items-center gap-1.5 text-black hover:opacity-70 transition-opacity"
+              className="relative p-2 md:px-3 md:py-2 flex items-center gap-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity"
             >
               <ShoppingCart className="h-5 w-5" strokeWidth={1.75} />
               <span className="hidden md:inline text-sm font-medium">My List</span>
               {count > 0 && (
-                <span className="absolute -top-0.5 right-0 md:static md:ml-1 min-w-[20px] h-[20px] px-1 rounded-full bg-black text-white text-[11px] font-semibold flex items-center justify-center">
+                <span className="absolute -top-0.5 right-0 md:static md:ml-1 min-w-[20px] h-[20px] px-1 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[11px] font-semibold flex items-center justify-center">
                   {count}
                 </span>
               )}
@@ -74,7 +74,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Telegram"
-              className="hidden md:flex p-2 md:px-3 md:py-2 items-center gap-1.5 text-black hover:opacity-70 transition-opacity"
+              className="hidden md:flex p-2 md:px-3 md:py-2 items-center gap-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity"
             >
               <Send className="h-5 w-5" strokeWidth={1.75} />
               <span className="hidden md:inline text-sm font-medium">Telegram</span>

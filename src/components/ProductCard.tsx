@@ -50,18 +50,18 @@ export function ProductCard({
             className="flex flex-col gap-1 lg:w-full"
           >
             {product.brand && (
-              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#7C3AED]">
+              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#FFC72C]">
                 {product.brand}
               </span>
             )}
 
             {product.series && (
-              <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#7C3AED]">
+              <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#FFC72C]">
                 {product.series}
               </span>
             )}
 
-            <span className="text-[16px] font-bold leading-snug text-black line-clamp-2 mt-0.5">
+            <span className="text-[16px] font-bold leading-snug text-[#F4F4F5] line-clamp-2 mt-0.5">
               {product.name}
             </span>
 
@@ -72,15 +72,15 @@ export function ProductCard({
                 .slice(0, 2)
                 .join(", ");
               return specLine ? (
-                <span className="text-[12px] text-[#9E9E9E] mt-0.5">{specLine}</span>
+                <span className="text-[12px] text-[#71717A] mt-0.5">{specLine}</span>
               ) : null;
             })()}
 
-            <span className="mt-1 text-[18px] font-bold text-black">
+            <span className="mt-1 text-[18px] font-bold text-[#F4F4F5]">
               {formatPrice(product.price_aud)}
-              <span className="ml-1 text-[12px] font-semibold text-[#9E9E9E]">AUD</span>
+              <span className="ml-1 text-[12px] font-semibold text-[#71717A]">AUD</span>
             </span>
-            <span className="mt-0.5 text-[11px] font-semibold text-[#7C3AED]">
+            <span className="mt-0.5 text-[11px] font-semibold text-[#FFC72C]">
               🛵 30 min–2hr delivery
             </span>
             <PackPricing product={product} compact />
@@ -91,7 +91,7 @@ export function ProductCard({
         <button
           type="button"
           onClick={handleAdd}
-          className="mt-3 w-full lg:w-[220px] bg-black text-white text-[13px] font-semibold rounded-none py-3 px-4 hover:opacity-90 transition-opacity"
+          className="mt-3 w-full lg:w-[220px] bg-[#FFC72C] text-[#0B0B0F] text-[13px] font-semibold rounded-none py-3 px-4 hover:opacity-90 transition-opacity"
         >
           Add to My List
         </button>

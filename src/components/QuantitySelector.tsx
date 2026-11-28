@@ -14,12 +14,12 @@ export function QuantitySelector({
 }) {
   const usePackSteps = Boolean(steps?.length);
   return (
-    <div className="inline-flex items-center border border-[#E8E8E8] rounded-none overflow-hidden h-11">
+    <div className="inline-flex items-center border border-[#26262E] rounded-none overflow-hidden h-11">
       <button
         type="button"
         onClick={() => onChange(usePackSteps ? previousPackSize(value) : Math.max(min, value - 1))}
         aria-label="Decrease"
-        className="w-10 h-full flex items-center justify-center hover:bg-[#F5F5F7]"
+        className="w-10 h-full flex items-center justify-center hover:bg-[#2A2A33]"
       >
         <Minus className="h-4 w-4" />
       </button>
@@ -28,7 +28,7 @@ export function QuantitySelector({
         type="button"
         onClick={() => onChange(usePackSteps ? nextPackSize(value) : value + 1)}
         aria-label="Increase"
-        className="w-10 h-full flex items-center justify-center hover:bg-[#F5F5F7]"
+        className="w-10 h-full flex items-center justify-center hover:bg-[#2A2A33]"
       >
         <Plus className="h-4 w-4" />
       </button>

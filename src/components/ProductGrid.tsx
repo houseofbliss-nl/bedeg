@@ -9,7 +9,7 @@ export function ProductGrid({
   onProductClick?: (id: string) => void;
 }) {
   if (products.length === 0) {
-    return <p className="text-[#6E6E73] px-4">No products found.</p>;
+    return <p className="text-[#9CA3AF] px-4">No products found.</p>;
   }
   return (
     <div className="flex flex-col gap-3 lg:grid lg:grid-cols-2 lg:gap-4">

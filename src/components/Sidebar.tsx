@@ -73,7 +73,7 @@ export function Sidebar({
     <Sheet open={open} onOpenChange={onOpenChange}>
       <SheetContent
         side="left"
-        className="w-[300px] sm:w-[340px] p-0 bg-white border-r-0 overflow-y-auto [&>button]:hidden"
+        className="w-[300px] sm:w-[340px] p-0 bg-[#14141A] border-r-0 overflow-y-auto [&>button]:hidden"
       >
         {/* ── ROOT PAGE ── */}
         {page.level === "root" && (
@@ -92,7 +92,7 @@ export function Sidebar({
                     type="button"
                     onClick={close}
                     aria-label="Close"
-                    className="p-1.5 text-black hover:opacity-70"
+                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
                   >
                     <X className="h-5 w-5" />
                   </button>
@@ -104,9 +104,9 @@ export function Sidebar({
               <Link
                 to="/"
                 onClick={close}
-                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#F5F5F7] transition-colors"
+                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#2A2A33] transition-colors"
               >
-                <div className="h-10 w-10 rounded-full bg-[#F5F5F7] flex items-center justify-center overflow-hidden">
+                <div className="h-10 w-10 rounded-full bg-[#1C1C24] flex items-center justify-center overflow-hidden">
                   <img
                     src="/images/cat/Hero-mobile.webp"
                     alt=""
@@ -114,26 +114,26 @@ export function Sidebar({
                     onError={onImageError}
                   />
                 </div>
-                <span className="text-[15px] font-semibold text-black">Home</span>
+                <span className="text-[15px] font-semibold text-[#F4F4F5]">Home</span>
               </Link>
 
               <Link
                 to="/my-list"
                 onClick={close}
-                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#F5F5F7] transition-colors"
+                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#2A2A33] transition-colors"
               >
-                <div className="h-10 w-10 rounded-full bg-[#F5F5F7] flex items-center justify-center text-[10px] font-semibold text-[#6E6E73]">
+                <div className="h-10 w-10 rounded-full bg-[#1C1C24] flex items-center justify-center text-[10px] font-semibold text-[#9CA3AF]">
                   List
                 </div>
-                <span className="text-[15px] font-medium text-[#6E6E73] flex-1">My List</span>
+                <span className="text-[15px] font-medium text-[#9CA3AF] flex-1">My List</span>
                 {listCount > 0 && (
-                  <span className="min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#7C3AED] text-white text-[11px] font-semibold flex items-center justify-center">
+                  <span className="min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[11px] font-semibold flex items-center justify-center">
                     {listCount}
                   </span>
                 )}
               </Link>
 
-              <p className="px-2 pt-5 pb-2 text-[11px] font-semibold tracking-[0.1em] text-[#7C3AED]">
+              <p className="px-2 pt-5 pb-2 text-[11px] font-semibold tracking-[0.1em] text-[#FFC72C]">
                 CATEGORIES
               </p>
 
@@ -146,7 +146,7 @@ export function Sidebar({
                         <Link
                           {...leafLink(cat)}
                           onClick={close}
-                          className="flex items-center gap-3 px-2 py-3 hover:bg-[#F5F5F7] transition-colors"
+                          className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
                         >
                           <img
                             src={categoryImage(cat.slug)}
@@ -154,7 +154,7 @@ export function Sidebar({
                             className="h-12 w-12 object-contain shrink-0"
                             onError={onImageError}
                           />
-                          <span className="text-[15px] font-medium text-black flex-1 text-left capitalize">
+                          <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
                             {cat.label}
                           </span>
                         </Link>
@@ -162,7 +162,7 @@ export function Sidebar({
                         <button
                           type="button"
                           onClick={() => setPage({ level: "sub", cat })}
-                          className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#F5F5F7] transition-colors"
+                          className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
                         >
                           <img
                             src={categoryImage(cat.slug)}
@@ -170,7 +170,7 @@ export function Sidebar({
                             className="h-12 w-12 object-contain shrink-0"
                             onError={onImageError}
                           />
-                          <span className="text-[15px] font-medium text-black flex-1 text-left capitalize">
+                          <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
                             {cat.label}
                           </span>
                         </button>
@@ -184,15 +184,15 @@ export function Sidebar({
                 href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 flex items-center gap-3 p-4 bg-[#F5F5F7]"
+                className="mt-6 flex items-center gap-3 p-4 bg-[#1C1C24]"
               >
-                <div className="h-10 w-10 rounded-full bg-black flex items-center justify-center text-white shrink-0">
+                <div className="h-10 w-10 rounded-full bg-[#FFC72C] flex items-center justify-center text-[#0B0B0F] shrink-0">
                   <Send className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[11px] text-[#6E6E73]">Contact us on</p>
-                  <p className="text-sm font-bold leading-tight text-black">Telegram</p>
-                  <p className="text-[11px] text-[#6E6E73]">We reply fast 24/7</p>
+                  <p className="text-[11px] text-[#9CA3AF]">Contact us on</p>
+                  <p className="text-sm font-bold leading-tight text-[#F4F4F5]">Telegram</p>
+                  <p className="text-[11px] text-[#9CA3AF]">We reply fast 24/7</p>
                 </div>
               </a>
             </div>
@@ -202,25 +202,25 @@ export function Sidebar({
         {/* ── SUB PAGE ── */}
         {page.level === "sub" && (
           <>
-            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#F0F0F0]">
+            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#26262E]">
               <SheetTitle asChild>
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
                     onClick={() => setPage({ level: "root" })}
                     aria-label="Back"
-                    className="p-1.5 text-black hover:opacity-70"
+                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
                   >
                     <ChevronRight className="h-5 w-5 rotate-180" />
                   </button>
-                  <span className="text-[17px] font-bold text-black capitalize flex-1">
+                  <span className="text-[17px] font-bold text-[#F4F4F5] capitalize flex-1">
                     {page.cat.label}
                   </span>
                   <button
                     type="button"
                     onClick={close}
                     aria-label="Close"
-                    className="p-1.5 text-black hover:opacity-70"
+                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
                   >
                     <X className="h-5 w-5" />
                   </button>
@@ -237,7 +237,7 @@ export function Sidebar({
                       <Link
                         {...leafLink(sub, page.cat)}
                         onClick={close}
-                        className="flex items-center gap-3 px-2 py-3 hover:bg-[#F5F5F7] transition-colors"
+                        className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
                       >
                         <img
                           src={subcategoryImage(sub.slug)}
@@ -245,7 +245,7 @@ export function Sidebar({
                           className="h-10 w-10 object-contain shrink-0"
                           onError={onImageError}
                         />
-                        <span className="text-[15px] font-medium text-black flex-1 capitalize">
+                        <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 capitalize">
                           {sub.label}
                         </span>
                       </Link>
@@ -253,7 +253,7 @@ export function Sidebar({
                       <button
                         type="button"
                         onClick={() => setPage({ level: "subsub", cat: page.cat, sub })}
-                        className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#F5F5F7] transition-colors"
+                        className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
                       >
                         <img
                           src={subcategoryImage(sub.slug)}
@@ -261,7 +261,7 @@ export function Sidebar({
                           className="h-10 w-10 object-contain shrink-0"
                           onError={onImageError}
                         />
-                        <span className="text-[15px] font-medium text-black flex-1 text-left capitalize">
+                        <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
                           {sub.label}
                         </span>
                       </button>
@@ -276,25 +276,25 @@ export function Sidebar({
         {/* ── SUBSUB PAGE ── */}
         {page.level === "subsub" && (
           <>
-            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#F0F0F0]">
+            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#26262E]">
               <SheetTitle asChild>
                 <div className="flex items-center gap-3">
                   <button
                     type="button"
                     onClick={() => setPage({ level: "sub", cat: page.cat })}
                     aria-label="Back"
-                    className="p-1.5 text-black hover:opacity-70"
+                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
                   >
                     <ChevronRight className="h-5 w-5 rotate-180" />
                   </button>
-                  <span className="text-[17px] font-bold text-black capitalize flex-1">
+                  <span className="text-[17px] font-bold text-[#F4F4F5] capitalize flex-1">
                     {page.sub.label}
                   </span>
                   <button
                     type="button"
                     onClick={close}
                     aria-label="Close"
-                    className="p-1.5 text-black hover:opacity-70"
+                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
                   >
                     <X className="h-5 w-5" />
                   </button>
@@ -308,7 +308,7 @@ export function Sidebar({
                   key={ss.slug}
                   {...leafLink(ss, page.sub, page.cat)}
                   onClick={close}
-                  className="flex items-center gap-3 px-2 py-3 hover:bg-[#F5F5F7] transition-colors"
+                  className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
                 >
                   <img
                     src={subSubImage(page.sub.slug, ss.slug)}
@@ -316,7 +316,7 @@ export function Sidebar({
                     className="h-10 w-10 object-contain shrink-0"
                     onError={onImageError}
                   />
-                  <span className="text-[15px] font-medium text-black flex-1 capitalize">
+                  <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 capitalize">
                     {ss.label}
                   </span>
                 </Link>

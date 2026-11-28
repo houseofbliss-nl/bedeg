@@ -10,8 +10,8 @@ function OrderSummaryPage() {
   return (
     <div className="py-6 space-y-4 max-w-3xl lg:max-w-2xl mx-auto">
       <div className="px-4 space-y-1">
-        <h1 className="text-[28px] font-extrabold text-black">Order Summary</h1>
-        <p className="text-sm text-[#6E6E73]">
+        <h1 className="text-[28px] font-extrabold text-[#F4F4F5]">Order Summary</h1>
+        <p className="text-sm text-[#9CA3AF]">
           Please review your order before contacting us on Telegram.
         </p>
       </div>

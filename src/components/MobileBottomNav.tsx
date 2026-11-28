@@ -14,13 +14,13 @@ export function MobileBottomNav() {
   const isActive = (p: string) => pathname === p;
 
   const iconClass = (active: boolean) =>
-    `h-5 w-5 ${active ? "text-[#7C3AED]" : "text-black"}`;
+    `h-5 w-5 ${active ? "text-[#FFC72C]" : "text-[#F4F4F5]"}`;
   const labelClass = (active: boolean) =>
-    `text-[10px] mt-0.5 ${active ? "text-[#7C3AED] font-semibold" : "text-black"}`;
+    `text-[10px] mt-0.5 ${active ? "text-[#FFC72C] font-semibold" : "text-[#F4F4F5]"}`;
 
   return (
     <>
-      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white border-t border-[#F0F0F0] h-[60px] flex items-stretch">
+      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-[#14141A] border-t border-[#26262E] h-[60px] flex items-stretch">
         <Link to="/" className="flex-1 flex flex-col items-center justify-center">
           <Home className={iconClass(isActive("/"))} strokeWidth={1.75} />
           <span className={labelClass(isActive("/"))}>Home</span>
@@ -30,8 +30,8 @@ export function MobileBottomNav() {
           onClick={() => setSearchOpen(true)}
           className="flex-1 flex flex-col items-center justify-center"
         >
-          <Search className="h-5 w-5 text-black" strokeWidth={1.75} />
-          <span className="text-[10px] mt-0.5 text-black">Search</span>
+          <Search className="h-5 w-5 text-[#F4F4F5]" strokeWidth={1.75} />
+          <span className="text-[10px] mt-0.5 text-[#F4F4F5]">Search</span>
         </button>
         <Link
           to="/my-list"
@@ -43,7 +43,7 @@ export function MobileBottomNav() {
               strokeWidth={1.75}
             />
             {count > 0 && (
-              <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#7C3AED] text-white text-[9px] font-semibold flex items-center justify-center">
+              <span className="absolute -top-1 -right-2 min-w-[16px] h-[16px] px-1 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[9px] font-semibold flex items-center justify-center">
                 {count}
               </span>
             )}
@@ -56,8 +56,8 @@ export function MobileBottomNav() {
           rel="noopener noreferrer"
           className="flex-1 flex flex-col items-center justify-center"
         >
-          <Send className="h-5 w-5 text-black" strokeWidth={1.75} />
-          <span className="text-[10px] mt-0.5 text-black">Telegram</span>
+          <Send className="h-5 w-5 text-[#F4F4F5]" strokeWidth={1.75} />
+          <span className="text-[10px] mt-0.5 text-[#F4F4F5]">Telegram</span>
         </a>
       </nav>
       <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} />

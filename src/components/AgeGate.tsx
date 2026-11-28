@@ -28,7 +28,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
     <>
       {children}
       <div
-        className="fixed inset-0 z-50 bg-white flex flex-col items-center justify-center px-6"
+        className="fixed inset-0 z-50 bg-[#14141A] flex flex-col items-center justify-center px-6"
         style={{
           opacity: fading ? 0 : 1,
           transition: "opacity 200ms ease",
@@ -49,7 +49,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
             style={{
               fontSize: "28px",
               fontWeight: 700,
-              color: "#0A0A0A",
+              color: "#F4F4F5",
               lineHeight: 1.25,
               letterSpacing: "-0.02em",
             }}
@@ -62,7 +62,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
             style={{
               marginTop: "12px",
               fontSize: "15px",
-              color: "#6B7280",
+              color: "#9CA3AF",
               lineHeight: 1.5,
               fontWeight: 400,
             }}
@@ -75,7 +75,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
             style={{
               marginTop: "10px",
               fontSize: "13px",
-              color: "#7C3AED",
+              color: "#D4AF37",
               fontWeight: 600,
               lineHeight: 1.4,
             }}
@@ -92,8 +92,8 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
                 width: "100%",
                 height: "52px",
                 borderRadius: "12px",
-                backgroundColor: loading ? "#555" : "#0A0A0A",
-                color: "#FFFFFF",
+                backgroundColor: loading ? "#555" : "#FFC72C",
+                color: "#0B0B0F",
                 fontSize: "15px",
                 fontWeight: 600,
                 border: "none",
@@ -123,11 +123,11 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
                 width: "100%",
                 height: "52px",
                 borderRadius: "12px",
-                backgroundColor: "#FFFFFF",
-                color: "#0A0A0A",
+                backgroundColor: "transparent",
+                color: "#D4AF37",
                 fontSize: "15px",
                 fontWeight: 500,
-                border: "1px solid #E5E7EB",
+                border: "1px solid #26262E",
                 cursor: loading ? "default" : "pointer",
                 letterSpacing: "-0.01em",
               }}

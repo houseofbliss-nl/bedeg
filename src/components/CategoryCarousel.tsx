@@ -35,13 +35,13 @@ export function CategoryCarousel() {
   return (
     <section className="space-y-5">
       <div className="flex items-center justify-between px-4 md:px-6">
-        <h2 className="text-xl md:text-2xl font-bold text-black">Browse Categories</h2>
+        <h2 className="text-xl md:text-2xl font-bold text-[#F4F4F5]">Browse Categories</h2>
         <div className="hidden md:flex items-center gap-2">
           <button
             type="button"
             onClick={() => scrollBy(-400)}
             aria-label="Scroll left"
-            className="h-10 w-10 rounded-full flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+            className="h-10 w-10 rounded-full flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
           </button>
@@ -49,7 +49,7 @@ export function CategoryCarousel() {
             type="button"
             onClick={() => scrollBy(400)}
             aria-label="Scroll right"
-            className="h-10 w-10 rounded-full flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+            className="h-10 w-10 rounded-full flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
           >
             <ArrowRight className="h-4 w-4" />
           </button>
@@ -78,13 +78,13 @@ export function CategoryCarousel() {
               </div>
               <span
                 className={`text-[13px] text-center mt-2 capitalize ${
-                  isActive ? "text-[#7C3AED] font-semibold" : "text-black"
+                  isActive ? "text-[#FFC72C] font-semibold" : "text-[#F4F4F5]"
                 }`}
               >
                 {cat.label}
               </span>
               {isActive && (
-                <span className="mt-1 block h-[2px] w-6 rounded-full bg-[#7C3AED]" />
+                <span className="mt-1 block h-[2px] w-6 rounded-full bg-[#FFC72C]" />
               )}
             </>
           );
@@ -137,10 +137,10 @@ export function CategoryCarousel() {
                       className="h-9 w-9 object-contain shrink-0"
                       onError={onImageError}
                     />
-                    <span className="text-[15px] text-black flex-1 text-left capitalize">
+                    <span className="text-[15px] text-[#F4F4F5] flex-1 text-left capitalize">
                       {sub.label}
                     </span>
-                    <span className="text-xs font-semibold text-[#7C3AED]">{sub.count}</span>
+                    <span className="text-xs font-semibold text-[#FFC72C]">{sub.count}</span>
                   </>
                 );
                 const rowClass = "flex items-center gap-3 py-4";
@@ -173,7 +173,7 @@ export function CategoryCarousel() {
               <button
                 type="button"
                 onClick={() => setOpenSub(null)}
-                className="flex items-center gap-1 text-xs font-medium text-[#7C3AED] py-3 hover:opacity-70"
+                className="flex items-center gap-1 text-xs font-medium text-[#FFC72C] py-3 hover:opacity-70"
               >
                 <ChevronRight className="h-3 w-3 rotate-180" /> Back to {activeCat.label}
               </button>
@@ -192,10 +192,10 @@ export function CategoryCarousel() {
                         className="h-9 w-9 object-contain shrink-0"
                         onError={onImageError}
                       />
-                      <span className="text-[15px] text-black flex-1 capitalize">
+                      <span className="text-[15px] text-[#F4F4F5] flex-1 capitalize">
                         {ss.label}
                       </span>
-                      <span className="text-xs font-semibold text-[#7C3AED]">{ss.count}</span>
+                      <span className="text-xs font-semibold text-[#FFC72C]">{ss.count}</span>
                     </Link>
                   </li>
                 ))}

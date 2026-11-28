@@ -78,7 +78,7 @@ export function ProductDetails({ product }: { product: Product }) {
       <div className="lg:grid lg:grid-cols-2 lg:gap-12 lg:max-w-6xl lg:mx-auto lg:px-8 lg:pt-8">
         {/* Left column: product image */}
         <div
-          className="w-full bg-white flex items-center justify-center lg:sticky lg:top-24 lg:self-start"
+          className="w-full bg-[#14141A] flex items-center justify-center lg:sticky lg:top-24 lg:self-start"
           style={{ height: "min(60vw, 500px)", minHeight: 280 }}
         >
           <img
@@ -91,19 +91,19 @@ export function ProductDetails({ product }: { product: Product }) {
 
         {/* Right column: breadcrumb, header, qty+button, specs */}
         <div className="px-4 md:px-6 lg:px-0 space-y-6 pt-4">
-          <nav className="flex items-center gap-1.5 text-xs text-[#6E6E73] capitalize flex-wrap">
-            <Link to="/" className="text-[#7C3AED] hover:underline">Home</Link>
+          <nav className="flex items-center gap-1.5 text-xs text-[#9CA3AF] capitalize flex-wrap">
+            <Link to="/" className="text-[#FFC72C] hover:underline">Home</Link>
             {crumbs.map((c, i) => (
               <span key={i} className="flex items-center gap-1.5">
-                <ChevronRight className="h-3 w-3 text-[#9E9E9E]" />
+                <ChevronRight className="h-3 w-3 text-[#71717A]" />
                 {i === crumbs.length - 1 ? (
-                  <span className="text-[#6E6E73]">{c.label}</span>
+                  <span className="text-[#9CA3AF]">{c.label}</span>
                 ) : (
                   <Link
                     to="/products/$category"
                     params={{ category: c.label.toLowerCase().replace(/\s+/g, "-") }}
                     search={{}}
-                    className="text-[#7C3AED] hover:underline capitalize"
+                    className="text-[#FFC72C] hover:underline capitalize"
                   >
                     {c.label}
                   </Link>
@@ -114,24 +114,24 @@ export function ProductDetails({ product }: { product: Product }) {
 
           <header className="space-y-2">
             {product.brand && (
-              <p className="text-[13px] font-bold uppercase tracking-[0.05em] text-[#7C3AED]">
+              <p className="text-[13px] font-bold uppercase tracking-[0.05em] text-[#FFC72C]">
                 {product.brand}
                 {product.series ? ` · ${product.series}` : ""}
               </p>
             )}
-            <h1 className="text-3xl md:text-4xl font-bold text-black leading-tight">
+            <h1 className="text-3xl md:text-4xl font-bold text-[#F4F4F5] leading-tight">
               {product.name}
             </h1>
-            <p className="text-[26px] font-bold text-black">
+            <p className="text-[26px] font-bold text-[#F4F4F5]">
               {formatPrice(product.price_aud)}
             </p>
-            <p className="text-[15px] md:text-[16px] font-extrabold text-[#5B3DF5]">
+            <p className="text-[15px] md:text-[16px] font-extrabold text-[#D4AF37]">
               Pack of {qty}: {formatPackPrice(packPrice(product.price_aud, qty))}
             </p>
-            <p className="text-[13px] md:text-[14px] text-[#7C3AED] font-semibold">
+            <p className="text-[13px] md:text-[14px] text-[#FFC72C] font-semibold">
               🛵 Local courier delivery — usually 30 min to 2 hrs, or via Australia Post.
             </p>
-            <p className="text-[13px] md:text-[14px] font-semibold text-[#5B3DF5]">
+            <p className="text-[13px] md:text-[14px] font-semibold text-[#D4AF37]">
               Save 10% when you pay with Crypto or a Gift Card.
             </p>
             <PackPricing product={product} />
@@ -150,7 +150,7 @@ export function ProductDetails({ product }: { product: Product }) {
                 add(product.id, qty);
                 toast.success(`Added ${qty} × ${product.name} to your list`);
               }}
-              className="flex-1 lg:flex-none lg:min-w-[260px] lg:px-10 h-11 inline-flex items-center justify-center gap-2 bg-black text-white text-[15px] font-semibold rounded-none hover:opacity-90"
+              className="flex-1 lg:flex-none lg:min-w-[260px] lg:px-10 h-11 inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] text-[15px] font-semibold rounded-none hover:opacity-90"
             >
               <Plus className="h-4 w-4" strokeWidth={2.5} />
               Add to My List
@@ -159,8 +159,8 @@ export function ProductDetails({ product }: { product: Product }) {
 
           <section className="space-y-4">
             <div>
-              <h2 className="text-3xl font-bold text-black tracking-tight">Specifications</h2>
-              <p className="text-[15px] text-[#9E9E9E] mt-1">Technical details</p>
+              <h2 className="text-3xl font-bold text-[#F4F4F5] tracking-tight">Specifications</h2>
+              <p className="text-[15px] text-[#71717A] mt-1">Technical details</p>
             </div>
             <SpecificationsTable specs={product.specs} />
           </section>
@@ -171,27 +171,27 @@ export function ProductDetails({ product }: { product: Product }) {
       {related.length > 0 && (
         <div className="mt-6 px-4 md:px-6 space-y-3">
           {/* Mobile title */}
-          <h2 className="lg:hidden text-lg font-bold text-black">You May Also Like</h2>
+          <h2 className="lg:hidden text-lg font-bold text-[#F4F4F5]">You May Also Like</h2>
 
           {/* Desktop title + arrows */}
           <div className="hidden lg:flex items-center justify-between">
-            <h2 className="text-xl font-bold text-black">You May Also Like</h2>
+            <h2 className="text-xl font-bold text-[#F4F4F5]">You May Also Like</h2>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => relatedScrollBy(-400)}
                 aria-label="Scroll left"
-                className="h-9 w-9 rounded-full border border-[#E5E7EB] bg-white flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+                className="h-9 w-9 rounded-full border border-[#26262E] bg-[#14141A] flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
               >
-                <ArrowLeft className="h-4 w-4 text-black" strokeWidth={1.75} />
+                <ArrowLeft className="h-4 w-4 text-[#F4F4F5]" strokeWidth={1.75} />
               </button>
               <button
                 type="button"
                 onClick={() => relatedScrollBy(400)}
                 aria-label="Scroll right"
-                className="h-9 w-9 rounded-full border border-[#E5E7EB] bg-white flex items-center justify-center hover:bg-[#F5F5F7] transition-colors"
+                className="h-9 w-9 rounded-full border border-[#26262E] bg-[#14141A] flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
               >
-                <ArrowRight className="h-4 w-4 text-black" strokeWidth={1.75} />
+                <ArrowRight className="h-4 w-4 text-[#F4F4F5]" strokeWidth={1.75} />
               </button>
             </div>
           </div>
@@ -220,7 +220,7 @@ export function ProductDetails({ product }: { product: Product }) {
                 className="h-[3px] rounded-full transition-all duration-200"
                 style={{
                   width: activeDot === i ? "20px" : "10px",
-                  backgroundColor: activeDot === i ? "#0A0A0A" : "#D1D5DB",
+                  backgroundColor: activeDot === i ? "#FFC72C" : "#3A3A44",
                 }}
               />
             ))}

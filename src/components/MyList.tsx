@@ -22,10 +22,10 @@ export function MyList() {
   if (items.length === 0) {
     return (
       <div className="px-4 py-16 text-center space-y-4">
-        <p className="text-[#6E6E73]">Your list is empty.</p>
+        <p className="text-[#9CA3AF]">Your list is empty.</p>
         <Link
           to="/"
-          className="inline-flex items-center justify-center bg-black text-white rounded-none px-5 py-3 font-semibold"
+          className="inline-flex items-center justify-center bg-[#FFC72C] text-[#0B0B0F] rounded-none px-5 py-3 font-semibold"
         >
           Browse Products
         </Link>
@@ -75,16 +75,16 @@ export function MyList() {
                     className="flex flex-col gap-1"
                   >
                     {product.brand && (
-                      <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#7C3AED]">
+                      <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#FFC72C]">
                         {product.brand}
                       </span>
                     )}
                     {product.series && (
-                      <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#7C3AED]">
+                      <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#FFC72C]">
                         {product.series}
                       </span>
                     )}
-                    <span className="text-[16px] lg:text-[20px] font-bold leading-snug text-black line-clamp-2 mt-0.5">
+                    <span className="text-[16px] lg:text-[20px] font-bold leading-snug text-[#F4F4F5] line-clamp-2 mt-0.5">
                       {product.name}
                     </span>
 
@@ -95,17 +95,17 @@ export function MyList() {
                         .slice(0, 2)
                         .join(", ");
                       return specLine ? (
-                        <span className="text-[12px] text-[#9E9E9E] mt-0.5">{specLine}</span>
+                        <span className="text-[12px] text-[#71717A] mt-0.5">{specLine}</span>
                       ) : null;
                     })()}
 
-                    <span className="mt-1 text-[18px] lg:text-[22px] font-bold text-black">
+                    <span className="mt-1 text-[18px] lg:text-[22px] font-bold text-[#F4F4F5]">
                       {item.quantity === 1
                         ? formatPrice(product.price_aud)
                         : formatPackPrice(packPrice(product.price_aud, item.quantity))}
-                      <span className="ml-1 text-[12px] font-semibold text-[#9E9E9E]">AUD</span>
+                      <span className="ml-1 text-[12px] font-semibold text-[#71717A]">AUD</span>
                     </span>
-                    <span className="text-[12px] font-bold text-[#5B3DF5]">
+                    <span className="text-[12px] font-bold text-[#D4AF37]">
                       Pack of {normalizePackSize(item.quantity)}
                     </span>
                   </Link>
@@ -117,7 +117,7 @@ export function MyList() {
                     type="button"
                     onClick={() => setQuantity(product.id, previousPackSize(item.quantity))}
                     aria-label="Decrease"
-                    className="w-8 h-8 flex items-center justify-center hover:bg-[#E8E8E8] transition-colors"
+                    className="w-8 h-8 flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
                   >
                     <Minus className="h-3.5 w-3.5" />
                   </button>
@@ -128,7 +128,7 @@ export function MyList() {
                     type="button"
                     onClick={() => setQuantity(product.id, nextPackSize(item.quantity))}
                     aria-label="Increase"
-                    className="w-8 h-8 flex items-center justify-center hover:bg-[#E8E8E8] transition-colors"
+                    className="w-8 h-8 flex items-center justify-center hover:bg-[#2A2A33] transition-colors"
                   >
                     <Plus className="h-3.5 w-3.5" />
                   </button>
@@ -138,7 +138,7 @@ export function MyList() {
                 <button
                   type="button"
                   onClick={() => remove(product.id)}
-                  className="mt-2 w-full bg-black text-white text-[13px] font-semibold rounded-none py-3 px-4 hover:opacity-90 transition-opacity"
+                  className="mt-2 w-full bg-[#FFC72C] text-[#0B0B0F] text-[13px] font-semibold rounded-none py-3 px-4 hover:opacity-90 transition-opacity"
                 >
                   Remove
                 </button>
@@ -150,20 +150,20 @@ export function MyList() {
 
       {/* Order CTA */}
       <div className="px-4 mt-6 space-y-2">
-        <p className="text-center text-[13px] md:text-sm font-semibold text-[#7C3AED] mb-1">
+        <p className="text-center text-[13px] md:text-sm font-semibold text-[#FFC72C] mb-1">
           🛵 Hand-delivered by local courier, usually 30 min–2hrs — or via Australia Post.
         </p>
-        <p className="text-center text-[13px] md:text-sm font-semibold text-[#5B3DF5] mb-1">
+        <p className="text-center text-[13px] md:text-sm font-semibold text-[#D4AF37] mb-1">
           Save 10% when you pay with Crypto or a Gift Card.
         </p>
         <Link
           to="/order-summary"
-          className="w-full inline-flex items-center justify-center gap-2 bg-black text-white rounded-none py-5 text-[16px] font-bold hover:opacity-90 transition-opacity"
+          className="w-full inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] rounded-none py-5 text-[16px] font-bold hover:opacity-90 transition-opacity"
         >
           <Send className="h-4 w-4" strokeWidth={2} />
           Place Order
         </Link>
-        <p className="text-center text-xs text-[#9E9E9E]">
+        <p className="text-center text-xs text-[#71717A]">
           Review your order before sending.
         </p>
       </div>
