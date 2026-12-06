@@ -8,7 +8,7 @@
     {
       "name": "Pulsar",
       "slug": "pulsar",
-      "product_count": 26
+      "product_count": 25
     },
     {
       "name": "Vessel",
@@ -16,19 +16,14 @@
       "product_count": 20
     },
     {
-      "name": "Stache",
-      "slug": "stache",
-      "product_count": 2
+      "name": "Aspire",
+      "slug": "aspire",
+      "product_count": 12
     },
     {
-      "name": "Stache Products",
-      "slug": "stache-products",
-      "product_count": 1
-    },
-    {
-      "name": "Freeze Pipe",
-      "slug": "freeze-pipe",
-      "product_count": 1
+      "name": "Nitecore",
+      "slug": "nitecore",
+      "product_count": 9
     },
     {
       "name": "Ooze",
@@ -36,14 +31,24 @@
       "product_count": 8
     },
     {
-      "name": "HIGH TIMES",
-      "slug": "high-times",
-      "product_count": 1
+      "name": "Efest",
+      "slug": "efest",
+      "product_count": 6
     },
     {
-      "name": "RYOT",
-      "slug": "ryot",
-      "product_count": 1
+      "name": "VOOM",
+      "slug": "voom",
+      "product_count": 5
+    },
+    {
+      "name": "DaVinci",
+      "slug": "davinci",
+      "product_count": 4
+    },
+    {
+      "name": "Molicel",
+      "slug": "molicel",
+      "product_count": 4
     },
     {
       "name": "Ritual",
@@ -51,73 +56,8 @@
       "product_count": 4
     },
     {
-      "name": "O.pen",
-      "slug": "o.pen",
-      "product_count": 2
-    },
-    {
-      "name": "Jupiter",
-      "slug": "jupiter",
-      "product_count": 1
-    },
-    {
-      "name": "Vaporesso",
-      "slug": "vaporesso",
-      "product_count": 2
-    },
-    {
-      "name": "Molicel",
-      "slug": "molicel",
-      "product_count": 5
-    },
-    {
-      "name": "Innokin",
-      "slug": "innokin",
-      "product_count": 4
-    },
-    {
-      "name": "Nitecore",
-      "slug": "nitecore",
-      "product_count": 13
-    },
-    {
-      "name": "VOOM",
-      "slug": "voom",
-      "product_count": 7
-    },
-    {
-      "name": "Vaper Empire",
-      "slug": "vaper-empire",
-      "product_count": 1
-    },
-    {
-      "name": "GeekVape",
-      "slug": "geekvape",
-      "product_count": 4
-    },
-    {
-      "name": "Aspire",
-      "slug": "aspire",
-      "product_count": 20
-    },
-    {
-      "name": "vapesoon",
-      "slug": "vapesoon",
-      "product_count": 1
-    },
-    {
-      "name": "Vapcell",
-      "slug": "vapcell",
-      "product_count": 3
-    },
-    {
-      "name": "Sony",
-      "slug": "sony",
-      "product_count": 2
-    },
-    {
-      "name": "Samsung",
-      "slug": "samsung",
+      "name": "Fogstar",
+      "slug": "fogstar",
       "product_count": 3
     },
     {
@@ -126,13 +66,68 @@
       "product_count": 3
     },
     {
-      "name": "TOPK",
-      "slug": "topk",
+      "name": "Samsung",
+      "slug": "samsung",
+      "product_count": 3
+    },
+    {
+      "name": "Vapcell",
+      "slug": "vapcell",
+      "product_count": 3
+    },
+    {
+      "name": "GeekVape",
+      "slug": "geekvape",
+      "product_count": 2
+    },
+    {
+      "name": "Innokin",
+      "slug": "innokin",
+      "product_count": 2
+    },
+    {
+      "name": "O.pen",
+      "slug": "o-pen",
+      "product_count": 2
+    },
+    {
+      "name": "Sony",
+      "slug": "sony",
+      "product_count": 2
+    },
+    {
+      "name": "Stache",
+      "slug": "stache",
+      "product_count": 2
+    },
+    {
+      "name": "Freeze Pipe",
+      "slug": "freeze-pipe",
       "product_count": 1
     },
     {
-      "name": "Yocan",
-      "slug": "yocan",
+      "name": "HIGH TIMES",
+      "slug": "high-times",
+      "product_count": 1
+    },
+    {
+      "name": "Hohm Tech",
+      "slug": "hohm-tech",
+      "product_count": 1
+    },
+    {
+      "name": "Jupiter",
+      "slug": "jupiter",
+      "product_count": 1
+    },
+    {
+      "name": "Lithicore",
+      "slug": "lithicore",
+      "product_count": 1
+    },
+    {
+      "name": "RYOT",
+      "slug": "ryot",
       "product_count": 1
     },
     {
@@ -141,29 +136,29 @@
       "product_count": 1
     },
     {
-      "name": "Efest",
-      "slug": "efest",
-      "product_count": 6
-    },
-    {
-      "name": "Lithicore",
-      "slug": "lithicore",
+      "name": "Sinowatt",
+      "slug": "sinowatt",
       "product_count": 1
     },
     {
-      "name": "DaVinci",
-      "slug": "davinci",
-      "product_count": 4
-    },
-    {
-      "name": "Hohm Tech",
-      "slug": "hohm-tech",
+      "name": "Stache Products",
+      "slug": "stache-products",
       "product_count": 1
     },
     {
-      "name": "Fogstar",
-      "slug": "fogstar",
-      "product_count": 3
+      "name": "TOPK",
+      "slug": "topk",
+      "product_count": 1
+    },
+    {
+      "name": "Vaper Empire",
+      "slug": "vaper-empire",
+      "product_count": 1
+    },
+    {
+      "name": "Vaporesso",
+      "slug": "vaporesso",
+      "product_count": 1
     },
     {
       "name": "Xtar",
@@ -171,8 +166,13 @@
       "product_count": 1
     },
     {
-      "name": "Sinowatt",
-      "slug": "sinowatt",
+      "name": "Yocan",
+      "slug": "yocan",
+      "product_count": 1
+    },
+    {
+      "name": "vapesoon",
+      "slug": "vapesoon",
       "product_count": 1
     }
   ],
@@ -200,6 +200,9 @@
     ],
     "Stache Products": [
       "SLIM"
+    ],
+    "Freeze Pipe": [
+      ""
     ],
     "Ooze": [
       "Quad Flex",
@@ -644,27 +647,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/pulsar-510-dl-20-mist-series-variable-voltage-vape-bar-3912.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/pulsar-510-dl-20-mist-series-variable-voltage-vape-bar-3912.webp"
-      },
-      "brand": "Pulsar",
-      "series": "510 DL"
-    },
-    {
-      "id": "pulsar-510-dl-20-3924",
-      "source_id": "3924",
-      "name": "510 DL 2.0",
-      "price_aud": 154.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_type": "internal",
-        "charging_port": "USB-C",
-        "voltage_control": "variable voltage",
-        "preheat": "yes",
-        "cartridge_compatibility": "510",
-        "pocket_size": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/pulsar-510-dl-20-3924.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/pulsar-510-dl-20-3924.webp"
       },
       "brand": "Pulsar",
       "series": "510 DL"
@@ -1953,27 +1935,6 @@
       "series": "Palm"
     },
     {
-      "id": "vaporesso-3-in-1-data-transmit-charging-cable-5372",
-      "source_id": "5372",
-      "name": "3 IN 1 DATA TRANSMIT & CHARGING CABLE",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "cable_length": "100cm",
-        "cable_length_ft": "3.3ft",
-        "max_current": "2.4A",
-        "connector_types": "Micro USB, USB-C, Lightning",
-        "data_transmission": "Yes",
-        "charging_function": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-3-in-1-data-transmit-charging-cable-5372.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-3-in-1-data-transmit-charging-cable-5372.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "3 in 1 Data Transmit & Charging Cable"
-    },
-    {
       "id": "vaporesso-3-in-1-data-transmit-charging-cable-12207",
       "source_id": "12207",
       "name": "3 IN 1 DATA TRANSMIT & CHARGING CABLE",
@@ -2097,87 +2058,6 @@
       "series": "INR-21700-P42A"
     },
     {
-      "id": "molicel-single-21700-p42a-inr-battery-12567",
-      "source_id": "12567",
-      "name": "Single 21700 P42A INR Battery",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_size": "21700",
-        "chemistry": "Li-ion",
-        "nominal_capacity": "4200mAh",
-        "continuous_discharge_current": "45A",
-        "voltage_nominal": "3.7V",
-        "voltage_max": "4.2V",
-        "protected": "No",
-        "style": "Flat Top",
-        "approximate_weight": "70g",
-        "positive": "Flat",
-        "diameter": "21.1 mm",
-        "length": "70.4 mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/molicel-single-21700-p42a-inr-battery-12567.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/molicel-single-21700-p42a-inr-battery-12567.webp"
-      },
-      "brand": "Molicel",
-      "series": "INR-21700-P42A"
-    },
-    {
-      "id": "innokin-endura-t18-ii-battery-6858",
-      "source_id": "6858",
-      "name": "ENDURA T18 II BATTERY",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1300mAh",
-        "wattage_output": "14W",
-        "resistance_range": "1.4ohm",
-        "charging_port": "Micro USB",
-        "height": "145mm",
-        "diameter": "18mm",
-        "material": "Stainless Steel",
-        "adjustable_airflow": "Yes",
-        "tank_capacity": "2.5ml",
-        "coil_compatibility": "Innokin Endura T18E Coils",
-        "voltage_output": "3.5V, 4.0V, 4.5V",
-        "connection": "510"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-endura-t18-ii-battery-6858.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-endura-t18-ii-battery-6858.webp"
-      },
-      "brand": "Innokin",
-      "series": "Endura T18 II"
-    },
-    {
-      "id": "innokin-endura-t18-6893",
-      "source_id": "6893",
-      "name": "ENDURA T18",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1300mAh",
-        "wattage_output": "14W",
-        "resistance_range": "1.4ohm",
-        "charging_port": "Micro USB",
-        "height": "145mm",
-        "diameter": "18mm",
-        "material": "Stainless Steel",
-        "adjustable_airflow": "Yes",
-        "tank_capacity": "2.5ml",
-        "coil_compatibility": "Innokin Endura T18E Coils",
-        "voltage_output": "3.5V, 4.0V, 4.5V",
-        "connection": "510"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-endura-t18-6893.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-endura-t18-6893.webp"
-      },
-      "brand": "Innokin",
-      "series": "Endura T18 II"
-    },
-    {
       "id": "innokin-endura-t18-ii-battery-12611",
       "source_id": "12611",
       "name": "ENDURA T18 II BATTERY",
@@ -2232,31 +2112,6 @@
       "series": "Endura T18 II"
     },
     {
-      "id": "nitecore-d4-battery-charger-6925",
-      "source_id": "6925",
-      "name": "D4 BATTERY CHARGER",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "charging_slots": "4",
-        "compatible_battery_types": "Li-ion, IMR, LiFePO4, Ni-MH, Ni-Cd",
-        "compatible_battery_sizes": "10340, 10350, 10440, 10500, 12340, 12500, 12650, 13450, 13500, 13650, 14350, 14430, 14500, 14650, 16500, 16340(RCR123), 16650, 17350, 17500, 17650, 17670, 18350, 18490, 18500, 18650, 18700, 20700, 21700, 22500, 22650, 25500, 26500, 26650",
-        "input_voltage": "AC 100-240V 50/60Hz 0.35A(MAX), DC 12V 1A",
-        "output_voltage": "4.2V ±1% / 3.7V ±1% / 1.48V ±1%",
-        "output_current": "375mA x 4 / 750mA x 2",
-        "display_screen": "LCD",
-        "features": "Automatic identification of Li-ion, Ni-MH and Ni-Cd batteries, IMR battery restoration, Overtime charging protection, Reverse polarity protection, Short circuit protection, Thermal protection",
-        "dimensions": "143mm x 99mm x 36mm",
-        "weight": "239g"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nitecore-d4-battery-charger-6925.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nitecore-d4-battery-charger-6925.webp"
-      },
-      "brand": "Nitecore",
-      "series": "D4"
-    },
-    {
       "id": "nitecore-d4-battery-charger-12622",
       "source_id": "12622",
       "name": "D4 BATTERY CHARGER",
@@ -2282,28 +2137,6 @@
       "series": "D4"
     },
     {
-      "id": "nitecore-i2-charger-6926",
-      "source_id": "6926",
-      "name": "I2 CHARGER",
-      "price_aud": 39.99,
-      "currency": "AUD",
-      "specs": {
-        "compatible_batteries": "Li-ion, IMR, Ni-MH, Ni-Cd",
-        "battery_sizes": "AA, AAA, C, D, 10340, 10350, 10440, 10500, 12340, 12500, 12650, 13450, 13500, 13650, 14350, 14430, 14500, 14650, 16500, 16340(RCR123), 16650, 17350, 17500, 17650, 17670, 18350, 18490, 18500, 18650, 22500, 22650, 25500, 26500, 26650",
-        "number_of_slots": "2",
-        "input_voltage": "AC 100-240V 50/60Hz, DC 12V",
-        "output_voltage": "4.2V ±1% / 1.48V ±1%",
-        "output_current": "500mA x 2 / 1000mA x 1",
-        "features": "Automatic identification of Li-ion, Ni-MH and Ni-Cd batteries, Charging optimization for IMR batteries, Three charging modes (CC, CV and Trickle Charge), Automatically detects battery status and selects the appropriate voltage and charging mode, Automatically stops charging when complete, Over-charge prevention, Temperature monitoring, Reverse polarity protection, Designed for optimal heat dissipation, Certified by RoHS, CE, FCC and CEC"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nitecore-i2-charger-6926.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nitecore-i2-charger-6926.webp"
-      },
-      "brand": "Nitecore",
-      "series": "Intellicharger i2"
-    },
-    {
       "id": "nitecore-i2-charger-12623",
       "source_id": "12623",
       "name": "I2 Charger",
@@ -2324,30 +2157,6 @@
       },
       "brand": "Nitecore",
       "series": "Intellicharger i2"
-    },
-    {
-      "id": "nitecore-i4-battery-charger-6927",
-      "source_id": "6927",
-      "name": "I4 BATTERY CHARGER",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "charging_slots": "4",
-        "compatible_batteries": "Li-ion, IMR, Ni-MH, Ni-Cd",
-        "compatible_battery_sizes": "AA, AAA, C, D, 10340, 10350, 10440, 10500, 12340, 12500, 12650, 13450, 13500, 13650, 14350, 14430, 14500, 14650, 16500, 16340(RCR123), 16650, 17350, 17500, 17650, 17670, 18350, 18490, 18500, 18650, 18700, 20700, 21700, 22500, 22650, 25500, 26500, 26650",
-        "input_voltage": "AC 100-240V 50/60Hz 0.25A(MAX), DC 12V 1A",
-        "output_voltage": "4.2V ± 1% / 1.48V ± 1%",
-        "output_current": "375mA x 4 / 750mA x 2",
-        "features": "Automatic identification of Li-ion, Ni-MH and Ni-Cd batteries, Charging status LEDs, Overcharge protection, Reverse polarity protection, Designed for optimal heat dissipation",
-        "dimensions": "139mm x 96mm x 36mm",
-        "weight": "156g"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nitecore-i4-battery-charger-6927.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nitecore-i4-battery-charger-6927.webp"
-      },
-      "brand": "Nitecore",
-      "series": "Intellicharger i4"
     },
     {
       "id": "nitecore-i4-battery-charger-12624",
@@ -2372,28 +2181,6 @@
       },
       "brand": "Nitecore",
       "series": "Intellicharger i4"
-    },
-    {
-      "id": "nitecore-d2-battery-charger-6928",
-      "source_id": "6928",
-      "name": "D2 BATTERY CHARGER",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "input_voltage": "AC 100-240V 50/60Hz 0.25A(MAX) 8W; DC 12V 1A",
-        "output_voltage": "4.2V ± 1% / 3.7V ± 1%",
-        "output_current": "500mA x 2 / 1000mA x 1",
-        "compatible_with": "Li-ion / IMR / LiFePO4: 10340, 10350, 10440, 10500, 12340, 12500, 12650, 13450, 13500, 13650, 14350, 14430, 14500, 14650, 16500, 16340(RCR123), 16650, 17350, 17500, 17650, 17670, 18350, 18490, 18500, 18650, 18700, 20700, 21700, 22500, 22650, 25500, 26500, 26650; Ni-MH / Ni-Cd: AA, AAA, AAAA, C, D",
-        "dimensions": "143mm x 74mm x 36mm",
-        "weight": "168g",
-        "features": "Automatic identification of Li-ion, Ni-MH and Ni-Cd rechargeable batteries; Charging optimization for IMR batteries; Integrated LCD panel clearly displays charging parameters and progress; Two conveniently located side buttons allow easy selection of specific battery types and charging parameters; Intelligent circuitry detects the battery type and status before entering automatic charge mode (CC, CV, dV/dt); Automatically detects battery power status and selects the appropriate voltage and charge mode (with the exception of LiFePO4 batteries which require manual selection); Compatible with LiFePO4 batteries; Automatically stops charging when complete; Features over-charge prevention to protect batteries; Features temperature monitoring to prevent overheating; Made from durable ABS (fire retardant / flame resistant); Features reverse polarity protection; Designed for optimal heat dissipation; Certified by RoHS, CE, FCC and CEC"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nitecore-d2-battery-charger-6928.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nitecore-d2-battery-charger-6928.webp"
-      },
-      "brand": "Nitecore",
-      "series": "D2"
     },
     {
       "id": "nitecore-d2-battery-charger-2-bay-12341",
@@ -2536,30 +2323,6 @@
       "series": "UMS4"
     },
     {
-      "id": "voom-portable-charging-case-6992",
-      "source_id": "6992",
-      "name": "PORTABLE CHARGING CASE",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1200mAh",
-        "charging_time": "1.5 hours",
-        "material": "Aluminum",
-        "dimensions": "100mm x 40mm x 20mm",
-        "weight": "80g",
-        "charging_port": "USB-C",
-        "indicator": "LED",
-        "compatible_with": "VOOM Pods",
-        "color": "Grey"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-portable-charging-case-6992.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-portable-charging-case-6992.webp"
-      },
-      "brand": "VOOM",
-      "series": "PCC"
-    },
-    {
       "id": "voom-single-pcc-7024",
       "source_id": "7024",
       "name": "Single PCC",
@@ -2639,30 +2402,6 @@
       "series": "PCC"
     },
     {
-      "id": "voom-device-kit-6993",
-      "source_id": "6993",
-      "name": "Device Kit",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "320mAh",
-        "charging_time": "45 minutes",
-        "charging_port": "Proprietary Magnetic Charger",
-        "pod_capacity": "1.2ml",
-        "dimensions": "100mm x 15mm x 7.2mm",
-        "weight": "16.3g",
-        "material": "Aluminum Alloy",
-        "activation": "Draw Activated",
-        "available_colors": "Black"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-device-kit-6993.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-device-kit-6993.webp"
-      },
-      "brand": "VOOM",
-      "series": "Device Kit"
-    },
-    {
       "id": "voom-device-7026",
       "source_id": "7026",
       "name": "DEVICE",
@@ -2732,25 +2471,6 @@
       "series": "V-Pack II"
     },
     {
-      "id": "geekvape-e100-510-adaptor-8326",
-      "source_id": "8326",
-      "name": "E100 510 Adaptor",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "adapter_type": "510 adapter",
-        "compatible_with": "GeekVape E100 (Aegis Eteno) Kit",
-        "material": "Metal",
-        "thread": "510"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-e100-510-adaptor-8326.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-e100-510-adaptor-8326.webp"
-      },
-      "brand": "GeekVape",
-      "series": "E100 510 Adapter"
-    },
-    {
       "id": "geekvape-e100-510-adaptor-12270",
       "source_id": "12270",
       "name": "E100 510 Adaptor",
@@ -2769,26 +2489,6 @@
       },
       "brand": "GeekVape",
       "series": "E100 510 Adapter"
-    },
-    {
-      "id": "geekvape-e100-510-adapter-8672",
-      "source_id": "8672",
-      "name": "E100 510 Adapter",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "adapter_type": "510 Adapter",
-        "compatible_with": "GeekVape E100 (Aegis Eteno) Kit",
-        "connection": "510 Thread",
-        "material": "Metal",
-        "color": "Black"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-e100-510-adapter-8672.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-e100-510-adapter-8672.webp"
-      },
-      "brand": "GeekVape",
-      "series": "E100"
     },
     {
       "id": "geekvape-e100-510-adapter-12357",
@@ -2892,27 +2592,6 @@
       "series": "21700"
     },
     {
-      "id": "aspire-li-ion-21700-4000mah-vape-battery-12218",
-      "source_id": "12218",
-      "name": "LI-ION 21700 4000mAh Vape Battery",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_size": "21700",
-        "battery_capacity": "4000mAh",
-        "battery_voltage": "3.7V",
-        "battery_chemistry": "Li-ion",
-        "max_continuous_discharge_current": "40A",
-        "rechargeable": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-li-ion-21700-4000mah-vape-battery-12218.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-li-ion-21700-4000mah-vape-battery-12218.webp"
-      },
-      "brand": "Aspire",
-      "series": "21700"
-    },
-    {
       "id": "aspire-breeze-vape-charging-dock-10990",
       "source_id": "10990",
       "name": "Breeze Vape Charging Dock",
@@ -2928,26 +2607,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-breeze-vape-charging-dock-10990.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-breeze-vape-charging-dock-10990.webp"
-      },
-      "brand": "Aspire",
-      "series": "Breeze"
-    },
-    {
-      "id": "aspire-breeze-vape-charging-dock-12206",
-      "source_id": "12206",
-      "name": "Breeze Vape Charging Dock",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "type": "charging dock",
-        "compatible_with": "Aspire Breeze, Aspire Breeze 2",
-        "charging_method": "dock",
-        "material": "plastic",
-        "color": "black"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-breeze-vape-charging-dock-12206.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-breeze-vape-charging-dock-12206.webp"
       },
       "brand": "Aspire",
       "series": "Breeze"
@@ -2992,50 +2651,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-500-mah-11333.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-500-mah-11333.webp"
-      },
-      "brand": "Aspire",
-      "series": "USB Charger"
-    },
-    {
-      "id": "aspire-usb-charger-1000-mah-12612",
-      "source_id": "12612",
-      "name": "USB CHARGER 1000 MAH",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "type": "USB",
-        "charging_current": "1000mAh",
-        "input_voltage": "5V",
-        "output_voltage": "4.2V",
-        "connector_type": "eGo",
-        "overcharge_protection": "Yes",
-        "short_circuit_protection": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-1000-mah-12612.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-1000-mah-12612.webp"
-      },
-      "brand": "Aspire",
-      "series": "USB Charger"
-    },
-    {
-      "id": "aspire-usb-charger-500-mah-12619",
-      "source_id": "12619",
-      "name": "USB CHARGER 500 MAH",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "type": "USB",
-        "charging_current": "1000mAh",
-        "input_voltage": "5V",
-        "output_voltage": "4.2V",
-        "connector_type": "eGo",
-        "overcharge_protection": "Yes",
-        "short_circuit_protection": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-500-mah-12619.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-usb-charger-500-mah-12619.webp"
       },
       "brand": "Aspire",
       "series": "USB Charger"
@@ -3092,26 +2707,6 @@
       "series": "Wall Adapter"
     },
     {
-      "id": "aspire-wall-adapter-12617",
-      "source_id": "12617",
-      "name": "WALL ADAPTER",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "plug_type": "UK",
-        "output_current": "1A",
-        "output_voltage": "5V",
-        "input_voltage": "100-240V",
-        "usb_port": "USB-A"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-wall-adapter-12617.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-wall-adapter-12617.webp"
-      },
-      "brand": "Aspire",
-      "series": "Wall Adapter"
-    },
-    {
       "id": "aspire-k4-battery-11335",
       "source_id": "11335",
       "name": "K4 Battery",
@@ -3130,29 +2725,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-k4-battery-11335.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-k4-battery-11335.webp"
-      },
-      "brand": "Aspire",
-      "series": "K4"
-    },
-    {
-      "id": "aspire-k4-battery-12620",
-      "source_id": "12620",
-      "name": "K4 Battery",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2000mAh",
-        "battery_type": "internal",
-        "wattage": "55W",
-        "diameter": "22mm",
-        "length": "84mm",
-        "material": "carbon fiber",
-        "thread": "510",
-        "voltage_output": "4.2V"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-k4-battery-12620.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-k4-battery-12620.webp"
       },
       "brand": "Aspire",
       "series": "K4"
@@ -3185,33 +2757,6 @@
       "series": "K2"
     },
     {
-      "id": "aspire-k2-battery-12689",
-      "source_id": "12689",
-      "name": "K2 Battery",
-      "price_aud": 34.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "800mAh",
-        "voltage_output": "4.2V",
-        "charging_port": "Micro-USB",
-        "height": "84 mm",
-        "diameter": "15 mm",
-        "material": "Stainless Steel",
-        "thread": "510",
-        "resistance_range": "1.6-2.4ohm",
-        "overcharge_protection": "Yes",
-        "short_circuit_protection": "Yes",
-        "low_voltage_protection": "Yes",
-        "cut_off_time": "10s"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-k2-battery-12689.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-k2-battery-12689.webp"
-      },
-      "brand": "Aspire",
-      "series": "K2"
-    },
-    {
       "id": "aspire-k3-battery-11337",
       "source_id": "11337",
       "name": "K3 BATTERY",
@@ -3233,32 +2778,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-k3-battery-11337.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-k3-battery-11337.webp"
-      },
-      "brand": "Aspire",
-      "series": "K3"
-    },
-    {
-      "id": "aspire-k3-battery-12690",
-      "source_id": "12690",
-      "name": "K3 BATTERY",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1200mAh",
-        "voltage_output": "5.5V",
-        "charging_port": "Micro-USB",
-        "height": "84mm",
-        "diameter": "18mm",
-        "material": "Stainless Steel",
-        "thread": "510",
-        "overcharge_protection": "Yes",
-        "overheat_protection": "Yes",
-        "short_circuit_protection": "Yes",
-        "led_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-k3-battery-12690.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-k3-battery-12690.webp"
       },
       "brand": "Aspire",
       "series": "K3"

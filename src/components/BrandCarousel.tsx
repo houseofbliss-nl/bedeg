@@ -1,10 +1,25 @@
-import { useRef, useState, useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { brandImage, onImageError } from "@/lib/data";
+
+/*
+ * Carrousel de marques façon auvaper (relevé à la source 06/12,
+ * `carousel-images-with-text`) : tuiles 4 par ligne desktop (gap 22px),
+ * zoom au survol, flèches rondes dans le head, mobile = slide.
+ * Nos marques, nos logos.
+ */
+
+interface Brand {
+  slug: string;
+  label: string;
+}
 
 export function BrandCarousel() {
   const scrollerRef = useRef<HTMLDivElement>(null);
-  const [brands, setBrands] = useState<{ slug: string; label: string }[]>([]);
+  const [brands, setBrands] = useState<Brand[]>([]);
+  const [canPrev, setCanPrev] = useState(false);
+  const [canNext, setCanNext] = useState(false);
 
   useEffect(() => {
     fetch("/data/brands.json")
@@ -13,54 +28,81 @@ export function BrandCarousel() {
       .catch(() => setBrands([]));
   }, []);
 
+  const updateArrows = () => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    setCanPrev(el.scrollLeft > 4);
+    setCanNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+  };
+
+  useEffect(() => {
+    updateArrows();
+  }, [brands]);
+
+  const scrollBy = (mult: number) => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    el.scrollBy({ left: mult * el.clientWidth * 0.8, behavior: "smooth" });
+  };
+
   if (brands.length === 0) return null;
-  const scrollBy = (amount: number) =>
-    scrollerRef.current?.scrollBy({ left: amount, behavior: "smooth" });
 
   return (
-    <section className="space-y-4">
+    <section className="space-y-6">
       <div className="flex items-center justify-between px-4 md:px-6">
-        <h2 className="text-xl md:text-2xl font-bold text-[#F4F4F5]">Top Brands</h2>
-        <div className="hidden md:flex items-center gap-2">
+        <h2 className="vl-carousel-head-title text-[#F4F4F5] uppercase">
+          Top Brands
+        </h2>
+        <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={() => scrollBy(-300)}
+            onClick={() => scrollBy(-1)}
             aria-label="Scroll left"
-            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#2A2A33]"
+            disabled={!canPrev}
+            className="vl-arrow-circle"
           >
-            <ArrowLeft className="h-4 w-4" />
+            <ArrowLeft className="h-4 w-4" strokeWidth={2} />
           </button>
           <button
             type="button"
-            onClick={() => scrollBy(300)}
+            onClick={() => scrollBy(1)}
             aria-label="Scroll right"
-            className="h-9 w-9 rounded-full flex items-center justify-center hover:bg-[#2A2A33]"
+            disabled={!canNext}
+            className="vl-arrow-circle"
           >
-            <ArrowRight className="h-4 w-4" />
+            <ArrowRight className="h-4 w-4" strokeWidth={2} />
           </button>
         </div>
       </div>
 
       <div
         ref={scrollerRef}
-        className="flex overflow-x-auto px-4 md:px-6 pb-2"
-        style={{ scrollSnapType: "x mandatory", WebkitOverflowScrolling: "touch" }}
+        onScroll={updateArrows}
+        className="vl-carousel-scroll flex gap-[22px] px-4 md:px-6"
       >
         {brands.map((b) => (
-          <div
+          <Link
             key={b.slug}
-            aria-label={b.label}
-            className="shrink-0 basis-1/2 md:basis-1/3 h-44 md:h-48 px-3 flex items-center justify-center"
-            style={{ scrollSnapAlign: "start" }}
+            to="/products/e-cigarettes"
+            search={{ brand: b.label }}
+            className="vl-carousel-tile w-[86vw] max-w-[360px] sm:w-[calc((100%-22px)/2)] lg:w-[calc((100%-66px)/4)]"
           >
-            <img
-              src={brandImage(b.slug)}
-              alt={b.label}
-              loading="lazy"
-              onError={onImageError}
-              className="h-32 md:h-36 max-w-full object-contain"
-            />
-          </div>
+            <div
+              className="vl-carousel-tile__image bg-[#F4F4F5]"
+              style={{ aspectRatio: "3 / 2" }}
+            >
+              <img
+                src={brandImage(b.slug)}
+                alt={b.label}
+                loading="lazy"
+                onError={onImageError}
+                style={{ objectFit: "contain", padding: "18%" }}
+              />
+            </div>
+            <div className="vl-carousel-tile__title font-bold tracking-[0.08em] uppercase">
+              {b.label}
+            </div>
+          </Link>
         ))}
       </div>
     </section>

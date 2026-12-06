@@ -1,14 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Hero } from "@/components/Hero";
 import { CategoryCarousel } from "@/components/CategoryCarousel";
-import { TrendingProducts } from "@/components/TrendingProducts";
 import { BrandCarousel } from "@/components/BrandCarousel";
+import { PromoBanner } from "@/components/PromoBanner";
+import { TrendingProducts } from "@/components/TrendingProducts";
+import { ScrollingTicker } from "@/components/ScrollingTicker";
 import { Reassurance } from "@/components/Reassurance";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Vape Spot — Premium Vape Catalogue" },
+      { title: "Vapor Lane — Premium Vape Catalogue" },
       { name: "description", content: "Browse our curated catalogue and order via Telegram." },
     ],
   }),
@@ -21,9 +23,11 @@ function Home() {
       <Hero />
       <div className="max-w-7xl mx-auto w-full space-y-10">
         <CategoryCarousel />
-        <TrendingProducts />
         <BrandCarousel />
+        <PromoBanner />
+        <TrendingProducts />
       </div>
+      <ScrollingTicker />
       <Reassurance />
     </div>
   );

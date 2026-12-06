@@ -13,7 +13,7 @@
     },
     {
       "name": "Storz & Bickel",
-      "slug": "storz-&-bickel",
+      "slug": "storz-bickel",
       "product_count": 4
     },
     {
@@ -31,6 +31,9 @@
     "Storz & Bickel": [
       "Volcano Hybrid",
       "Volcano Classic"
+    ],
+    "Retro Vapes": [
+      ""
     ]
   },
   "products": [

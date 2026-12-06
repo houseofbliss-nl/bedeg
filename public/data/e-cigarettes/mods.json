@@ -6,44 +6,19 @@
   "file": "e-cigarettes/mods.json",
   "brands": [
     {
-      "name": "Yocan",
-      "slug": "yocan",
-      "product_count": 6
-    },
-    {
-      "name": "Eleaf",
-      "slug": "eleaf",
-      "product_count": 15
-    },
-    {
-      "name": "G Pen",
-      "slug": "g-pen",
-      "product_count": 1
-    },
-    {
-      "name": "Vaporesso",
-      "slug": "vaporesso",
-      "product_count": 21
-    },
-    {
-      "name": "Innokin",
-      "slug": "innokin",
-      "product_count": 14
-    },
-    {
-      "name": "SnowWolf",
-      "slug": "snowwolf",
-      "product_count": 1
+      "name": "GeekVape",
+      "slug": "geekvape",
+      "product_count": 28
     },
     {
       "name": "VooPoo",
       "slug": "voopoo",
-      "product_count": 29
+      "product_count": 22
     },
     {
-      "name": "Uwell",
-      "slug": "uwell",
-      "product_count": 4
+      "name": "Vaporesso",
+      "slug": "vaporesso",
+      "product_count": 19
     },
     {
       "name": "SMOK",
@@ -51,18 +26,33 @@
       "product_count": 18
     },
     {
+      "name": "Eleaf",
+      "slug": "eleaf",
+      "product_count": 14
+    },
+    {
+      "name": "Innokin",
+      "slug": "innokin",
+      "product_count": 14
+    },
+    {
       "name": "Aspire",
       "slug": "aspire",
-      "product_count": 18
+      "product_count": 13
     },
     {
-      "name": "TECC",
-      "slug": "tecc",
-      "product_count": 3
+      "name": "Yocan",
+      "slug": "yocan",
+      "product_count": 6
     },
     {
-      "name": "iJoy",
-      "slug": "ijoy",
+      "name": "Steam Crave",
+      "slug": "steam-crave",
+      "product_count": 5
+    },
+    {
+      "name": "Lost Vape",
+      "slug": "lost-vape",
       "product_count": 4
     },
     {
@@ -71,19 +61,19 @@
       "product_count": 4
     },
     {
-      "name": "GeekVape",
-      "slug": "geekvape",
-      "product_count": 36
+      "name": "Uwell",
+      "slug": "uwell",
+      "product_count": 4
     },
     {
-      "name": "Steam Crave",
-      "slug": "steam-crave",
-      "product_count": 5
+      "name": "iJoy",
+      "slug": "ijoy",
+      "product_count": 4
     },
     {
-      "name": "DotMod",
-      "slug": "dotmod",
-      "product_count": 1
+      "name": "TECC",
+      "slug": "tecc",
+      "product_count": 3
     },
     {
       "name": "Cthulhu",
@@ -91,13 +81,18 @@
       "product_count": 1
     },
     {
-      "name": "Vaperz Cloud",
-      "slug": "vaperz-cloud",
+      "name": "DotMod",
+      "slug": "dotmod",
       "product_count": 1
     },
     {
-      "name": "Suicide Mods",
-      "slug": "suicide-mods",
+      "name": "FreeMax",
+      "slug": "freemax",
+      "product_count": 1
+    },
+    {
+      "name": "G Pen",
+      "slug": "g-pen",
       "product_count": 1
     },
     {
@@ -106,13 +101,18 @@
       "product_count": 1
     },
     {
-      "name": "Lost Vape",
-      "slug": "lost-vape",
-      "product_count": 4
+      "name": "SnowWolf",
+      "slug": "snowwolf",
+      "product_count": 1
     },
     {
-      "name": "FreeMax",
-      "slug": "freemax",
+      "name": "Suicide Mods",
+      "slug": "suicide-mods",
+      "product_count": 1
+    },
+    {
+      "name": "Vaperz Cloud",
+      "slug": "vaperz-cloud",
       "product_count": 1
     }
   ],
@@ -123,6 +123,9 @@
     "Eleaf": [
       "iStick",
       "BASAL"
+    ],
+    "G Pen": [
+      ""
     ],
     "Vaporesso": [
       "GTX",
@@ -207,8 +210,17 @@
       "Hadron",
       "Titan"
     ],
+    "DotMod": [
+      ""
+    ],
+    "Cthulhu": [
+      ""
+    ],
     "Vaperz Cloud": [
       "SAN AIO DNA80C"
+    ],
+    "Suicide Mods": [
+      ""
     ],
     "LVE": [
       "Boson DNA80C"
@@ -586,36 +598,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/eleaf-istick-basic-kit-with-gs-air-2-tank-2300mah-7826.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/eleaf-istick-basic-kit-with-gs-air-2-tank-2300mah-7826.webp"
-      },
-      "brand": "Eleaf",
-      "series": "iStick"
-    },
-    {
-      "id": "eleaf-istick-i40-mod-8748",
-      "source_id": "8748",
-      "name": "iStick i40 Mod",
-      "price_aud": 104.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2600mAh",
-        "wattage_range": "1-40W",
-        "resistance_range": "0.3-3.5ohm",
-        "charging_port": "USB Type-C",
-        "height": "77.6mm",
-        "width": "34.8mm",
-        "depth": "25.2mm",
-        "weight": "115g",
-        "material": "Zinc Alloy",
-        "display": "OLED",
-        "adjustable_airflow": "Yes",
-        "overtime_protection": "Yes",
-        "short_circuit_protection": "Yes",
-        "overcharge_protection": "Yes",
-        "overdischarge_protection": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/eleaf-istick-i40-mod-8748.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/eleaf-istick-i40-mod-8748.webp"
       },
       "brand": "Eleaf",
       "series": "iStick"
@@ -1100,63 +1082,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-80-s-vape-kit-itank-2-version-7028.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-80-s-vape-kit-itank-2-version-7028.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Gen"
-    },
-    {
-      "id": "vaporesso-gen-se-itank-t-kit-7411",
-      "source_id": "7411",
-      "name": "Gen SE (iTank T) Kit",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "tank_capacity": "3.5ml",
-        "battery_capacity": "2000mAh",
-        "coil_compatibility": "GTX Coils",
-        "charging_port": "USB Type-C",
-        "wattage_range": "5-40W",
-        "resistance_range": "0.3-1.2ohm",
-        "dimensions": "117.4mm x 34.7mm x 25.9mm",
-        "material": "Zinc Alloy",
-        "display": "0.91\" OLED Screen",
-        "fill_type": "Top Filling",
-        "airflow": "Adjustable Bottom Airflow",
-        "weight": "72g"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-se-itank-t-kit-7411.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-se-itank-t-kit-7411.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Gen"
-    },
-    {
-      "id": "vaporesso-gen-max-itank-t-kit-7412",
-      "source_id": "7412",
-      "name": "Gen Max (iTank T) Kit",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "tank_capacity": "8ml",
-        "battery_type": "External",
-        "battery_quantity": "2",
-        "compatible_batteries": "18650",
-        "wattage": "5-220W",
-        "display": "TFT Screen",
-        "chipset": "AXON",
-        "coil_compatibility": "GTi Coils",
-        "charging_port": "USB Type-C",
-        "material": "Zinc Alloy",
-        "resistance_range": "0.1-5.0ohm",
-        "thread": "510",
-        "height": "146.1mm",
-        "width": "34mm",
-        "length": "53mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-max-itank-t-kit-7412.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-max-itank-t-kit-7412.webp"
       },
       "brand": "Vaporesso",
       "series": "Gen"
@@ -2105,62 +2030,6 @@
       "series": "Drag"
     },
     {
-      "id": "voopoo-drag-4-kit-6692",
-      "source_id": "6692",
-      "name": "DRAG 4 KIT",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "material": "Zinc Alloy, Leather, Wood",
-        "dimensions": "52.4 x 25.4 x 147.3 mm",
-        "weight": "162 g",
-        "battery_type": "Dual 18650",
-        "wattage_range": "5-177W",
-        "voltage_range": "3.2-8.4V",
-        "resistance_range": "0.05-3.0Ω",
-        "charging": "USB Type-C",
-        "tank_capacity": "5.5ml",
-        "filling_type": "Top Filling",
-        "airflow": "Adjustable Top Airflow",
-        "coil_compatibility": "VooPoo PnP Coils",
-        "display": "TFT Color Screen",
-        "chipset": "GENE.TT 2.0",
-        "available_colors": "Black Walnut, Gunmetal Rosewood, Pale Gold Walnut, Gunmetal Tropical Orange, Gunmetal Ocean Blue, Black Forest"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-kit-6692.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-kit-6692.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Drag"
-    },
-    {
-      "id": "voopoo-drag-5-mod-6693",
-      "source_id": "6693",
-      "name": "DRAG 5 MOD",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-80W",
-        "battery_type": "External",
-        "battery_quantity": "1",
-        "battery_size": "18650",
-        "charging_port": "USB Type-C",
-        "screen": "TFT",
-        "height": "89 mm",
-        "width": "51 mm",
-        "depth": "28 mm",
-        "material": "Zinc Alloy, Leather",
-        "chipset": "GENE.TT 2.0"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-mod-6693.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-mod-6693.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Drag"
-    },
-    {
       "id": "voopoo-drag-5-kit-6694",
       "source_id": "6694",
       "name": "DRAG 5 KIT",
@@ -2182,32 +2051,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-kit-6694.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-kit-6694.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Drag"
-    },
-    {
-      "id": "voopoo-drag-m100s-mod-6695",
-      "source_id": "6695",
-      "name": "DRAG M100S MOD",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_type": "Single 18650 / 21700",
-        "wattage_range": "5-100W",
-        "resistance_range": "0.05-3.0Ω",
-        "charging_current": "5V/2.5A",
-        "material": "Zinc Alloy, Dark Wood / Matte Finish",
-        "display": "TFT",
-        "chipset": "GENE.TT 2.0",
-        "thread": "510",
-        "dimensions": "90mm x 36mm x 30mm",
-        "weight": "125g",
-        "available_colors": "Black & Darkwood, Cyan & Blue, Red & Black, Silver & Black, Antique Bronze, Gunmetal"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-mod-6695.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-mod-6695.webp"
       },
       "brand": "VooPoo",
       "series": "Drag"
@@ -2235,31 +2078,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-kit-6696.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-kit-6696.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Drag"
-    },
-    {
-      "id": "voopoo-drag-5-uforce-x-tank-kit-7414",
-      "source_id": "7414",
-      "name": "Drag 5 (Uforce-X Tank) Kit",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "tank_capacity": "5.5ml",
-        "battery_type": "Dual 18650",
-        "wattage_range": "5-200W",
-        "resistance_range": "0.05-3.0Ω",
-        "charging_current": "5V/2A",
-        "material": "Zinc Alloy + Leather + PCTG",
-        "thread": "510",
-        "compatible_coils": "PnP Coils",
-        "tank_model": "Uforce-X Tank",
-        "chipset": "GENE.TT 2.0 Chip"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-uforce-x-tank-kit-7414.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-uforce-x-tank-kit-7414.webp"
       },
       "brand": "VooPoo",
       "series": "Drag"
@@ -2314,30 +2132,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-vape-kit-2-batteries-included-11742.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-vape-kit-2-batteries-included-11742.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Drag"
-    },
-    {
-      "id": "voopoo-drag-4-mod-12577",
-      "source_id": "12577",
-      "name": "DRAG 4 MOD",
-      "price_aud": 119.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-177W",
-        "voltage": "3.2-8.4V",
-        "resistance": "0.05-3.0Ω",
-        "battery": "Dual 18650",
-        "material": "Zinc Alloy, Leather, Solid Woody (or Resin)",
-        "charging": "USB Type-C",
-        "display": "TFT Color Screen",
-        "size": "52.4 x 25.4 x 89mm",
-        "chipset": "GENE.TT 2.0"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-mod-12577.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-mod-12577.webp"
       },
       "brand": "VooPoo",
       "series": "Drag"
@@ -2429,32 +2223,6 @@
       "series": "Vinci"
     },
     {
-      "id": "voopoo-argus-mt-mod-6697",
-      "source_id": "6697",
-      "name": "ARGUS MT MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-100W",
-        "battery_type": "internal",
-        "battery_capacity": "3000mAh",
-        "charging_port": "USB Type-C",
-        "material": "Leather & Zinc Alloy",
-        "display": "TFT Color Screen",
-        "chipset": "GENE.TT 2.0 Chip",
-        "resistance_range": "0.05-3.0Ω",
-        "thread": "510",
-        "protection_features": "Overtime Protection, Low Battery Protection, Overcharge Protection, Over Current Protection, Short-Circuit Protection, Over-Heating Protection",
-        "available_colors": "Dark Bronze, Graphite, Carbon Fiber, Lime Green, Pearl White"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-mod-6697.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-mod-6697.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus"
-    },
-    {
       "id": "voopoo-argus-mt-kit-6698",
       "source_id": "6698",
       "name": "ARGUS MT KIT",
@@ -2504,33 +2272,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-uforce-l-kit-6723.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-uforce-l-kit-6723.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus"
-    },
-    {
-      "id": "voopoo-argus-gt2-box-mod-6724",
-      "source_id": "6724",
-      "name": "ARGUS GT2 BOX MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "200W",
-        "chipset": "GENE.TT 2.0",
-        "material": "Zinc Alloy, Leather",
-        "battery_type": "Dual 18650",
-        "charging_type": "USB Type-C",
-        "display": "TFT Color Screen",
-        "resistance_range": "0.05-3.0Ω",
-        "operating_modes": "Smart, RBA, Turbo, TC",
-        "protection_features": "Overtime Protection, Low Battery Protection, Overcharge Protection, Over Current Protection, Short Circuit Protection, Over-Heating Protection",
-        "height": "90 mm",
-        "width": "29 mm",
-        "depth": "54 mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-gt2-box-mod-6724.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-gt2-box-mod-6724.webp"
       },
       "brand": "VooPoo",
       "series": "Argus"
@@ -3315,33 +3056,6 @@
       "series": "Puxos"
     },
     {
-      "id": "aspire-puxos-mod-10662",
-      "source_id": "10662",
-      "name": "PUXOS MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "80W",
-        "battery_type": "18650 / 20700 / 21700",
-        "height": "83 mm",
-        "width": "48 mm",
-        "depth": "30 mm",
-        "display": "OLED",
-        "resistance_range": "0.1-3.5ohm",
-        "voltage_range": "0.5-8.4V",
-        "modes": "VW / VV / Bypass / CPS / TC / TCR",
-        "temperature_range": "200-600°F / 100-315°C",
-        "charging": "Micro USB",
-        "material": "Zinc Alloy"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-puxos-mod-10662.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-puxos-mod-10662.webp"
-      },
-      "brand": "Aspire",
-      "series": "Puxos"
-    },
-    {
       "id": "aspire-puxos-80100w-tc-kit-with-cleito-pro-10663",
       "source_id": "10663",
       "name": "Puxos 80/100W TC Kit with Cleito Pro",
@@ -3371,31 +3085,6 @@
       },
       "brand": "Aspire",
       "series": "Puxos"
-    },
-    {
-      "id": "aspire-feedlink-mod-4672",
-      "source_id": "4672",
-      "name": "Feedlink Mod",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "mod_type": "squonk",
-        "battery_type": "18650",
-        "wattage_range": "80W",
-        "material": "zinc alloy",
-        "height": "87 mm",
-        "width": "48 mm",
-        "depth": "30 mm",
-        "weight": "110 g",
-        "connector": "510",
-        "juice_capacity": "7 ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-mod-4672.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-mod-4672.webp"
-      },
-      "brand": "Aspire",
-      "series": "Feedlink Revvo"
     },
     {
       "id": "aspire-feedlink-mod-10664",
@@ -3447,64 +3136,6 @@
       },
       "brand": "Aspire",
       "series": "Feedlink Revvo"
-    },
-    {
-      "id": "aspire-feedlink-mod-12021",
-      "source_id": "12021",
-      "name": "Feedlink Mod",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "mod_type": "squonk",
-        "battery_type": "18650",
-        "wattage_range": "80W",
-        "material": "zinc alloy",
-        "height": "87 mm",
-        "width": "48 mm",
-        "depth": "30 mm",
-        "weight": "110 g",
-        "connector": "510",
-        "juice_capacity": "7 ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-mod-12021.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-mod-12021.webp"
-      },
-      "brand": "Aspire",
-      "series": "Feedlink Revvo"
-    },
-    {
-      "id": "aspire-rover-plus-mod-6573",
-      "source_id": "6573",
-      "name": "ROVER PLUS MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "1-100W",
-        "temperature_range": "200-600°F / 100-315°C",
-        "battery_type": "Internal",
-        "battery_capacity": "3000mAh",
-        "charging_port": "USB Type-C",
-        "screen": "OLED",
-        "height": "85 mm",
-        "width": "46 mm",
-        "depth": "26 mm",
-        "material": "Zinc Alloy",
-        "resistance_range": "0.05-3.5ohm",
-        "modes": "VW/VV/BYPASS/TC/CPS",
-        "overtime_protection": "10s",
-        "short_circuit_protection": "Yes",
-        "overheat_protection": "Yes",
-        "low_voltage_protection": "Yes",
-        "overcharge_protection": "Yes",
-        "overdischarge_protection": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-mod-6573.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-mod-6573.webp"
-      },
-      "brand": "Aspire",
-      "series": "Rover Plus"
     },
     {
       "id": "aspire-rover-plus-mod-11196",
@@ -3559,32 +3190,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-kit-11197.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-kit-11197.webp"
-      },
-      "brand": "Aspire",
-      "series": "Rover Plus"
-    },
-    {
-      "id": "aspire-rover-plus-mod-12558",
-      "source_id": "12558",
-      "name": "ROVER PLUS MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "1-100W",
-        "temperature_range": "200-600°F / 100-315°C",
-        "battery_type": "18650",
-        "screen_type": "TFT Color Screen",
-        "height": "85 mm",
-        "width": "49 mm",
-        "depth": "26 mm",
-        "material": "Zinc Alloy",
-        "charging_port": "USB Type-C",
-        "resistance_range": "0.05-3.5ohm",
-        "modes": "VW/VV/BYPASS/TC/CPS"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-mod-12558.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-mod-12558.webp"
       },
       "brand": "Aspire",
       "series": "Rover Plus"
@@ -4113,62 +3718,6 @@
       "series": "K3 Quick Start Kit"
     },
     {
-      "id": "geekvape-aegis-solo-3-s100-box-mod-5906",
-      "source_id": "5906",
-      "name": "Aegis Solo 3 (S100) Box Mod",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-100W",
-        "battery_type": "single 18650",
-        "charging_port": "USB-C",
-        "display": "1.08-inch",
-        "resistance_range": "0.1-3ohm",
-        "operating_temperature": "-10-45°C",
-        "standby_current": "<10uA",
-        "thread": "510",
-        "dimensions": "40.46 x 137.60mm",
-        "construction": "durable zinc-alloy chassis",
-        "protection_features": "short circuit protection, overheat protection, over-discharge protection, overcharge protection, low voltage protection"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-s100-box-mod-5906.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-s100-box-mod-5906.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis Solo"
-    },
-    {
-      "id": "geekvape-aegis-solo-3-box-mod-external-battery-6606",
-      "source_id": "6606",
-      "name": "Aegis Solo 3 Box Mod (External Battery)",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_type": "External",
-        "battery_quantity": "1",
-        "compatible_batteries": "18650",
-        "wattage_range": "5-100W",
-        "temperature_range": "100-315°C / 200-600°F",
-        "resistance_range": "0.1-3.0ohm",
-        "charging_port": "USB Type-C",
-        "display": "TFT Color Screen",
-        "material": "Durable Zinc-Alloy",
-        "height": "86.5 mm",
-        "width": "40.4 mm",
-        "depth": "31.5 mm",
-        "thread": "510",
-        "protection_features": "Short Circuit, Over-Heating, Low Voltage",
-        "available_modes": "Power/Wattage, TC (Ni, Ti, SS), Bypass, VPC, Smart Mode"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-external-battery-6606.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-external-battery-6606.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis Solo"
-    },
-    {
       "id": "geekvape-aegis-solo-3-box-mod-built-in-battery-6607",
       "source_id": "6607",
       "name": "Aegis Solo 3 Box Mod (Built In Battery)",
@@ -4320,61 +3869,6 @@
       "series": "Aegis Solo"
     },
     {
-      "id": "geekvape-aegis-solo-3-box-mod-9175",
-      "source_id": "9175",
-      "name": "Aegis Solo 3 Box Mod",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-100W",
-        "temperature_range": "100-315°C / 200-600°F",
-        "resistance_range": "0.1-3ohm",
-        "battery_type": "18650",
-        "screen": "0.96-inch TFT Color Display",
-        "charging_port": "USB Type-C",
-        "material": "Zinc Alloy, Leather, Silicone",
-        "dimensions": "86.5 x 40.4 x 31.5mm",
-        "weight": "120g",
-        "chipset": "AS Chip 3.0",
-        "protection_features": "Overheat Protection, Over-Current Protection, Short Circuit Protection, Over-Discharge Protection, Overcharge Protection",
-        "vaping_modes": "Power, TC-SS, TC-TCR, VPC, Bypass",
-        "thread": "510"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-9175.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-9175.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis Solo"
-    },
-    {
-      "id": "geekvape-aegis-solo-3-box-mod-built-in-battery-9176",
-      "source_id": "9176",
-      "name": "Aegis Solo 3 Box Mod (Built In Battery)",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2500mAh",
-        "wattage_range": "5-100W",
-        "charging_port": "USB Type-C",
-        "display": "1.08-inch",
-        "resistance_range": "0.1-3ohm",
-        "operating_mode": "Power, TC-SS, TC-TCR, VPC, Bypass",
-        "thread": "510",
-        "waterproof": "IP68",
-        "shockproof": "Yes",
-        "height": "86.5 mm",
-        "width": "40.46 mm",
-        "depth": "31.5 mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-built-in-battery-9176.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-solo-3-box-mod-built-in-battery-9176.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis Solo"
-    },
-    {
       "id": "geekvape-aegis-solo-3-box-mod-external-battery-12565",
       "source_id": "12565",
       "name": "Aegis Solo 3 Box Mod (External Battery)",
@@ -4479,30 +3973,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-z200-zeus-200-kit-9614.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-z200-zeus-200-kit-9614.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Z200"
-    },
-    {
-      "id": "geekvape-z200-zeus-200-mod-9615",
-      "source_id": "9615",
-      "name": "Z200 (ZEUS 200) MOD",
-      "price_aud": 109.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-200W",
-        "battery_type": "Dual 18650",
-        "display": "1.08-inch TFT color screen",
-        "charging_port": "USB Type-C",
-        "operating_mode": "Power/TC-SS/TC-TCR/VPC/Smart/Bypass",
-        "temperature_range": "100-315°C / 200-600°F",
-        "thread": "510",
-        "construction": "Zinc-Alloy",
-        "protection_features": "Overtime Protection, Overheat Protection, Short Circuit Protection, Overcharge Protection, Over Discharge Protection, Low Voltage Protection"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-z200-zeus-200-mod-9615.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-z200-zeus-200-mod-9615.webp"
       },
       "brand": "GeekVape",
       "series": "Z200"
@@ -4800,36 +4270,6 @@
       "series": "Aegis Max"
     },
     {
-      "id": "geekvape-m100-aegis-mini-2-kit-8754",
-      "source_id": "8754",
-      "name": "M100 (Aegis Mini 2 Kit)",
-      "price_aud": 114.99,
-      "currency": "AUD",
-      "specs": {
-        "kit_type": "starter kit",
-        "tank_included": "Yes",
-        "tank_capacity": "3.5ml",
-        "coil_compatibility": "GeekVape B Series Coils",
-        "battery_type": "internal",
-        "battery_capacity": "2500mAh",
-        "wattage_range": "5-100W",
-        "charging_port": "USB Type-C",
-        "display_screen": "Yes",
-        "adjustable_airflow": "Yes",
-        "material": "zinc alloy & leather & silicone",
-        "dimensions": "136.5 mm x 39.3 mm",
-        "resistance_range": "0.1-3.0ohm",
-        "thread": "510",
-        "protection_features": "waterproof, dustproof, shockproof"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-m100-aegis-mini-2-kit-8754.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-m100-aegis-mini-2-kit-8754.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis Mini"
-    },
-    {
       "id": "geekvape-m100-aegis-mini-2-kit-10427",
       "source_id": "10427",
       "name": "M100 Aegis Mini 2 Kit",
@@ -4859,32 +4299,6 @@
       },
       "brand": "GeekVape",
       "series": "Aegis Mini"
-    },
-    {
-      "id": "geekvape-l200-classic-mod-9172",
-      "source_id": "9172",
-      "name": "L200 Classic Mod",
-      "price_aud": 139.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-200W",
-        "battery_type": "2 x 21700",
-        "charging_port": "Type-C",
-        "screen": "TFT 1.08 inch",
-        "operating_mode": "Power, TC, TCR, ECO, Boosting",
-        "resistance_range": "0.1-3.0ohm",
-        "thread": "510",
-        "waterproof": "IP68",
-        "height": "147.35mm",
-        "width": "64.64mm",
-        "depth": "30mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-mod-9172.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-mod-9172.webp"
-      },
-      "brand": "GeekVape",
-      "series": "L200 Classic"
     },
     {
       "id": "geekvape-l200-classic-vape-kit-9177",
@@ -4948,29 +4362,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-new-legend-2-kit-9656.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-new-legend-2-kit-9656.webp"
-      },
-      "brand": "GeekVape",
-      "series": "L200 Classic"
-    },
-    {
-      "id": "geekvape-l200-classic-mod-9684",
-      "source_id": "9684",
-      "name": "L200 CLASSIC MOD",
-      "price_aud": 139.99,
-      "currency": "AUD",
-      "specs": {
-        "wattage": "5-200W",
-        "battery_type": "Dual 21700",
-        "charging_port": "Type-C",
-        "screen": "1.08-inch TFT color display",
-        "material": "Zinc-Alloy",
-        "dimensions": "64.64mm x 33.00mm x 90.00mm",
-        "operating_temperature": "0°C-45°C",
-        "cooling": "Natural Cooling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-mod-9684.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-l200-classic-mod-9684.webp"
       },
       "brand": "GeekVape",
       "series": "L200 Classic"

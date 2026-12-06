@@ -7,19 +7,9 @@
   "file": "cannabinoids/cannabinoids-vapes/delta-vapes.json",
   "brands": [
     {
-      "name": "Ghost",
-      "slug": "ghost",
-      "product_count": 1
-    },
-    {
-      "name": "Haze",
-      "slug": "haze",
-      "product_count": 1
-    },
-    {
       "name": "ELF THC",
       "slug": "elf-thc",
-      "product_count": 22
+      "product_count": 16
     },
     {
       "name": "Cookies",
@@ -30,11 +20,33 @@
       "name": "Just Delta",
       "slug": "just-delta",
       "product_count": 6
+    },
+    {
+      "name": "Ghost",
+      "slug": "ghost",
+      "product_count": 1
+    },
+    {
+      "name": "Haze",
+      "slug": "haze",
+      "product_count": 1
     }
   ],
   "series_index": {
+    "Ghost": [
+      ""
+    ],
+    "Haze": [
+      ""
+    ],
     "ELF THC": [
       "THC3000"
+    ],
+    "Cookies": [
+      ""
+    ],
+    "Just Delta": [
+      ""
     ]
   },
   "products": [
@@ -78,42 +90,6 @@
       "series": ""
     },
     {
-      "id": "elf-thc-amanita-dream-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9189",
-      "source_id": "9189",
-      "name": "Amanita Dream High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-amanita-dream-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9189.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-amanita-dream-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9189.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
-      "id": "elf-thc-black-domina-x-24k-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9190",
-      "source_id": "9190",
-      "name": "Black Domina X 24K High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-black-domina-x-24k-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9190.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-black-domina-x-24k-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9190.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
       "id": "elf-thc-blue-magic-og-x-3000-9191",
       "source_id": "9191",
       "name": "Blue Magic OG X 3000",
@@ -150,24 +126,6 @@
       "series": "THC3000"
     },
     {
-      "id": "elf-thc-thc3000-supreme-jellybean-kush-9193",
-      "source_id": "9193",
-      "name": "THC3000 Supreme Jellybean Kush",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-thc3000-supreme-jellybean-kush-9193.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-thc3000-supreme-jellybean-kush-9193.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
       "id": "elf-thc-lazer-lime-haze-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9194",
       "source_id": "9194",
       "name": "Lazer Lime Haze High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
@@ -181,24 +139,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-lazer-lime-haze-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9194.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-lazer-lime-haze-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9194.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
-      "id": "elf-thc-octane-orange-xl-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9195",
-      "source_id": "9195",
-      "name": "Octane Orange XL High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-octane-orange-xl-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9195.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-octane-orange-xl-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9195.webp"
       },
       "brand": "ELF THC",
       "series": "THC3000"
@@ -222,24 +162,6 @@
       "series": "THC3000"
     },
     {
-      "id": "elf-thc-haha-psycho-punch-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9226",
-      "source_id": "9226",
-      "name": "HaHa Psycho Punch High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-haha-psycho-punch-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9226.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-haha-psycho-punch-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9226.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
       "id": "elf-thc-razz-tiger-express-auto-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9227",
       "source_id": "9227",
       "name": "Razz Tiger Express Auto High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
@@ -253,24 +175,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-razz-tiger-express-auto-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9227.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-razz-tiger-express-auto-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9227.webp"
-      },
-      "brand": "ELF THC",
-      "series": "THC3000"
-    },
-    {
-      "id": "elf-thc-shark-shock-diesel-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9228",
-      "source_id": "9228",
-      "name": "Shark Shock Diesel High Potency Blend Delta 8 + THC-P + THC-X 3g Disposable",
-      "price_aud": 83.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_capacity": "3g",
-        "cannabinoid_types": "Delta 8 + THC-P + THC-X",
-        "disposable": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-thc-shark-shock-diesel-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9228.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-thc-shark-shock-diesel-high-potency-blend-delta-8-thc-p-thc-x-3g-disposable-9228.webp"
       },
       "brand": "ELF THC",
       "series": "THC3000"

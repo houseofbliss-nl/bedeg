@@ -31,3 +31,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Backups de donnees (nettoyages 06/12)
+public/data.bak-*

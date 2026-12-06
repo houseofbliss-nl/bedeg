@@ -7,28 +7,18 @@
   "file": "accessories/tools-&-diy/other.json",
   "brands": [
     {
-      "name": "RAW",
-      "slug": "raw",
-      "product_count": 1
-    },
-    {
       "name": "Her Highness",
       "slug": "her-highness",
       "product_count": 3
     },
     {
-      "name": "Pulsar",
-      "slug": "pulsar",
-      "product_count": 1
+      "name": "Aspire",
+      "slug": "aspire",
+      "product_count": 2
     },
     {
-      "name": "RYOT",
-      "slug": "ryot",
-      "product_count": 1
-    },
-    {
-      "name": "Vessel",
-      "slug": "vessel",
+      "name": "DaVinci",
+      "slug": "davinci",
       "product_count": 1
     },
     {
@@ -37,32 +27,45 @@
       "product_count": 1
     },
     {
-      "name": "Vaper Empire",
-      "slug": "vaper-empire",
-      "product_count": 1
-    },
-    {
-      "name": "Aspire",
-      "slug": "aspire",
-      "product_count": 4
-    },
-    {
-      "name": "Storz & Bickel",
-      "slug": "storz-&-bickel",
-      "product_count": 1
-    },
-    {
       "name": "ProVape",
       "slug": "provape",
       "product_count": 1
     },
     {
-      "name": "DaVinci",
-      "slug": "davinci",
+      "name": "Pulsar",
+      "slug": "pulsar",
+      "product_count": 1
+    },
+    {
+      "name": "RAW",
+      "slug": "raw",
+      "product_count": 1
+    },
+    {
+      "name": "RYOT",
+      "slug": "ryot",
+      "product_count": 1
+    },
+    {
+      "name": "Storz & Bickel",
+      "slug": "storz-bickel",
+      "product_count": 1
+    },
+    {
+      "name": "Vaper Empire",
+      "slug": "vaper-empire",
+      "product_count": 1
+    },
+    {
+      "name": "Vessel",
+      "slug": "vessel",
       "product_count": 1
     }
   ],
   "series_index": {
+    "RAW": [
+      ""
+    ],
     "Her Highness": [
       "Thigh High",
       "The De-Lighter",
@@ -79,6 +82,9 @@
     ],
     "Hitoki": [
       "Trident"
+    ],
+    "Vaper Empire": [
+      ""
     ],
     "Aspire": [
       "Vape Snap",
@@ -312,24 +318,6 @@
       "series": "Vape Snap"
     },
     {
-      "id": "aspire-vape-snap-top-10pcs-12205",
-      "source_id": "12205",
-      "name": "VAPE SNAP TOP 10PCS",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "diameter": "24mm",
-        "quantity": "10 PCS",
-        "type": "Top"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vape-snap-top-10pcs-12205.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vape-snap-top-10pcs-12205.webp"
-      },
-      "brand": "Aspire",
-      "series": "Vape Snap"
-    },
-    {
       "id": "aspire-slym-carry-case-11294",
       "source_id": "11294",
       "name": "SLYM CARRY CASE",
@@ -347,27 +335,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-slym-carry-case-11294.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-slym-carry-case-11294.webp"
-      },
-      "brand": "Aspire",
-      "series": "SLYM Carry Case"
-    },
-    {
-      "id": "aspire-slym-carry-case-12610",
-      "source_id": "12610",
-      "name": "SLYM CARRY CASE",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "material": "Fabric",
-        "dimensions": "120 mm x 70 mm x 30 mm",
-        "closure_type": "Zipper",
-        "color_options": "Black, Grey, Pink",
-        "intended_use": "Carrying vape devices and accessories",
-        "compatibility": "Universal, fits most vape pens and small pod systems"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-slym-carry-case-12610.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-slym-carry-case-12610.webp"
       },
       "brand": "Aspire",
       "series": "SLYM Carry Case"

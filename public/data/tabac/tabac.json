@@ -7,7 +7,7 @@
     {
       "name": "IQOS",
       "slug": "iqos",
-      "product_count": 5
+      "product_count": 4
     },
     {
       "name": "NEAFS",
@@ -15,7 +15,14 @@
       "product_count": 1
     }
   ],
-  "series_index": {},
+  "series_index": {
+    "IQOS": [
+      ""
+    ],
+    "NEAFS": [
+      ""
+    ]
+  },
   "products": [
     {
       "id": "iqos-terea-heated-tobacco-sticks-4379",
@@ -99,31 +106,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iqos-3-duo-kit-7415.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iqos-3-duo-kit-7415.webp"
-      },
-      "brand": "IQOS",
-      "series": ""
-    },
-    {
-      "id": "iqos-3-duo-kit-11613",
-      "source_id": "11613",
-      "name": "3 Duo Kit",
-      "price_aud": 153.99,
-      "currency": "AUD",
-      "specs": {
-        "device_type": "Heat-not-burn tobacco product",
-        "charging_time": "120 minutes",
-        "holder_charging_time": "3.5 minutes",
-        "usage": "6 minutes or 14 puffs, whichever comes first",
-        "sessions_per_charge": "20",
-        "continuous_use": "2 consecutive uses",
-        "features": "Vibration alerts, fast charging",
-        "dimensions": "46.3 x 22.9 x 114.7 mm (pocket charger), 14.42 x 16.25 x 92.27 mm (holder)",
-        "weight": "125g (approximate)",
-        "compatible_with": "HEETS tobacco sticks"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iqos-3-duo-kit-11613.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iqos-3-duo-kit-11613.webp"
       },
       "brand": "IQOS",
       "series": ""

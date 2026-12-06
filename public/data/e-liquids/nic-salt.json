@@ -6,129 +6,24 @@
   "file": "e-liquids/nic-salt.json",
   "brands": [
     {
-      "name": "Elf Bar",
-      "slug": "elf-bar",
-      "product_count": 9
+      "name": "Nasty Juice",
+      "slug": "nasty-juice",
+      "product_count": 30
     },
     {
       "name": "Bar Juice",
       "slug": "bar-juice",
-      "product_count": 41
+      "product_count": 24
     },
     {
-      "name": "Nasty Juice",
-      "slug": "nasty-juice",
-      "product_count": 48
-    },
-    {
-      "name": "Vapengin",
-      "slug": "vapengin",
-      "product_count": 16
-    },
-    {
-      "name": "Dinner Lady",
-      "slug": "dinner-lady",
-      "product_count": 1
-    },
-    {
-      "name": "Lost Mary",
-      "slug": "lost-mary",
-      "product_count": 1
-    },
-    {
-      "name": "Fantasi",
-      "slug": "fantasi",
-      "product_count": 2
-    },
-    {
-      "name": "VE Salts",
-      "slug": "ve-salts",
-      "product_count": 4
-    },
-    {
-      "name": "Twist  Salts",
-      "slug": "twist--salts",
-      "product_count": 8
-    },
-    {
-      "name": "Humble",
-      "slug": "humble",
-      "product_count": 3
-    },
-    {
-      "name": "Skwezed",
-      "slug": "skwezed",
-      "product_count": 1
-    },
-    {
-      "name": "Monster Vape Labs",
-      "slug": "monster-vape-labs",
-      "product_count": 1
-    },
-    {
-      "name": "DAZE",
-      "slug": "daze",
-      "product_count": 1
-    },
-    {
-      "name": "Four Seasons",
-      "slug": "four-seasons",
-      "product_count": 2
-    },
-    {
-      "name": "Innevape",
-      "slug": "innevape",
-      "product_count": 2
-    },
-    {
-      "name": "Solace",
-      "slug": "solace",
-      "product_count": 5
-    },
-    {
-      "name": "Hangsen",
-      "slug": "hangsen",
-      "product_count": 1
-    },
-    {
-      "name": "Cloud Nurdz",
-      "slug": "cloud-nurdz",
-      "product_count": 3
-    },
-    {
-      "name": "Elux Legend",
-      "slug": "elux-legend",
-      "product_count": 1
+      "name": "Naked 100",
+      "slug": "naked-100",
+      "product_count": 12
     },
     {
       "name": "Juicelet",
       "slug": "juicelet",
-      "product_count": 12
-    },
-    {
-      "name": "Tens",
-      "slug": "tens",
-      "product_count": 1
-    },
-    {
-      "name": "Billionaire Juice",
-      "slug": "billionaire-juice",
-      "product_count": 1
-    },
-    {
-      "name": "Refill Bar",
-      "slug": "refill-bar",
-      "product_count": 2
-    },
-    {
-      "name": "Wick Addiction",
-      "slug": "wick-addiction",
-      "product_count": 2
-    },
-    {
-      "name": "Vaporesso",
-      "slug": "vaporesso",
-      "product_count": 10
+      "product_count": 11
     },
     {
       "name": "SKE",
@@ -136,9 +31,39 @@
       "product_count": 10
     },
     {
+      "name": "Vaporesso",
+      "slug": "vaporesso",
+      "product_count": 10
+    },
+    {
+      "name": "Elf Bar",
+      "slug": "elf-bar",
+      "product_count": 9
+    },
+    {
+      "name": "Vapengin",
+      "slug": "vapengin",
+      "product_count": 9
+    },
+    {
+      "name": "ALLO",
+      "slug": "allo",
+      "product_count": 8
+    },
+    {
       "name": "Pod Salt",
       "slug": "pod-salt",
       "product_count": 8
+    },
+    {
+      "name": "Twist  Salts",
+      "slug": "twist-salts",
+      "product_count": 8
+    },
+    {
+      "name": "Candy King",
+      "slug": "candy-king",
+      "product_count": 7
     },
     {
       "name": "Just Juice",
@@ -146,8 +71,33 @@
       "product_count": 7
     },
     {
+      "name": "Solace",
+      "slug": "solace",
+      "product_count": 5
+    },
+    {
+      "name": "Coastal Clouds",
+      "slug": "coastal-clouds",
+      "product_count": 4
+    },
+    {
+      "name": "Hollywood",
+      "slug": "hollywood",
+      "product_count": 4
+    },
+    {
+      "name": "Kiwi Vapor",
+      "slug": "kiwi-vapor",
+      "product_count": 4
+    },
+    {
       "name": "Pacha Mama",
       "slug": "pacha-mama",
+      "product_count": 4
+    },
+    {
+      "name": "VE Salts",
+      "slug": "ve-salts",
       "product_count": 4
     },
     {
@@ -156,23 +106,148 @@
       "product_count": 4
     },
     {
+      "name": "Cloud Nurdz",
+      "slug": "cloud-nurdz",
+      "product_count": 3
+    },
+    {
+      "name": "Humble",
+      "slug": "humble",
+      "product_count": 3
+    },
+    {
+      "name": "Salty Kiwi World",
+      "slug": "salty-kiwi-world",
+      "product_count": 3
+    },
+    {
+      "name": "Double Drip",
+      "slug": "double-drip",
+      "product_count": 2
+    },
+    {
+      "name": "Drifter",
+      "slug": "drifter",
+      "product_count": 2
+    },
+    {
+      "name": "Fantasi",
+      "slug": "fantasi",
+      "product_count": 2
+    },
+    {
+      "name": "Four Seasons",
+      "slug": "four-seasons",
+      "product_count": 2
+    },
+    {
       "name": "Honestly",
       "slug": "honestly",
       "product_count": 2
     },
     {
-      "name": "ALLO",
-      "slug": "allo",
-      "product_count": 14
+      "name": "Innevape",
+      "slug": "innevape",
+      "product_count": 2
     },
     {
-      "name": "Hollywood",
-      "slug": "hollywood",
-      "product_count": 4
+      "name": "Refill Bar",
+      "slug": "refill-bar",
+      "product_count": 2
+    },
+    {
+      "name": "Salty Fizzy World",
+      "slug": "salty-fizzy-world",
+      "product_count": 2
+    },
+    {
+      "name": "Salty Krush World",
+      "slug": "salty-krush-world",
+      "product_count": 2
+    },
+    {
+      "name": "Shijin Vapor",
+      "slug": "shijin-vapor",
+      "product_count": 2
+    },
+    {
+      "name": "Wick Addiction",
+      "slug": "wick-addiction",
+      "product_count": 2
+    },
+    {
+      "name": "Yeti",
+      "slug": "yeti",
+      "product_count": 2
+    },
+    {
+      "name": "Aramax",
+      "slug": "aramax",
+      "product_count": 1
+    },
+    {
+      "name": "Bad Drip",
+      "slug": "bad-drip",
+      "product_count": 1
+    },
+    {
+      "name": "Billionaire Juice",
+      "slug": "billionaire-juice",
+      "product_count": 1
+    },
+    {
+      "name": "DAZE",
+      "slug": "daze",
+      "product_count": 1
+    },
+    {
+      "name": "Dinner Lady",
+      "slug": "dinner-lady",
+      "product_count": 1
+    },
+    {
+      "name": "Elux Legend",
+      "slug": "elux-legend",
+      "product_count": 1
+    },
+    {
+      "name": "Frosty Palace",
+      "slug": "frosty-palace",
+      "product_count": 1
+    },
+    {
+      "name": "Gold Bar",
+      "slug": "gold-bar",
+      "product_count": 1
+    },
+    {
+      "name": "Hangsen",
+      "slug": "hangsen",
+      "product_count": 1
+    },
+    {
+      "name": "Hi Drip",
+      "slug": "hi-drip",
+      "product_count": 1
+    },
+    {
+      "name": "Hyde",
+      "slug": "hyde",
+      "product_count": 1
     },
     {
       "name": "IVG",
       "slug": "ivg",
+      "product_count": 1
+    },
+    {
+      "name": "Juice Head",
+      "slug": "juice-head",
+      "product_count": 1
+    },
+    {
+      "name": "Lost Mary",
+      "slug": "lost-mary",
       "product_count": 1
     },
     {
@@ -181,9 +256,14 @@
       "product_count": 1
     },
     {
-      "name": "Drifter",
-      "slug": "drifter",
-      "product_count": 2
+      "name": "Monster Vape Labs",
+      "slug": "monster-vape-labs",
+      "product_count": 1
+    },
+    {
+      "name": "NKD 100 Salt",
+      "slug": "nkd-100-salt",
+      "product_count": 1
     },
     {
       "name": "OX PASSION",
@@ -193,71 +273,6 @@
     {
       "name": "PURE",
       "slug": "pure",
-      "product_count": 1
-    },
-    {
-      "name": "Ritchy",
-      "slug": "ritchy",
-      "product_count": 1
-    },
-    {
-      "name": "Gold Bar",
-      "slug": "gold-bar",
-      "product_count": 1
-    },
-    {
-      "name": "Aramax",
-      "slug": "aramax",
-      "product_count": 1
-    },
-    {
-      "name": "Yeti",
-      "slug": "yeti",
-      "product_count": 2
-    },
-    {
-      "name": "Kiwi Vapor",
-      "slug": "kiwi-vapor",
-      "product_count": 4
-    },
-    {
-      "name": "Double Drip",
-      "slug": "double-drip",
-      "product_count": 2
-    },
-    {
-      "name": "Naked 100",
-      "slug": "naked-100",
-      "product_count": 12
-    },
-    {
-      "name": "NKD 100 Salt",
-      "slug": "nkd-100-salt",
-      "product_count": 1
-    },
-    {
-      "name": "Shijin Vapor",
-      "slug": "shijin-vapor",
-      "product_count": 2
-    },
-    {
-      "name": "Hi Drip",
-      "slug": "hi-drip",
-      "product_count": 1
-    },
-    {
-      "name": "Juice Head",
-      "slug": "juice-head",
-      "product_count": 1
-    },
-    {
-      "name": "Bad Drip",
-      "slug": "bad-drip",
-      "product_count": 1
-    },
-    {
-      "name": "Salt Bae",
-      "slug": "salt-bae",
       "product_count": 1
     },
     {
@@ -271,39 +286,24 @@
       "product_count": 1
     },
     {
-      "name": "Hyde",
-      "slug": "hyde",
+      "name": "Ritchy",
+      "slug": "ritchy",
       "product_count": 1
     },
     {
-      "name": "Coastal Clouds",
-      "slug": "coastal-clouds",
-      "product_count": 4
-    },
-    {
-      "name": "Candy King",
-      "slug": "candy-king",
-      "product_count": 7
-    },
-    {
-      "name": "Frosty Palace",
-      "slug": "frosty-palace",
+      "name": "Salt Bae",
+      "slug": "salt-bae",
       "product_count": 1
     },
     {
-      "name": "Salty Kiwi World",
-      "slug": "salty-kiwi-world",
-      "product_count": 3
+      "name": "Skwezed",
+      "slug": "skwezed",
+      "product_count": 1
     },
     {
-      "name": "Salty Fizzy World",
-      "slug": "salty-fizzy-world",
-      "product_count": 2
-    },
-    {
-      "name": "Salty Krush World",
-      "slug": "salty-krush-world",
-      "product_count": 2
+      "name": "Tens",
+      "slug": "tens",
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -314,6 +314,12 @@
       "5000",
       "Bar Blends Series"
     ],
+    "Nasty Juice": [
+      ""
+    ],
+    "Vapengin": [
+      ""
+    ],
     "Dinner Lady": [
       "Select Tobacco"
     ],
@@ -323,15 +329,33 @@
     "Fantasi": [
       "Nic Salts"
     ],
+    "VE Salts": [
+      ""
+    ],
+    "Twist  Salts": [
+      ""
+    ],
     "Humble": [
       "HMBL Salt",
       "V.T.R. Salts"
+    ],
+    "Skwezed": [
+      ""
     ],
     "Monster Vape Labs": [
       "Custard Monster"
     ],
     "DAZE": [
       "SALT Series"
+    ],
+    "Four Seasons": [
+      ""
+    ],
+    "Innevape": [
+      ""
+    ],
+    "Solace": [
+      ""
     ],
     "Hangsen": [
       "Bar Fuel"
@@ -346,8 +370,14 @@
     "Juicelet": [
       "Q Series 6000"
     ],
+    "Tens": [
+      ""
+    ],
     "Billionaire Juice": [
       "Salt Series"
+    ],
+    "Refill Bar": [
+      ""
     ],
     "Wick Addiction": [
       "Wick Salts"
@@ -355,8 +385,32 @@
     "Vaporesso": [
       "Deliciu"
     ],
+    "SKE": [
+      ""
+    ],
+    "Pod Salt": [
+      ""
+    ],
     "Just Juice": [
       "Bar Nic Salt"
+    ],
+    "Pacha Mama": [
+      ""
+    ],
+    "VGOD SaltNic Labs": [
+      ""
+    ],
+    "Honestly": [
+      ""
+    ],
+    "ALLO": [
+      ""
+    ],
+    "Hollywood": [
+      ""
+    ],
+    "IVG": [
+      ""
     ],
     "Maryliq": [
       "Nic Salts"
@@ -364,26 +418,77 @@
     "Drifter": [
       "Bar Salts"
     ],
+    "OX PASSION": [
+      ""
+    ],
+    "PURE": [
+      ""
+    ],
     "Ritchy": [
       "Boosted Salt"
     ],
     "Gold Bar": [
       "Nicotine Salt E-liquid"
     ],
+    "Aramax": [
+      ""
+    ],
     "Yeti": [
       "Summit Series"
+    ],
+    "Kiwi Vapor": [
+      ""
+    ],
+    "Double Drip": [
+      ""
     ],
     "Naked 100": [
       "Max Salt"
     ],
+    "NKD 100 Salt": [
+      ""
+    ],
     "Shijin Vapor": [
       "Tortoise"
+    ],
+    "Hi Drip": [
+      ""
+    ],
+    "Juice Head": [
+      ""
     ],
     "Bad Drip": [
       "God Nectar"
     ],
+    "Salt Bae": [
+      ""
+    ],
+    "Pacha": [
+      ""
+    ],
     "Propaganda": [
       "Salts Collection"
+    ],
+    "Hyde": [
+      ""
+    ],
+    "Coastal Clouds": [
+      ""
+    ],
+    "Candy King": [
+      ""
+    ],
+    "Frosty Palace": [
+      ""
+    ],
+    "Salty Kiwi World": [
+      ""
+    ],
+    "Salty Fizzy World": [
+      ""
+    ],
+    "Salty Krush World": [
+      ""
     ]
   },
   "products": [
@@ -550,196 +655,6 @@
       "series": "ElfLiq Nic Salts"
     },
     {
-      "id": "bar-juice-triple-mango-10ml-9445",
-      "source_id": "9445",
-      "name": "Triple Mango 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-triple-mango-10ml-9445.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-triple-mango-10ml-9445.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-strawberry-kiwi-10ml-9446",
-      "source_id": "9446",
-      "name": "Strawberry Kiwi 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-kiwi-10ml-9446.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-kiwi-10ml-9446.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-strawberry-ice-9447",
-      "source_id": "9447",
-      "name": "Strawberry Ice",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-ice-9447.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-ice-9447.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-strawberry-cherry-raspberry-9448",
-      "source_id": "9448",
-      "name": "Strawberry Cherry Raspberry",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-cherry-raspberry-9448.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-strawberry-cherry-raspberry-9448.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-red-apple-ice-10ml-9477",
-      "source_id": "9477",
-      "name": "Red Apple Ice 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-red-apple-ice-10ml-9477.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-red-apple-ice-10ml-9477.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-pineapple-ice-9478",
-      "source_id": "9478",
-      "name": "Pineapple Ice",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-pineapple-ice-9478.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-pineapple-ice-9478.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-watermelon-strawberry-kiwi-9479",
-      "source_id": "9479",
-      "name": "Watermelon Strawberry Kiwi",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-watermelon-strawberry-kiwi-9479.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-watermelon-strawberry-kiwi-9479.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-peach-ice-10ml-9480",
-      "source_id": "9480",
-      "name": "Peach Ice 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-peach-ice-10ml-9480.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-peach-ice-10ml-9480.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-orange-zest-10ml-9481",
-      "source_id": "9481",
-      "name": "Orange Zest 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-orange-zest-10ml-9481.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-orange-zest-10ml-9481.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-watermelon-9482",
-      "source_id": "9482",
-      "name": "Watermelon",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-watermelon-9482.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-watermelon-9482.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
       "id": "bar-juice-mr-blue-9483",
       "source_id": "9483",
       "name": "Mr Blue",
@@ -778,101 +693,6 @@
       "series": "5000"
     },
     {
-      "id": "bar-juice-gummy-bear-10ml-9485",
-      "source_id": "9485",
-      "name": "Gummy Bear 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-gummy-bear-10ml-9485.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-gummy-bear-10ml-9485.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-fresh-mint-10ml-9486",
-      "source_id": "9486",
-      "name": "Fresh Mint 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-fresh-mint-10ml-9486.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-fresh-mint-10ml-9486.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-fizzy-cherry-10ml-9487",
-      "source_id": "9487",
-      "name": "Fizzy Cherry 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-fizzy-cherry-10ml-9487.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-fizzy-cherry-10ml-9487.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-cherry-cola-10ml-9488",
-      "source_id": "9488",
-      "name": "Cherry Cola 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-cherry-cola-10ml-9488.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-cherry-cola-10ml-9488.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-blueberry-sour-raspberry-9489",
-      "source_id": "9489",
-      "name": "Blueberry Sour Raspberry",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-blueberry-sour-raspberry-9489.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-blueberry-sour-raspberry-9489.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
       "id": "bar-juice-blueberry-cherry-cranberry-10ml-9490",
       "source_id": "9490",
       "name": "Blueberry Cherry Cranberry 10ml",
@@ -887,44 +707,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-blueberry-cherry-cranberry-10ml-9490.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-blueberry-cherry-cranberry-10ml-9490.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-blue-ice-pop-10ml-9524",
-      "source_id": "9524",
-      "name": "Blue Ice Pop 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-blue-ice-pop-10ml-9524.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-blue-ice-pop-10ml-9524.webp"
-      },
-      "brand": "Bar Juice",
-      "series": "5000"
-    },
-    {
-      "id": "bar-juice-banana-ice-10ml-9525",
-      "source_id": "9525",
-      "name": "Banana Ice 10ml",
-      "price_aud": 12.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg",
-        "volume": "10ml",
-        "pg_vg_ratio": "50/50",
-        "made_in": "UK"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/bar-juice-banana-ice-10ml-9525.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/bar-juice-banana-ice-10ml-9525.webp"
       },
       "brand": "Bar Juice",
       "series": "5000"
@@ -1747,24 +1529,6 @@
       "series": ""
     },
     {
-      "id": "nasty-juice-pineapple-10ml-9088",
-      "source_id": "9088",
-      "name": "Pineapple 10ml",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-pineapple-10ml-9088.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-pineapple-10ml-9088.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
       "id": "nasty-juice-blackcurrant-10ml-9089",
       "source_id": "9089",
       "name": "Blackcurrant 10ml",
@@ -1783,24 +1547,6 @@
       "series": ""
     },
     {
-      "id": "nasty-juice-10ml-e-liquid-wicked-haze-blackcurrant-lemonade-5050-9091",
-      "source_id": "9091",
-      "name": "10ml E-Liquid – Wicked Haze – Blackcurrant Lemonade 50/50",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-wicked-haze-blackcurrant-lemonade-5050-9091.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-wicked-haze-blackcurrant-lemonade-5050-9091.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
       "id": "nasty-juice-10ml-e-liquid-cush-man-mango-9092",
       "source_id": "9092",
       "name": "10ml E-Liquid – Cush Man – Mango",
@@ -1814,294 +1560,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-cush-man-mango-9092.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-cush-man-mango-9092.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-10ml-e-liquid-trap-queen-strawberry-5050-9093",
-      "source_id": "9093",
-      "name": "10ml E-Liquid – Trap Queen – Strawberry 50/50",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-trap-queen-strawberry-5050-9093.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-trap-queen-strawberry-5050-9093.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-10ml-e-liquid-green-ape-green-apple-5050-9095",
-      "source_id": "9095",
-      "name": "10ml E-Liquid – Green Ape – Green Apple 50/50",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-green-ape-green-apple-5050-9095.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-10ml-e-liquid-green-ape-green-apple-5050-9095.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-shisha-nic-salts-10ml-lemon-mint-9096",
-      "source_id": "9096",
-      "name": "Shisha Nic Salts 10ml – Lemon Mint",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-lemon-mint-9096.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-lemon-mint-9096.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-shisha-nic-salts-10ml-grape-raspberry-9097",
-      "source_id": "9097",
-      "name": "Shisha Nic Salts 10ml – Grape Raspberry",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-grape-raspberry-9097.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-grape-raspberry-9097.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salts-10ml-menthol-9098",
-      "source_id": "9098",
-      "name": "Nic Salts 10ml – Menthol",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salts-10ml-menthol-9098.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salts-10ml-menthol-9098.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-wicked-haze-9099",
-      "source_id": "9099",
-      "name": "Nic Salt 10ml – Wicked Haze",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-wicked-haze-9099.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-wicked-haze-9099.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-shisha-nic-salts-10ml-sicko-blue-9100",
-      "source_id": "9100",
-      "name": "Shisha Nic Salts 10ml – Sicko Blue",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-sicko-blue-9100.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-shisha-nic-salts-10ml-sicko-blue-9100.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-stargazing-9101",
-      "source_id": "9101",
-      "name": "Nic Salt 10ml – Stargazing",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-stargazing-9101.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-stargazing-9101.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-fat-boy-9102",
-      "source_id": "9102",
-      "name": "Nic Salt 10ml – Fat Boy",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-fat-boy-9102.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-fat-boy-9102.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-devil-teeth-9130",
-      "source_id": "9130",
-      "name": "Nic Salt 10ml – Devil Teeth",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-devil-teeth-9130.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-devil-teeth-9130.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-cushman-banana-9131",
-      "source_id": "9131",
-      "name": "Nic Salt 10ml – Cushman Banana",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-cushman-banana-9131.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-cushman-banana-9131.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-hippie-trail-9132",
-      "source_id": "9132",
-      "name": "Nic Salt 10ml – Hippie Trail",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-hippie-trail-9132.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-hippie-trail-9132.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-trap-queen-9133",
-      "source_id": "9133",
-      "name": "Nic Salt 10ml – Trap Queen",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-trap-queen-9133.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-trap-queen-9133.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-bronze-blend-9134",
-      "source_id": "9134",
-      "name": "Nic Salt 10ml – Bronze Blend",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-bronze-blend-9134.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-bronze-blend-9134.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-nic-salt-10ml-silver-blend-9135",
-      "source_id": "9135",
-      "name": "Nic Salt 10ml – Silver Blend",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-silver-blend-9135.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-nic-salt-10ml-silver-blend-9135.webp"
-      },
-      "brand": "Nasty Juice",
-      "series": ""
-    },
-    {
-      "id": "nasty-juice-podmate-nic-salt-grape-mixed-berries-10ml-e-liquid-9136",
-      "source_id": "9136",
-      "name": "PodMate Nic Salt – Grape & Mixed Berries 10ml E-liquid",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pg_vg": "50/50",
-        "volume": "10ml",
-        "nicotine_strength": "18mg"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nasty-juice-podmate-nic-salt-grape-mixed-berries-10ml-e-liquid-9136.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nasty-juice-podmate-nic-salt-grape-mixed-berries-10ml-e-liquid-9136.webp"
       },
       "brand": "Nasty Juice",
       "series": ""
@@ -2336,132 +1794,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-blueberry-raspberry-6652.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-blueberry-raspberry-6652.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-blackberry-raspberry-30ml-9181",
-      "source_id": "9181",
-      "name": "Blackberry Raspberry 30ml",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-blackberry-raspberry-30ml-9181.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-blackberry-raspberry-30ml-9181.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-grape-peach-9182",
-      "source_id": "9182",
-      "name": "Grape Peach",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-grape-peach-9182.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-grape-peach-9182.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-raspberry-cherry-9183",
-      "source_id": "9183",
-      "name": "Raspberry Cherry",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-raspberry-cherry-9183.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-raspberry-cherry-9183.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-sour-apple-9184",
-      "source_id": "9184",
-      "name": "Sour Apple",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-sour-apple-9184.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-sour-apple-9184.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-raspberry-watermelon-30ml-9185",
-      "source_id": "9185",
-      "name": "Raspberry Watermelon 30ml",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-raspberry-watermelon-30ml-9185.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-raspberry-watermelon-30ml-9185.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-blackberry-raspberry-9186",
-      "source_id": "9186",
-      "name": "Blackberry Raspberry",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-blackberry-raspberry-9186.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-blackberry-raspberry-9186.webp"
-      },
-      "brand": "Vapengin",
-      "series": ""
-    },
-    {
-      "id": "vapengin-tropical-9187",
-      "source_id": "9187",
-      "name": "Tropical",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "20mg/ml",
-        "pg_vg_ratio": "50/50"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapengin-tropical-9187.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapengin-tropical-9187.webp"
       },
       "brand": "Vapengin",
       "series": ""
@@ -3407,24 +2739,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/juicelet-strawberry-ice-q-series-6000-nic-salt-e-liquid-8638.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/juicelet-strawberry-ice-q-series-6000-nic-salt-e-liquid-8638.webp"
-      },
-      "brand": "Juicelet",
-      "series": "Q Series 6000"
-    },
-    {
-      "id": "juicelet-watermelon-q-series-6000-nic-salt-e-liquid-8640",
-      "source_id": "8640",
-      "name": "Watermelon Q Series 6000 Nic Salt E-Liquid",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "10mg/ml",
-        "pg_vg": "50/50",
-        "volume": "10ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/juicelet-watermelon-q-series-6000-nic-salt-e-liquid-8640.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/juicelet-watermelon-q-series-6000-nic-salt-e-liquid-8640.webp"
       },
       "brand": "Juicelet",
       "series": "Q Series 6000"
@@ -4380,63 +3694,6 @@
       "series": ""
     },
     {
-      "id": "allo-watermelon-ice-9365",
-      "source_id": "9365",
-      "name": "Watermelon Ice",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-watermelon-ice-9365.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-watermelon-ice-9365.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
-      "id": "allo-orange-ice-9394",
-      "source_id": "9394",
-      "name": "Orange Ice",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-orange-ice-9394.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-orange-ice-9394.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
-      "id": "allo-mango-peach-orange-9395",
-      "source_id": "9395",
-      "name": "Mango Peach Orange",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-mango-peach-orange-9395.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-mango-peach-orange-9395.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
       "id": "allo-fuji-apple-ice-9396",
       "source_id": "9396",
       "name": "Fuji Apple Ice",
@@ -4451,63 +3708,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-fuji-apple-ice-9396.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-fuji-apple-ice-9396.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
-      "id": "allo-cranberry-grape-9397",
-      "source_id": "9397",
-      "name": "Cranberry Grape",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-cranberry-grape-9397.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-cranberry-grape-9397.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
-      "id": "allo-aloe-strawberry-grape-9398",
-      "source_id": "9398",
-      "name": "Aloe Strawberry Grape",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-aloe-strawberry-grape-9398.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-aloe-strawberry-grape-9398.webp"
-      },
-      "brand": "ALLO",
-      "series": ""
-    },
-    {
-      "id": "allo-energy-drink-9403",
-      "source_id": "9403",
-      "name": "Energy Drink",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "30ml",
-        "nicotine_strength": "50mg",
-        "pg_vg": "50/50",
-        "made_in": "New Zealand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/allo-energy-drink-9403.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/allo-energy-drink-9403.webp"
       },
       "brand": "ALLO",
       "series": ""

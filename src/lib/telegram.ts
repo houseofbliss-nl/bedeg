@@ -1,18 +1,25 @@
 import type { ListItem, Product } from "./types";
 import { formatPackPrice, normalizePackSize, packPrice } from "./pricing";
+import { cleanFlavorName } from "./flavor";
 
 export const TELEGRAM_HANDLE = "Storea420";
 
 export interface OrderLine {
   product: Product;
   quantity: number;
+  /** Saveurs résolues d'un pack mélangé (flavors de la ligne panier). */
+  flavors?: Product[];
 }
 
 export function buildOrderLines(items: ListItem[], products: Product[]): OrderLine[] {
   return items
     .map((i) => {
       const product = products.find((p) => p.id === i.productId);
-      return product ? { product, quantity: normalizePackSize(i.quantity) } : null;
+      if (!product) return null;
+      const flavors = i.flavors
+        ? i.flavors.map((fid) => products.find((p) => p.id === fid)).filter((p): p is Product => !!p)
+        : undefined;
+      return { product, quantity: normalizePackSize(i.quantity), flavors };
     })
     .filter((x): x is OrderLine => x !== null);
 }
@@ -26,7 +33,7 @@ export function ordersTotal(lines: OrderLine[]): number {
 }
 
 export function discountedOrdersTotal(lines: OrderLine[]): number {
-  return ordersTotal(lines) * 0.9;
+  return ordersTotal(lines) * 0.85;
 }
 
 function fmt(p: number | null | undefined): string {
@@ -36,7 +43,7 @@ function fmt(p: number | null | undefined): string {
 
 export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", deliveryMethod: "courier" | "australia_post" = "courier"): string {
   if (lines.length === 0) {
-    return "Hello! I'd like to place an order on Vape Spot.";
+    return "Hello! I'd like to place an order on Vapor Lane.";
   }
 
   const date = new Date().toLocaleDateString("en-AU", {
@@ -47,7 +54,7 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
 
   const divider = "─────────────────────────";
 
-  const header = `🛒  NEW ORDER — VAPE SPOT\n📅  ${date}`;
+  const header = `🛒  NEW ORDER — VAPOR LANE\n📅  ${date}`;
 
   const productLines = lines
     .map((l, i) => {
@@ -57,7 +64,8 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
         : l.quantity === 1
           ? fmt(lineTotal(l))
           : formatPackPrice(lineTotal(l));
-      return `${i + 1}. ${l.product.name}\n     ${unit} × pack of ${l.quantity} = ${total}`;
+      const ref = l.flavors && l.flavors.length > 1 ? ` (${l.flavors.map((f) => cleanFlavorName(f.name, f.brand, f.series)).join(" + ")})` : "";
+      return `${i + 1}. ${l.product.name}${ref}\n     ${unit} × pack of ${l.quantity} = ${total}`;
     })
     .join("\n\n");
 
@@ -66,7 +74,7 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
   const totalsSection = [
     "💰  ORDER TOTALS",
     `    PayID / Bank Transfer: ${fmt(total)} AUD`,
-    `    Crypto / Gift Card (10% off): ${fmt(discountedTotal)} AUD`,
+    `    Crypto / Gift Card (15% off): ${fmt(discountedTotal)} AUD`,
   ].join("\n");
 
   const addressSection = deliveryAddress.trim()
@@ -80,7 +88,7 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
   const payment = [
     "💳  PAYMENT",
     "    PayID or Bank Transfer: standard total.",
-    "    Crypto or Gift Card: 10% off the order total.",
+    "    Crypto or Gift Card: 15% off the order total.",
     "    Minimum order: A$100.00.",
     "    Payment required before delivery.",
   ].join("\n");

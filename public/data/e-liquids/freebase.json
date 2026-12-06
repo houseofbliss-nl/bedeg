@@ -6,59 +6,39 @@
   "file": "e-liquids/freebase.json",
   "brands": [
     {
-      "name": "Liquideo",
-      "slug": "liquideo",
-      "product_count": 1
-    },
-    {
-      "name": "Canada e-juice",
-      "slug": "canada-e-juice",
-      "product_count": 1
-    },
-    {
-      "name": "PULP",
-      "slug": "pulp",
-      "product_count": 1
-    },
-    {
-      "name": "Juice Man",
-      "slug": "juice-man",
-      "product_count": 1
-    },
-    {
-      "name": "Shijin Vapor",
-      "slug": "shijin-vapor",
-      "product_count": 2
-    },
-    {
-      "name": "Skwezed",
-      "slug": "skwezed",
-      "product_count": 1
+      "name": "SMART vape",
+      "slug": "smart-vape",
+      "product_count": 7
     },
     {
       "name": "Vapetasia",
       "slug": "vapetasia",
-      "product_count": 6
+      "product_count": 4
     },
     {
-      "name": "The Finest",
-      "slug": "the-finest",
-      "product_count": 2
+      "name": "Hollywood",
+      "slug": "hollywood",
+      "product_count": 3
     },
     {
       "name": "Naked 100",
       "slug": "naked-100",
-      "product_count": 4
+      "product_count": 3
     },
     {
-      "name": "Vapouriz",
-      "slug": "vapouriz",
-      "product_count": 1
+      "name": "Aqua",
+      "slug": "aqua",
+      "product_count": 2
     },
     {
-      "name": "FOUR SEASONS",
-      "slug": "four-seasons",
-      "product_count": 1
+      "name": "CBD Calm",
+      "slug": "cbd-calm",
+      "product_count": 2
+    },
+    {
+      "name": "Candy King",
+      "slug": "candy-king",
+      "product_count": 2
     },
     {
       "name": "Khali Vapors",
@@ -66,13 +46,28 @@
       "product_count": 2
     },
     {
-      "name": "YCBG",
-      "slug": "ycbg",
-      "product_count": 1
+      "name": "SMOKA",
+      "slug": "smoka",
+      "product_count": 2
     },
     {
-      "name": "Signature",
-      "slug": "signature",
+      "name": "Sadboy",
+      "slug": "sadboy",
+      "product_count": 2
+    },
+    {
+      "name": "Shijin Vapor",
+      "slug": "shijin-vapor",
+      "product_count": 2
+    },
+    {
+      "name": "The Finest",
+      "slug": "the-finest",
+      "product_count": 2
+    },
+    {
+      "name": "Berry Twist",
+      "slug": "berry-twist",
       "product_count": 1
     },
     {
@@ -81,18 +76,8 @@
       "product_count": 1
     },
     {
-      "name": "Glas Basix",
-      "slug": "glas-basix",
-      "product_count": 1
-    },
-    {
-      "name": "Berry Twist",
-      "slug": "berry-twist",
-      "product_count": 1
-    },
-    {
-      "name": "Decadent",
-      "slug": "decadent",
+      "name": "Canada e-juice",
+      "slug": "canada-e-juice",
       "product_count": 1
     },
     {
@@ -101,29 +86,9 @@
       "product_count": 1
     },
     {
-      "name": "Candy King",
-      "slug": "candy-king",
-      "product_count": 2
-    },
-    {
-      "name": "The One",
-      "slug": "the-one",
+      "name": "Decadent",
+      "slug": "decadent",
       "product_count": 1
-    },
-    {
-      "name": "Sadboy",
-      "slug": "sadboy",
-      "product_count": 2
-    },
-    {
-      "name": "SMART vape",
-      "slug": "smart-vape",
-      "product_count": 7
-    },
-    {
-      "name": "Hollywood",
-      "slug": "hollywood",
-      "product_count": 3
     },
     {
       "name": "Double Drip",
@@ -131,13 +96,43 @@
       "product_count": 1
     },
     {
-      "name": "Aqua",
-      "slug": "aqua",
-      "product_count": 2
+      "name": "FOUR SEASONS",
+      "slug": "four-seasons",
+      "product_count": 1
     },
     {
-      "name": "Voodoo Magic",
-      "slug": "voodoo-magic",
+      "name": "Glas Basix",
+      "slug": "glas-basix",
+      "product_count": 1
+    },
+    {
+      "name": "Juice Man",
+      "slug": "juice-man",
+      "product_count": 1
+    },
+    {
+      "name": "Liquideo",
+      "slug": "liquideo",
+      "product_count": 1
+    },
+    {
+      "name": "One Up Vapor",
+      "slug": "one-up-vapor",
+      "product_count": 1
+    },
+    {
+      "name": "PULP",
+      "slug": "pulp",
+      "product_count": 1
+    },
+    {
+      "name": "Signature",
+      "slug": "signature",
+      "product_count": 1
+    },
+    {
+      "name": "Skwezed",
+      "slug": "skwezed",
       "product_count": 1
     },
     {
@@ -146,9 +141,9 @@
       "product_count": 1
     },
     {
-      "name": "SMOKA",
-      "slug": "smoka",
-      "product_count": 2
+      "name": "The One",
+      "slug": "the-one",
+      "product_count": 1
     },
     {
       "name": "VG",
@@ -156,24 +151,92 @@
       "product_count": 1
     },
     {
-      "name": "CBD Calm",
-      "slug": "cbd-calm",
-      "product_count": 2
+      "name": "Vapouriz",
+      "slug": "vapouriz",
+      "product_count": 1
     },
     {
-      "name": "One Up Vapor",
-      "slug": "one-up-vapor",
+      "name": "Voodoo Magic",
+      "slug": "voodoo-magic",
+      "product_count": 1
+    },
+    {
+      "name": "YCBG",
+      "slug": "ycbg",
       "product_count": 1
     }
   ],
   "series_index": {
+    "Liquideo": [
+      ""
+    ],
+    "Canada e-juice": [
+      ""
+    ],
+    "PULP": [
+      ""
+    ],
+    "Juice Man": [
+      ""
+    ],
     "Shijin Vapor": [
       "Phoenix Tears",
       "Cereal Series"
     ],
+    "Skwezed": [
+      ""
+    ],
+    "Vapetasia": [
+      ""
+    ],
+    "The Finest": [
+      ""
+    ],
     "Naked 100": [
       "Cuban Blend",
       "Euro Gold"
+    ],
+    "Vapouriz": [
+      ""
+    ],
+    "FOUR SEASONS": [
+      ""
+    ],
+    "Khali Vapors": [
+      ""
+    ],
+    "YCBG": [
+      ""
+    ],
+    "Signature": [
+      ""
+    ],
+    "Burst Duo": [
+      ""
+    ],
+    "Glas Basix": [
+      ""
+    ],
+    "Berry Twist": [
+      ""
+    ],
+    "Decadent": [
+      ""
+    ],
+    "Dead Presidents": [
+      ""
+    ],
+    "Candy King": [
+      ""
+    ],
+    "The One": [
+      ""
+    ],
+    "Sadboy": [
+      ""
+    ],
+    "SMART vape": [
+      ""
     ],
     "Hollywood": [
       "Tobacco"
@@ -184,9 +247,24 @@
     "Aqua": [
       "Tobacco"
     ],
+    "Voodoo Magic": [
+      ""
+    ],
+    "TEN": [
+      ""
+    ],
     "SMOKA": [
       "Apple Menthol",
       "Qool"
+    ],
+    "VG": [
+      ""
+    ],
+    "CBD Calm": [
+      ""
+    ],
+    "One Up Vapor": [
+      ""
     ]
   },
   "products": [
@@ -331,25 +409,6 @@
       "series": ""
     },
     {
-      "id": "vapetasia-killer-fruits-trapple-100ml-8245",
-      "source_id": "8245",
-      "name": "KILLER FRUITS TRAPPLE 100ML",
-      "price_aud": 39.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Red Apple, Yellow Apple, Green Apple",
-        "nicotine_strength": "3mg",
-        "bottle_size": "100ml",
-        "pg_vg_ratio": "30/70"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-trapple-100ml-8245.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-trapple-100ml-8245.webp"
-      },
-      "brand": "Vapetasia",
-      "series": ""
-    },
-    {
       "id": "vapetasia-killer-fruits-blue-razz-tfn-e-juice-100ml-8276",
       "source_id": "8276",
       "name": "KILLER FRUITS BLUE RAZZ TFN E-JUICE 100ML",
@@ -364,25 +423,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-blue-razz-tfn-e-juice-100ml-8276.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-blue-razz-tfn-e-juice-100ml-8276.webp"
-      },
-      "brand": "Vapetasia",
-      "series": ""
-    },
-    {
-      "id": "vapetasia-killer-fruits-straw-guaw-100ml-8277",
-      "source_id": "8277",
-      "name": "KILLER FRUITS STRAW GUAW 100ML",
-      "price_aud": 39.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Red Apple, Yellow Apple, Green Apple",
-        "nicotine_strength": "3mg",
-        "bottle_size": "100ml",
-        "pg_vg_ratio": "30/70"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-straw-guaw-100ml-8277.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vapetasia-killer-fruits-straw-guaw-100ml-8277.webp"
       },
       "brand": "Vapetasia",
       "series": ""
@@ -499,24 +539,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/naked-100-cuban-blend-60ml-8281.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/naked-100-cuban-blend-60ml-8281.webp"
-      },
-      "brand": "Naked 100",
-      "series": "Cuban Blend"
-    },
-    {
-      "id": "naked-100-cuban-blend-60ml-12172",
-      "source_id": "12172",
-      "name": "CUBAN BLEND 60ML",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "bottle_size": "60ml",
-        "pg_vg": "65VG/35PG",
-        "flavor_profile": "Tobacco"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/naked-100-cuban-blend-60ml-12172.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/naked-100-cuban-blend-60ml-12172.webp"
       },
       "brand": "Naked 100",
       "series": "Cuban Blend"

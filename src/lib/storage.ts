@@ -59,7 +59,9 @@ export function useMyList() {
   const add = useCallback(
     (productId: string, quantity = 1) => {
       const current = read<ListItem[]>(KEYS.list, []);
-      const idx = current.findIndex((i) => i.productId === productId);
+      // Ne fusionne que dans une ligne HOMOGÈNE (sans flavors) — pas dans un
+      // pack mélangé qui porte le même productId mais une composition propre.
+      const idx = current.findIndex((i) => i.productId === productId && !i.flavors);
       const next =
         idx >= 0
           ? current.map((i, n) => (n === idx ? { ...i, quantity: normalizePackSize(i.quantity + quantity) } : i))
@@ -69,29 +71,54 @@ export function useMyList() {
     [save],
   );
 
+  const addPack = useCallback(
+    (productId: string, quantity: number, flavors: string[]) => {
+      const current = read<ListItem[]>(KEYS.list, []);
+      // Même pack (même saveur principale + mêmes saveurs, même ordre) → fusion.
+      const key = JSON.stringify(flavors);
+      const idx = current.findIndex(
+        (i) => i.productId === productId && i.flavors && JSON.stringify(i.flavors) === key,
+      );
+      const next =
+        idx >= 0
+          ? current.map((i, n) => (n === idx ? { ...i, quantity: normalizePackSize(i.quantity + quantity) } : i))
+          : [...current, { productId, quantity: normalizePackSize(quantity), flavors }];
+      save(next);
+    },
+    [save],
+  );
+
   const setQuantity = useCallback(
-    (productId: string, quantity: number) => {
+    (productId: string, quantity: number, flavors?: string[]) => {
       const current = read<ListItem[]>(KEYS.list, []);
       const normalizedQuantity = normalizePackSize(quantity);
+      const match = (i: ListItem) =>
+        i.productId === productId &&
+        (flavors === undefined) === (i.flavors === undefined) &&
+        (flavors === undefined || JSON.stringify(i.flavors) === JSON.stringify(flavors));
       const next =
         quantity <= 0
-          ? current.filter((i) => i.productId !== productId)
-          : current.some((i) => i.productId === productId)
-            ? current.map((i) => (i.productId === productId ? { ...i, quantity: normalizedQuantity } : i))
-            : [...current, { productId, quantity: normalizedQuantity }];
+          ? current.filter((i) => !match(i))
+          : current.some(match)
+            ? current.map((i) => (match(i) ? { ...i, quantity: normalizedQuantity } : i))
+            : [...current, { productId, quantity: normalizedQuantity, flavors }];
       save(next);
     },
     [save],
   );
 
   const remove = useCallback(
-    (productId: string) => {
-      save(read<ListItem[]>(KEYS.list, []).filter((i) => i.productId !== productId));
+    (productId: string, flavors?: string[]) => {
+      const match = (i: ListItem) =>
+        i.productId === productId &&
+        (flavors === undefined) === (i.flavors === undefined) &&
+        (flavors === undefined || JSON.stringify(i.flavors) === JSON.stringify(flavors));
+      save(read<ListItem[]>(KEYS.list, []).filter((i) => !match(i)));
     },
     [save],
   );
 
   const clear = useCallback(() => save([]), [save]);
 
-  return { items, add, setQuantity, remove, clear };
+  return { items, add, addPack, setQuantity, remove, clear };
 }

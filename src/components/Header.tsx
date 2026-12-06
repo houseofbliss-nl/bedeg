@@ -1,85 +1,239 @@
 import { Link } from "@tanstack/react-router";
 import { Search, ShoppingCart, Send, Menu } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useMyList } from "@/lib/storage";
 import { Sidebar } from "./Sidebar";
 import { SearchDialog } from "./SearchDialog";
 import { TELEGRAM_HANDLE, buildTelegramUrl, buildTelegramMessage } from "@/lib/telegram";
 
+const GOLD = "#FFC72C";
+const DARK = "#0B0B0F";
+
+/*
+ * Contenu du header : 100 % à nous (décisions du cahier des charges).
+ * La disposition reprend celle d'auvaper relevée à la source (06/12) :
+ * bande d'annonce sombre en haut, barre accent (or) avec logo centré +
+ * icônes à droite, ligne de menu centrée en dessous.
+ */
+const ANNOUNCEMENTS = [
+  "Live chat — we reply 24/7",
+  "Courier delivery 30 min–2 hrs across Australia",
+  "Pay with crypto and get -15% off",
+];
+
+const STORE_MENU = [
+  { label: "E Cigarettes", to: "/products/e-cigarettes" },
+  { label: "Pods & Cartridges", to: "/products/pods-cartridges" },
+  { label: "E Liquids", to: "/products/e-liquids" },
+  { label: "Accessories", to: "/products/accessories" },
+  { label: "Cannabinoids", to: "/products/cannabinoids" },
+  { label: "Edibles", to: "/products/edibles" },
+  { label: "Nicotine", to: "/products/nicotine" },
+  { label: "Psychedelics", to: "/products/psychedelics" },
+  { label: "Vaporizers", to: "/products/vaporizers" },
+  { label: "Tabac", to: "/products/tabac" },
+] as const;
+
+const BRANDS_MENU = [
+  "IGET",
+  "Alibarbar",
+  "Gunnpod",
+  "GeekVape",
+  "VooPoo",
+  "Vaporesso",
+  "SMOK",
+  "Aspire",
+  "Uwell",
+  "HQD",
+  "Al Fakher",
+];
+
 export function Header() {
   const { items } = useMyList();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [announceIdx, setAnnounceIdx] = useState(0);
   const count = items.reduce((s, i) => s + i.quantity, 0);
+
+  useEffect(() => {
+    const t = setInterval(
+      () => setAnnounceIdx((x) => (x + 1) % ANNOUNCEMENTS.length),
+      4000,
+    );
+    return () => clearInterval(t);
+  }, []);
+
+  const telegramHref = buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE);
 
   return (
     <>
-      <header className="sticky top-0 z-40 bg-[#14141A] border-b border-[#26262E]">
-        <div className="max-w-7xl mx-auto flex items-center px-4 md:px-6 h-[60px] md:h-[72px] gap-3">
-          {/* Hamburger - left */}
-          <button
-            type="button"
-            onClick={() => setSidebarOpen(true)}
-            aria-label="Open menu"
-            className="p-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity shrink-0"
-          >
-            <Menu className="h-6 w-6" strokeWidth={1.75} />
-          </button>
+      {/* ── Bande d'annonce (sombre, défilante) ── */}
+      <div className="bg-[#17171B] text-[#F4F4F5] text-center border-b border-[#26262E]">
+        <div className="relative h-8 md:h-9 overflow-hidden">
+          <div className="absolute inset-0 flex items-center justify-center px-4">
+            <p
+              key={announceIdx}
+              className="vl-announce-enter text-[13px] md:text-[15px] font-bold tracking-[0.01em] text-[#EDE1FF]"
+            >
+              {ANNOUNCEMENTS[announceIdx]}
+            </p>
+          </div>
+        </div>
+      </div>
 
-          {/* Logo - centered on mobile, left-aligned on desktop */}
+      {/* ── Barre accent (or) : logo centré + icônes ── */}
+      <header className="sticky top-0 z-40 shadow-[0_2px_8px_rgba(0,0,0,0.35)]">
+        <div
+          className="grid grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_1fr] items-center px-4 md:px-6"
+          style={{ backgroundColor: GOLD, color: DARK }}
+        >
+          {/* Logo — centré sur desktop, à gauche sur mobile */}
           <Link
             to="/"
-            aria-label="Vape Spot"
-            className="flex items-center md:order-none order-none md:mr-2 absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0"
+            aria-label="Vapor Lane — home"
+            className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center py-3 md:py-3.5"
           >
-            <img
-              src="/images/logo-vapespot.webp"
-              alt="Vape Spot"
-              className="h-7 md:h-9 w-auto"
-            />
+            <span className="font-title text-[22px] md:text-[26px] font-bold tracking-[0.12em] leading-none">
+              VAPOR&nbsp;LANE
+            </span>
           </Link>
 
-          {/* Search bar - desktop only */}
-          <div className="hidden md:flex flex-1 justify-center px-6">
+          {/* Icônes — à droite */}
+          <div className="col-start-2 md:col-start-3 justify-self-end flex items-center gap-0.5 md:gap-2">
+            {/* Recherche (desktop) */}
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="w-full max-w-xl flex items-center gap-3 h-11 px-4 rounded-full bg-[#1C1C24] text-sm text-[#9CA3AF] hover:bg-[#2A2A33] transition-colors"
+              aria-label="Search products"
+              className="hidden md:flex p-2 text-[#0B0B0F] hover:opacity-70 transition-opacity"
             >
-              <Search className="h-4 w-4" strokeWidth={2} />
-              <span>Search for products, brands…</span>
+              <Search className="h-5 w-5" strokeWidth={1.75} />
             </button>
-          </div>
 
-          {/* Right icons */}
-          <div className="flex items-center ml-auto gap-1">
-            {/* Cart - visible on all screens */}
+            {/* Panier / My Cart */}
             <Link
               to="/my-list"
-              aria-label="My List"
-              className="relative p-2 md:px-3 md:py-2 flex items-center gap-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity"
+              aria-label="My Cart"
+              className="relative p-2 flex items-center justify-center text-[#0B0B0F] hover:opacity-70 transition-opacity"
             >
               <ShoppingCart className="h-5 w-5" strokeWidth={1.75} />
-              <span className="hidden md:inline text-sm font-medium">My List</span>
               {count > 0 && (
-                <span className="absolute -top-0.5 right-0 md:static md:ml-1 min-w-[20px] h-[20px] px-1 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[11px] font-semibold flex items-center justify-center">
+                <span className="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#0B0B0F] text-[#FFC72C] text-[11px] font-semibold flex items-center justify-center">
                   {count}
                 </span>
               )}
             </Link>
 
-            {/* Telegram - desktop only */}
+            {/* Telegram (desktop) */}
             <a
-              href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}
+              href={telegramHref}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Telegram"
-              className="hidden md:flex p-2 md:px-3 md:py-2 items-center gap-1.5 text-[#F4F4F5] hover:opacity-70 transition-opacity"
+              className="hidden md:flex p-2 items-center justify-center text-[#0B0B0F] hover:opacity-70 transition-opacity"
             >
               <Send className="h-5 w-5" strokeWidth={1.75} />
-              <span className="hidden md:inline text-sm font-medium">Telegram</span>
             </a>
+
+            {/* Burger (mobile) */}
+            <button
+              type="button"
+              onClick={() => setSidebarOpen(true)}
+              aria-label="Open menu"
+              className="md:hidden p-2 text-[#0B0B0F] hover:opacity-70 transition-opacity"
+            >
+              <Menu className="h-6 w-6" strokeWidth={1.75} />
+            </button>
           </div>
+
+          {/* ── Menu central (desktop) ── */}
+          <nav className="col-span-2 md:col-span-3 hidden md:flex items-center justify-center border-t border-black/10 mt-1 pt-0.5 pb-1">
+            <ul className="flex items-center">
+              <li className="menu-item relative">
+                <Link to="/" className="menu-link block px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]">
+                  Home
+                </Link>
+              </li>
+
+              {/* VAPE STORE */}
+              <li className="menu-item relative">
+                <button
+                  type="button"
+                  className="menu-link flex items-center gap-1 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
+                >
+                  Vape Store
+                  <span className="text-[10px]">▾</span>
+                </button>
+                <div className="menu-dropdown absolute left-1/2 -translate-x-1/2 top-full pt-2 w-max z-50">
+                  <div className="bg-[#0B0B0F] border border-[#26262E] grid grid-cols-2 gap-x-4 px-3 py-3 min-w-[440px] shadow-xl">
+                    {STORE_MENU.map((item) => (
+                      <Link
+                        key={item.label}
+                        to={item.to}
+                        className="px-4 py-2.5 text-sm text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                    <div className="col-span-2 border-t border-[#26262E] mt-1 pt-1">
+                      <Link
+                        to="/products/e-cigarettes"
+                        className="block px-4 py-2.5 text-sm font-semibold text-[#FFC72C] hover:bg-[#1C1C24] transition-colors"
+                      >
+                        Browse all products →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              {/* BRANDS */}
+              <li className="menu-item relative">
+                <button
+                  type="button"
+                  className="menu-link flex items-center gap-1 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
+                >
+                  Brands
+                  <span className="text-[10px]">▾</span>
+                </button>
+                <div className="menu-dropdown absolute left-1/2 -translate-x-1/2 top-full pt-2 w-max z-50">
+                  <div className="bg-[#0B0B0F] border border-[#26262E] grid grid-cols-2 gap-x-4 px-4 py-3 min-w-[420px] shadow-xl">
+                    {BRANDS_MENU.map((brand) => (
+                      <Link
+                        key={brand}
+                        to={"/products/e-cigarettes"}
+                        search={{ brand }}
+                        className="px-3 py-2 text-sm text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
+                      >
+                        {brand}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </li>
+
+              <li className="menu-item relative">
+                <a
+                  href="#reasons"
+                  className="menu-link block px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
+                >
+                  Why Choose Us
+                </a>
+              </li>
+
+              <li className="menu-item relative">
+                <a
+                  href={telegramHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="menu-link flex items-center gap-1.5 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
+                >
+                  <Send className="h-4 w-4" strokeWidth={1.75} />
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </nav>
         </div>
       </header>
 

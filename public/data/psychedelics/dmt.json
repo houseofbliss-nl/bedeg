@@ -11,7 +11,11 @@
       "product_count": 1
     }
   ],
-  "series_index": {},
+  "series_index": {
+    "Shroom Bros": [
+      ""
+    ]
+  },
   "products": [
     {
       "id": "shroom-bros-dmt-8127",

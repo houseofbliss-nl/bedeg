@@ -7,9 +7,9 @@
   "file": "cannabinoids/cannabinoids-vapes/thc-vapes.json",
   "brands": [
     {
-      "name": "Ghost",
-      "slug": "ghost",
-      "product_count": 2
+      "name": "Cookies",
+      "slug": "cookies",
+      "product_count": 8
     },
     {
       "name": "Golden Goat",
@@ -17,9 +17,9 @@
       "product_count": 8
     },
     {
-      "name": "Exodus",
-      "slug": "exodus",
-      "product_count": 1
+      "name": "Ghost",
+      "slug": "ghost",
+      "product_count": 2
     },
     {
       "name": "Erth Wellness",
@@ -27,9 +27,9 @@
       "product_count": 1
     },
     {
-      "name": "Cookies",
-      "slug": "cookies",
-      "product_count": 8
+      "name": "Exodus",
+      "slug": "exodus",
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -45,6 +45,9 @@
     ],
     "Erth Wellness": [
       "Skinny Blend"
+    ],
+    "Cookies": [
+      ""
     ]
   },
   "products": [

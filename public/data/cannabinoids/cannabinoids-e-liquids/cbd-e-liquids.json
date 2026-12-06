@@ -9,10 +9,14 @@
     {
       "name": "Supreme CBD",
       "slug": "supreme-cbd",
-      "product_count": 26
+      "product_count": 18
     }
   ],
-  "series_index": {},
+  "series_index": {
+    "Supreme CBD": [
+      ""
+    ]
+  },
   "products": [
     {
       "id": "supreme-cbd-raspberry-pineapple-e-liquid-60ml-5567",
@@ -34,44 +38,6 @@
       "series": ""
     },
     {
-      "id": "supreme-cbd-sweet-strawberry-e-liquid-60ml-3000mg-5568",
-      "source_id": "5568",
-      "name": "Sweet Strawberry E-Liquid 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-sweet-strawberry-e-liquid-60ml-3000mg-5568.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-sweet-strawberry-e-liquid-60ml-3000mg-5568.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
-      "id": "supreme-cbd-spearmint-menthol-60ml-3000mg-5569",
-      "source_id": "5569",
-      "name": "Spearmint Menthol 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-spearmint-menthol-60ml-3000mg-5569.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-spearmint-menthol-60ml-3000mg-5569.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
       "id": "supreme-cbd-arctic-berry-60ml-3000mg-5570",
       "source_id": "5570",
       "name": "Arctic Berry 60ml (3000mg)",
@@ -86,25 +52,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-arctic-berry-60ml-3000mg-5570.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-arctic-berry-60ml-3000mg-5570.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
-      "id": "supreme-cbd-fruit-punch-e-liquid-60ml-3000mg-5571",
-      "source_id": "5571",
-      "name": "Fruit Punch E-Liquid 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-fruit-punch-e-liquid-60ml-3000mg-5571.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-fruit-punch-e-liquid-60ml-3000mg-5571.webp"
       },
       "brand": "Supreme CBD",
       "series": ""
@@ -148,25 +95,6 @@
       "series": ""
     },
     {
-      "id": "supreme-cbd-cosmic-candy-60ml-3000mg-5599",
-      "source_id": "5599",
-      "name": "Cosmic Candy 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-cosmic-candy-60ml-3000mg-5599.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-cosmic-candy-60ml-3000mg-5599.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
       "id": "supreme-cbd-vapes-grape-e-liquid-1500mg-5600",
       "source_id": "5600",
       "name": "Vapes Grape E-Liquid 1500mg",
@@ -181,25 +109,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-vapes-grape-e-liquid-1500mg-5600.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-vapes-grape-e-liquid-1500mg-5600.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
-      "id": "supreme-cbd-raspberry-pineapple-e-liquid-60ml-8328",
-      "source_id": "8328",
-      "name": "Raspberry Pineapple E-Liquid 60ml",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-raspberry-pineapple-e-liquid-60ml-8328.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-raspberry-pineapple-e-liquid-60ml-8328.webp"
       },
       "brand": "Supreme CBD",
       "series": ""
@@ -224,25 +133,6 @@
       "series": ""
     },
     {
-      "id": "supreme-cbd-arctic-berry-e-liquid-60ml-3000mg-8355",
-      "source_id": "8355",
-      "name": "Arctic Berry E-Liquid 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-arctic-berry-e-liquid-60ml-3000mg-8355.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-arctic-berry-e-liquid-60ml-3000mg-8355.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
       "id": "supreme-cbd-fruit-punch-60ml-3000mg-8356",
       "source_id": "8356",
       "name": "Fruit Punch 60ml (3000mg)",
@@ -257,44 +147,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-fruit-punch-60ml-3000mg-8356.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-fruit-punch-60ml-3000mg-8356.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
-      "id": "supreme-cbd-zesty-pink-e-liquid-60ml-3000mg-8357",
-      "source_id": "8357",
-      "name": "Zesty Pink E-Liquid 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-zesty-pink-e-liquid-60ml-3000mg-8357.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-zesty-pink-e-liquid-60ml-3000mg-8357.webp"
-      },
-      "brand": "Supreme CBD",
-      "series": ""
-    },
-    {
-      "id": "supreme-cbd-cherry-berry-ice-e-liquid-60ml-3000mg-8358",
-      "source_id": "8358",
-      "name": "Cherry Berry Ice E-Liquid 60ml (3000mg)",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "size": "60ml",
-        "cbd_content": "3000mg",
-        "nicotine_strength": "0mg",
-        "formulation": "CBD Isolate"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/supreme-cbd-cherry-berry-ice-e-liquid-60ml-3000mg-8358.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/supreme-cbd-cherry-berry-ice-e-liquid-60ml-3000mg-8358.webp"
       },
       "brand": "Supreme CBD",
       "series": ""

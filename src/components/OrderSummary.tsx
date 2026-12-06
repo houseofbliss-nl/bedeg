@@ -4,6 +4,7 @@ import { Send, ShieldAlert, Wallet, Landmark, Lock, Timer, Zap, Truck, MapPin, B
 import { findProduct, formatPrice, onImageError, productCard } from "@/lib/data";
 import { useMyList } from "@/lib/storage";
 import type { Product } from "@/lib/types";
+import { cleanFlavorName } from "@/lib/flavor";
 import { toast } from "sonner";
 import {
   buildOrderLines,
@@ -23,7 +24,10 @@ export function OrderSummary() {
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all(items.map((i) => findProduct(i.productId))).then((list) => {
+    const ids = [
+      ...new Set(items.flatMap((i) => [i.productId, ...(i.flavors ?? [])])),
+    ];
+    Promise.all(ids.map((id) => findProduct(id))).then((list) => {
       if (!cancelled) setProducts(list.filter((p): p is Product => p !== null));
     });
     return () => { cancelled = true; };
@@ -78,7 +82,7 @@ export function OrderSummary() {
           {lines.map((l, i) => {
             return (
               <li
-                key={l.product.id}
+                key={l.product.id + (l.flavors ? ":" + l.flavors.map((f) => f.id).join(",") : "")}
                 className={`grid grid-cols-[1fr_auto_auto_auto] gap-x-4 items-center py-3 ${
                   i < lines.length - 1 ? "border-b border-[#26262E]" : ""
                 }`}
@@ -96,6 +100,11 @@ export function OrderSummary() {
                   <p className="text-[14px] lg:text-[16px] font-semibold text-[#F4F4F5] leading-tight line-clamp-2 min-w-0">
                     {l.product.name}
                   </p>
+                  {l.flavors && l.flavors.length > 1 && (
+                    <p className="text-[11px] lg:text-[12px] text-[#71717A] leading-snug min-w-0">
+                      Flavors: {l.flavors.map((f) => cleanFlavorName(f.name, f.brand, f.series)).join(" + ")}
+                    </p>
+                  )}
                 </div>
 
                 {/* Price */}
@@ -130,7 +139,7 @@ export function OrderSummary() {
         </p>
       </div>
       <p className="text-[12px] text-[#D4AF37] mt-1 text-center lg:text-left">
-        Crypto / Gift Card total (10% off): {formatPrice(discountedOrdersTotal(lines))} AUD
+        Crypto / Gift Card total (15% off): {formatPrice(discountedOrdersTotal(lines))} AUD
       </p>
       <p className="text-[12px] text-[#F4F4F5] text-center lg:text-left">
         Minimum order: A$100.00
@@ -149,7 +158,7 @@ export function OrderSummary() {
               Your order will be processed after payment confirmation.
             </p>
             <p className="text-[13px] md:text-[15px] lg:text-[16px] text-[#D4AF37] mt-1.5 leading-snug font-semibold">
-              Save 10% when you pay with Crypto or a Gift Card.
+              Save 15% when you pay with Crypto or a Gift Card.
             </p>
           </div>
         </div>
@@ -309,7 +318,7 @@ export function OrderSummary() {
 
       <div className="flex items-center justify-center gap-1.5 text-xs text-[#71717A]">
         <Lock className="h-3 w-3" />
-        We'll receive your list on Telegram and confirm your order.
+        We'll receive your cart on Telegram and confirm your order.
       </div>
     </div>
   );

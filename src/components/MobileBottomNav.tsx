@@ -48,7 +48,7 @@ export function MobileBottomNav() {
               </span>
             )}
           </div>
-          <span className={labelClass(isActive("/my-list"))}>My List</span>
+          <span className={labelClass(isActive("/my-list"))}>My Cart</span>
         </Link>
         <a
           href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}

@@ -6,19 +6,39 @@
   "file": "e-cigarettes/pod-systems.json",
   "brands": [
     {
-      "name": "Aspire",
-      "slug": "aspire",
-      "product_count": 17
+      "name": "SMOK",
+      "slug": "smok",
+      "product_count": 27
     },
     {
-      "name": "Vigor Storm",
-      "slug": "vigor-storm",
-      "product_count": 9
+      "name": "GeekVape",
+      "slug": "geekvape",
+      "product_count": 26
+    },
+    {
+      "name": "Aspire",
+      "slug": "aspire",
+      "product_count": 16
+    },
+    {
+      "name": "OXVA",
+      "slug": "oxva",
+      "product_count": 15
     },
     {
       "name": "VooPoo",
       "slug": "voopoo",
-      "product_count": 15
+      "product_count": 14
+    },
+    {
+      "name": "Innokin",
+      "slug": "innokin",
+      "product_count": 11
+    },
+    {
+      "name": "Vaporesso",
+      "slug": "vaporesso",
+      "product_count": 10
     },
     {
       "name": "Lost Vape",
@@ -31,29 +51,19 @@
       "product_count": 9
     },
     {
-      "name": "OXVA",
-      "slug": "oxva",
-      "product_count": 15
+      "name": "Vaper Empire",
+      "slug": "vaper-empire",
+      "product_count": 9
     },
     {
-      "name": "Vaporesso",
-      "slug": "vaporesso",
-      "product_count": 11
+      "name": "Vigor Storm",
+      "slug": "vigor-storm",
+      "product_count": 9
     },
     {
-      "name": "SMOK",
-      "slug": "smok",
-      "product_count": 27
-    },
-    {
-      "name": "Innokin",
-      "slug": "innokin",
-      "product_count": 11
-    },
-    {
-      "name": "HorizonTech",
-      "slug": "horizontech",
-      "product_count": 1
+      "name": "Gunnpod",
+      "slug": "gunnpod",
+      "product_count": 4
     },
     {
       "name": "Vandy Vape",
@@ -61,33 +71,13 @@
       "product_count": 3
     },
     {
-      "name": "iJoy",
-      "slug": "ijoy",
-      "product_count": 1
-    },
-    {
-      "name": "DotMod",
-      "slug": "dotmod",
-      "product_count": 1
-    },
-    {
-      "name": "Vaper Empire",
-      "slug": "vaper-empire",
-      "product_count": 9
-    },
-    {
       "name": "Eleaf",
       "slug": "eleaf",
       "product_count": 2
     },
     {
-      "name": "GeekVape",
-      "slug": "geekvape",
-      "product_count": 28
-    },
-    {
-      "name": "Elf Bar",
-      "slug": "elf-bar",
+      "name": "ALLO",
+      "slug": "allo",
       "product_count": 1
     },
     {
@@ -96,14 +86,24 @@
       "product_count": 1
     },
     {
-      "name": "ALLO",
-      "slug": "allo",
+      "name": "DotMod",
+      "slug": "dotmod",
       "product_count": 1
     },
     {
-      "name": "Gunnpod",
-      "slug": "gunnpod",
-      "product_count": 24
+      "name": "Elf Bar",
+      "slug": "elf-bar",
+      "product_count": 1
+    },
+    {
+      "name": "HorizonTech",
+      "slug": "horizontech",
+      "product_count": 1
+    },
+    {
+      "name": "iJoy",
+      "slug": "ijoy",
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -169,6 +169,7 @@
       "DV",
       "Gala"
     ],
+    "HorizonTech": [],
     "Vandy Vape": [
       "Pulse AIO"
     ],
@@ -206,7 +207,7 @@
       "Sync"
     ],
     "Gunnpod": [
-      "MOSS"
+      "Kit"
     ]
   },
   "products": [
@@ -649,32 +650,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-kit-11330.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-kit-11330.webp"
-      },
-      "brand": "Aspire",
-      "series": "Vilter"
-    },
-    {
-      "id": "aspire-vilter-kit-12615",
-      "source_id": "12615",
-      "name": "Vilter Kit",
-      "price_aud": 64.99,
-      "currency": "AUD",
-      "specs": {
-        "dimensions": "106.5 mm x 22 mm x 12.5 mm",
-        "weight": "30.8 g",
-        "pod_capacity": "2 ml",
-        "battery_capacity": "450 mAh",
-        "charging_port": "USB-C",
-        "material": "Aluminum Alloy",
-        "coil_resistance": "1.0 ohm",
-        "fill_method": "Bottom Fill",
-        "activation": "Draw-activated",
-        "compatible_pods": "Aspire Vilter Pod",
-        "available_colors": "Black, Red, Grey"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-kit-12615.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-kit-12615.webp"
       },
       "brand": "Aspire",
       "series": "Vilter"
@@ -1248,34 +1223,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-doric-60-kit-6658.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-doric-60-kit-6658.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Doric"
-    },
-    {
-      "id": "voopoo-doric-galaxy-pen-kit-6689",
-      "source_id": "6689",
-      "name": "DORIC GALAXY PEN KIT",
-      "price_aud": 69.99,
-      "currency": "AUD",
-      "specs": {
-        "dimensions": "16mm * 110.2mm",
-        "material": "Aluminum Alloy, PCTG",
-        "pod_capacity": "2 mL",
-        "battery_capacity": "500mAh",
-        "output_power": "10W",
-        "resistance": "1.2Ω",
-        "charging_voltage": "5V/1A",
-        "magnetic_connection": "Yes",
-        "airflow": "Adjustable",
-        "filling_type": "Side-filling",
-        "activation": "Draw-activated",
-        "charging_port": "USB Type-C",
-        "pod_compatibility": "Doric Galaxy Pod Cartridge"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-doric-galaxy-pen-kit-6689.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-doric-galaxy-pen-kit-6689.webp"
       },
       "brand": "VooPoo",
       "series": "Doric"
@@ -2485,31 +2432,6 @@
       },
       "brand": "Vaporesso",
       "series": "Xros Cube"
-    },
-    {
-      "id": "vaporesso-xros-3-r-kit-7413",
-      "source_id": "7413",
-      "name": "Xros 3 R Kit",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "dimensions": "13.7 x 23.6 x 115.1 mm",
-        "pod_capacity": "3mL",
-        "battery_capacity": "1000mAh",
-        "charging_current": "5V/1A",
-        "coil_resistance": "0.6ohm, 1.0ohm",
-        "adjustable_airflow": "Yes",
-        "activation": "Draw or Button",
-        "material": "Aluminum Alloy, PCTG",
-        "filling_system": "Top-filling",
-        "display": "LED Indicator"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-7413.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-7413.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "XROS "
     },
     {
       "id": "vaporesso-xros-3-r-kit-11582",
@@ -4361,32 +4283,6 @@
       "series": "Aegis"
     },
     {
-      "id": "geekvape-h45-aegis-hero-2-45w-pod-kit-9654",
-      "source_id": "9654",
-      "name": "H45 (AEGIS HERO 2) 45W POD KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "wattage": "5-45W",
-        "coil_compatibility": "GeekVape B Series Coils",
-        "pod_capacity": "4mL",
-        "charging_port": "USB Type-C",
-        "display": "0.96-inch TFT Screen",
-        "airflow": "Adjustable Top Airflow",
-        "material": "Zinc Alloy, Leather, PCTG",
-        "dimensions": "43.1 x 28.6 x 121.9 mm",
-        "resistance_range": "0.1-2.0ohm",
-        "filling_system": "Top Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-h45-aegis-hero-2-45w-pod-kit-9654.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-h45-aegis-hero-2-45w-pod-kit-9654.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
-    },
-    {
       "id": "geekvape-b100-boost-pro-2-pod-kit-9757",
       "source_id": "9757",
       "name": "B100 BOOST PRO 2 POD KIT",
@@ -4876,31 +4772,6 @@
       "series": "Wenax"
     },
     {
-      "id": "geekvape-sonder-u-kit-8068",
-      "source_id": "8068",
-      "name": "SONDER U KIT",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "battery_capacity": "1000mAh",
-        "charging_port": "USB Type-C",
-        "coil_resistance": "0.7ohm",
-        "dimensions": "95.8 mm x 26.6mm",
-        "weight": "41g",
-        "fill_type": "Side Fill",
-        "material": "PCTG, Aluminium Alloy",
-        "output_wattage": "20W",
-        "activation": "Draw Activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-sonder-u-kit-8068.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-sonder-u-kit-8068.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Sonder"
-    },
-    {
       "id": "geekvape-sonder-u-kit-8637",
       "source_id": "8637",
       "name": "Sonder U Kit",
@@ -5107,7 +4978,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-cherry-pomegranate-13471.webp"
       },
       "brand": "Gunnpod",
-      "series": "MOSS"
+      "series": "Kit"
     },
     {
       "id": "gunnpod-moss-kit-13472",
@@ -5134,304 +5005,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13472.webp"
       },
       "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13473",
-      "source_id": "13473",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13473.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13473.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13474",
-      "source_id": "13474",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13474.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13474.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13503",
-      "source_id": "13503",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13503.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13503.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13504",
-      "source_id": "13504",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13504.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13504.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13505",
-      "source_id": "13505",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13505.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13505.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13506",
-      "source_id": "13506",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13506.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13506.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13507",
-      "source_id": "13507",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13507.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13507.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13508",
-      "source_id": "13508",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13508.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13508.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13509",
-      "source_id": "13509",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13509.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13509.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13510",
-      "source_id": "13510",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13510.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13510.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13511",
-      "source_id": "13511",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13511.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13511.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
+      "series": "Kit"
     },
     {
       "id": "gunnpod-moss-strawberry-kiwi-ice-13512",
@@ -5458,34 +5032,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-strawberry-kiwi-ice-13512.webp"
       },
       "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13513",
-      "source_id": "13513",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13513.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13513.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
+      "series": "Kit"
     },
     {
       "id": "gunnpod-moss-banana-ice-13580",
@@ -5512,223 +5059,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-banana-ice-13580.webp"
       },
       "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13656",
-      "source_id": "13656",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13656.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13656.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13657",
-      "source_id": "13657",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13657.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13657.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13658",
-      "source_id": "13658",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13658.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13658.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-13701",
-      "source_id": "13701",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13701.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13701.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-14008",
-      "source_id": "14008",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14008.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14008.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-14009",
-      "source_id": "14009",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14009.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14009.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-14010",
-      "source_id": "14010",
-      "name": "MOSS KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14010.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14010.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
-    },
-    {
-      "id": "gunnpod-moss-kit-14014",
-      "source_id": "14014",
-      "name": "MOSS - KIT",
-      "price_aud": 74.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "15mL",
-        "battery_capacity": "1200mAh",
-        "charging_port": "USB-C",
-        "coil_resistance": "0.8ohm",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "material": "PCTG",
-        "dimensions": "88mm x 45mm x 20mm",
-        "weight": "85g",
-        "refillable": "Yes",
-        "replaceable_coil": "Yes",
-        "activation": "Draw-activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14014.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-14014.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "MOSS"
+      "series": "Kit"
     }
   ]
 }

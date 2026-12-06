@@ -7,39 +7,9 @@
   "file": "vaporizers/concentrate-wax/portable.json",
   "brands": [
     {
-      "name": "O.pen",
-      "slug": "o.pen",
-      "product_count": 2
-    },
-    {
-      "name": "Evolv",
-      "slug": "evolv",
-      "product_count": 1
-    },
-    {
-      "name": "Dr. Dabber",
-      "slug": "dr.-dabber",
-      "product_count": 4
-    },
-    {
-      "name": "Puffco",
-      "slug": "puffco",
-      "product_count": 2
-    },
-    {
-      "name": "Cookies",
-      "slug": "cookies",
-      "product_count": 1
-    },
-    {
       "name": "Pulsar",
       "slug": "pulsar",
       "product_count": 15
-    },
-    {
-      "name": "Groove",
-      "slug": "groove",
-      "product_count": 1
     },
     {
       "name": "Yocan",
@@ -47,9 +17,9 @@
       "product_count": 8
     },
     {
-      "name": "Lookah",
-      "slug": "lookah",
-      "product_count": 4
+      "name": "G Pen",
+      "slug": "g-pen",
+      "product_count": 6
     },
     {
       "name": "Ooze",
@@ -57,13 +27,48 @@
       "product_count": 5
     },
     {
-      "name": "G Pen",
-      "slug": "g-pen",
-      "product_count": 8
+      "name": "Lookah",
+      "slug": "lookah",
+      "product_count": 4
+    },
+    {
+      "name": "Dr. Dabber",
+      "slug": "dr-dabber",
+      "product_count": 3
+    },
+    {
+      "name": "Hitoki",
+      "slug": "hitoki",
+      "product_count": 2
+    },
+    {
+      "name": "O.pen",
+      "slug": "o-pen",
+      "product_count": 2
+    },
+    {
+      "name": "Puffco",
+      "slug": "puffco",
+      "product_count": 2
+    },
+    {
+      "name": "Vivant",
+      "slug": "vivant",
+      "product_count": 2
     },
     {
       "name": "Boundless Vaporizers",
       "slug": "boundless-vaporizers",
+      "product_count": 1
+    },
+    {
+      "name": "Cookies",
+      "slug": "cookies",
+      "product_count": 1
+    },
+    {
+      "name": "Evolv",
+      "slug": "evolv",
       "product_count": 1
     },
     {
@@ -72,19 +77,9 @@
       "product_count": 1
     },
     {
-      "name": "Vivant",
-      "slug": "vivant",
-      "product_count": 2
-    },
-    {
-      "name": "XVape",
-      "slug": "xvape",
+      "name": "Groove",
+      "slug": "groove",
       "product_count": 1
-    },
-    {
-      "name": "Hitoki",
-      "slug": "hitoki",
-      "product_count": 2
     },
     {
       "name": "Ispire",
@@ -95,11 +90,67 @@
       "name": "Origin",
       "slug": "origin",
       "product_count": 1
+    },
+    {
+      "name": "XVape",
+      "slug": "xvape",
+      "product_count": 1
     }
   ],
   "series_index": {
+    "O.pen": [
+      ""
+    ],
+    "Evolv": [
+      ""
+    ],
+    "Dr. Dabber": [
+      ""
+    ],
+    "Puffco": [
+      ""
+    ],
+    "Cookies": [
+      ""
+    ],
+    "Pulsar": [
+      ""
+    ],
+    "Groove": [
+      ""
+    ],
+    "Yocan": [
+      ""
+    ],
+    "Lookah": [
+      ""
+    ],
+    "Ooze": [
+      ""
+    ],
+    "G Pen": [
+      ""
+    ],
+    "Boundless Vaporizers": [
+      ""
+    ],
+    "Focus V": [
+      ""
+    ],
     "Vivant": [
       "Dabox Pro"
+    ],
+    "XVape": [
+      ""
+    ],
+    "Hitoki": [
+      ""
+    ],
+    "Ispire": [
+      ""
+    ],
+    "Origin": [
+      ""
     ]
   },
   "products": [
@@ -233,35 +284,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/dr-dabber-light-vaporizer-kit-140mah-2852.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/dr-dabber-light-vaporizer-kit-140mah-2852.webp"
-      },
-      "brand": "Dr. Dabber",
-      "series": ""
-    },
-    {
-      "id": "dr-dabber-light-vaporizer-kit-140mah-2970",
-      "source_id": "2970",
-      "name": "Light Vaporizer Kit - 140mAh",
-      "price_aud": 639.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "140mAh",
-        "voltage_levels": "3",
-        "coil_type": "Quartz",
-        "compatible_concentrates": "Wax",
-        "preheat_function": "Yes",
-        "charging_method": "USB",
-        "dimensions": "9.5cm x 1cm",
-        "weight": "14g",
-        "material": "Stainless Steel",
-        "connection": "510 Thread",
-        "activation": "Button-activated",
-        "heat_up_time": "5-10 seconds",
-        "sessions_per_charge": "20",
-        "warranty": "1 Year Limited"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/dr-dabber-light-vaporizer-kit-140mah-2970.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/dr-dabber-light-vaporizer-kit-140mah-2970.webp"
       },
       "brand": "Dr. Dabber",
       "series": ""
@@ -1287,34 +1309,6 @@
       "series": ""
     },
     {
-      "id": "g-pen-micro-vaporizer-2620",
-      "source_id": "2620",
-      "name": "Micro+ Vaporizer",
-      "price_aud": 199.99,
-      "currency": "AUD",
-      "specs": {
-        "vaporizer_type": "wax",
-        "battery_capacity": "500mAh",
-        "voltage_levels": "3",
-        "charging_port": "USB-C",
-        "connection": "510-thread",
-        "material": "zinc alloy",
-        "activation": "button-activated",
-        "coil_material": "ceramic",
-        "airflow": "adjustable",
-        "heat_time": "5 seconds",
-        "dimensions": "114mm x 19mm",
-        "weight": "50g",
-        "color": "blue"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/g-pen-micro-vaporizer-2620.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/g-pen-micro-vaporizer-2620.webp"
-      },
-      "brand": "G Pen",
-      "series": ""
-    },
-    {
       "id": "g-pen-lemonnade-x-g-pen-micro-vaporizer-2621",
       "source_id": "2621",
       "name": "Lemonnade X G Pen Micro+ Vaporizer",
@@ -1391,37 +1385,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/g-pen-roam-portable-e-rig-vaporizer-2854.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/g-pen-roam-portable-e-rig-vaporizer-2854.webp"
-      },
-      "brand": "G Pen",
-      "series": ""
-    },
-    {
-      "id": "g-pen-roam-portable-e-rig-vaporizer-2891",
-      "source_id": "2891",
-      "name": "Roam – Portable E-Rig Vaporizer",
-      "price_aud": 369.99,
-      "currency": "AUD",
-      "specs": {
-        "compatible_material": "wax concentrates",
-        "battery_capacity": "1300mAh",
-        "voltage_modes": "variable voltage",
-        "temperature_range": "204°C - 427°C (400°F - 800°F)",
-        "heat_up_time": "5 seconds",
-        "charging_time": "2-3 hours",
-        "connection": "micro-USB",
-        "dimensions": "121mm x 33mm x 33mm",
-        "weight": "181g",
-        "water_filtration": "yes",
-        "replaceable_atomizer": "yes",
-        "material": "aluminum alloy, silicone",
-        "display": "LED",
-        "haptic_feedback": "yes",
-        "automatic_shutoff": "yes",
-        "warranty": "1 year"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/g-pen-roam-portable-e-rig-vaporizer-2891.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/g-pen-roam-portable-e-rig-vaporizer-2891.webp"
       },
       "brand": "G Pen",
       "series": ""

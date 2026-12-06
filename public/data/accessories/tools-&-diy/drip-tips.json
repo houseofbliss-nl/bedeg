@@ -7,19 +7,19 @@
   "file": "accessories/tools-&-diy/drip-tips.json",
   "brands": [
     {
-      "name": "Pulsar",
-      "slug": "pulsar",
+      "name": "Aspire",
+      "slug": "aspire",
       "product_count": 1
     },
     {
       "name": "GeekVape",
       "slug": "geekvape",
-      "product_count": 2
+      "product_count": 1
     },
     {
-      "name": "Aspire",
-      "slug": "aspire",
-      "product_count": 2
+      "name": "Pulsar",
+      "slug": "pulsar",
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -56,25 +56,6 @@
       "series": "510 DL Pipe"
     },
     {
-      "id": "geekvape-wenax-filter-drip-tip-10-pack-9141",
-      "source_id": "9141",
-      "name": "Wenax Filter Drip Tip – 10 Pack",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "material": "Paper",
-        "quantity": "10",
-        "compatible_with": "Wenax series devices",
-        "color": "White"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-wenax-filter-drip-tip-10-pack-9141.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-wenax-filter-drip-tip-10-pack-9141.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Wenax"
-    },
-    {
       "id": "geekvape-wenax-filter-drip-tip-10-pack-12559",
       "source_id": "12559",
       "name": "Wenax Filter Drip Tip – 10 Pack",
@@ -107,24 +88,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-paper-filter-drip-tip-11331.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-paper-filter-drip-tip-11331.webp"
-      },
-      "brand": "Aspire",
-      "series": "Vilter"
-    },
-    {
-      "id": "aspire-vilter-paper-filter-drip-tip-12616",
-      "source_id": "12616",
-      "name": "VILTER PAPER FILTER DRIP TIP",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "material": "Paper",
-        "compatible_with": "Aspire Vilter Pod System",
-        "quantity": "10 per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-paper-filter-drip-tip-12616.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-paper-filter-drip-tip-12616.webp"
       },
       "brand": "Aspire",
       "series": "Vilter"

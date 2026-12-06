@@ -40,7 +40,7 @@ export function AgeGate({ children }: { children: React.ReactNode }) {
           {/* Logo */}
           <img
             src="/images/cat/logo-vapespot.webp"
-            alt="Vape Spot"
+            alt="Vapor Lane"
             className="h-10 w-auto object-contain mb-10"
           />
 

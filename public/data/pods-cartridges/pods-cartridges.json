@@ -5,49 +5,29 @@
   "file": "pods-cartridges/pods-cartridges.json",
   "brands": [
     {
-      "name": "Lost Vape",
-      "slug": "lost-vape",
-      "product_count": 7
+      "name": "Gunnpod",
+      "slug": "gunnpod",
+      "product_count": 21
     },
     {
-      "name": "VooPoo",
-      "slug": "voopoo",
+      "name": "IGET",
+      "slug": "iget",
+      "product_count": 19
+    },
+    {
+      "name": "GeekVape",
+      "slug": "geekvape",
       "product_count": 18
     },
     {
       "name": "Uwell",
       "slug": "uwell",
-      "product_count": 13
+      "product_count": 9
     },
     {
-      "name": "Vaporesso",
-      "slug": "vaporesso",
-      "product_count": 10
-    },
-    {
-      "name": "Innokin",
-      "slug": "innokin",
-      "product_count": 2
-    },
-    {
-      "name": "SMOK",
-      "slug": "smok",
-      "product_count": 4
-    },
-    {
-      "name": "RELX",
-      "slug": "relx",
-      "product_count": 2
-    },
-    {
-      "name": "HorizonTech",
-      "slug": "horizontech",
-      "product_count": 2
-    },
-    {
-      "name": "Steam Crave",
-      "slug": "steam-crave",
-      "product_count": 2
+      "name": "Aspire",
+      "slug": "aspire",
+      "product_count": 8
     },
     {
       "name": "OXVA",
@@ -57,7 +37,32 @@
     {
       "name": "VOOM",
       "slug": "voom",
-      "product_count": 16
+      "product_count": 8
+    },
+    {
+      "name": "VooPoo",
+      "slug": "voopoo",
+      "product_count": 8
+    },
+    {
+      "name": "Vigor Storm",
+      "slug": "vigor-storm",
+      "product_count": 7
+    },
+    {
+      "name": "Vaporesso",
+      "slug": "vaporesso",
+      "product_count": 5
+    },
+    {
+      "name": "Lost Vape",
+      "slug": "lost-vape",
+      "product_count": 4
+    },
+    {
+      "name": "SMOK",
+      "slug": "smok",
+      "product_count": 2
     },
     {
       "name": "Vaper Empire",
@@ -67,32 +72,27 @@
     {
       "name": "Eleaf",
       "slug": "eleaf",
-      "product_count": 3
+      "product_count": 1
     },
     {
-      "name": "GeekVape",
-      "slug": "geekvape",
-      "product_count": 26
+      "name": "HorizonTech",
+      "slug": "horizontech",
+      "product_count": 1
     },
     {
-      "name": "Aspire",
-      "slug": "aspire",
-      "product_count": 14
+      "name": "Innokin",
+      "slug": "innokin",
+      "product_count": 1
     },
     {
-      "name": "IGET",
-      "slug": "iget",
-      "product_count": 20
+      "name": "RELX",
+      "slug": "relx",
+      "product_count": 1
     },
     {
-      "name": "Gunnpod",
-      "slug": "gunnpod",
-      "product_count": 22
-    },
-    {
-      "name": "Vigor Storm",
-      "slug": "vigor-storm",
-      "product_count": 7
+      "name": "Steam Crave",
+      "slug": "steam-crave",
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -139,6 +139,7 @@
       "Artio",
       "XLIM"
     ],
+    "VOOM": [],
     "Vaper Empire": [
       "VIGGO",
       "V-Pack"
@@ -169,34 +170,13 @@
       "BAR Plus"
     ],
     "Gunnpod": [
-      "Moss"
+      "Pod Only"
     ],
     "Vigor Storm": [
       "Elite"
     ]
   },
   "products": [
-    {
-      "id": "lost-vape-e-plus-replacement-pods-4142",
-      "source_id": "4142",
-      "name": "E-Plus Replacement Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "3ml",
-        "coil_resistance": "0.3ohm / 0.6ohm",
-        "filling_system": "Side Filling",
-        "pod_material": "PCTG",
-        "coil_type": "Integrated Mesh Coil",
-        "quantity": "2 pods per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-4142.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-4142.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "E-Plus"
-    },
     {
       "id": "lost-vape-e-plus-replacement-pods-10470",
       "source_id": "10470",
@@ -214,27 +194,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-10470.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-10470.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "E-Plus"
-    },
-    {
-      "id": "lost-vape-e-plus-replacement-pods-11705",
-      "source_id": "11705",
-      "name": "E-Plus Replacement Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "3ml",
-        "coil_resistance": "0.3ohm / 0.6ohm",
-        "filling_system": "Side Filling",
-        "pod_material": "PCTG",
-        "coil_type": "Integrated Mesh Coil",
-        "quantity": "2 pods per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-11705.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-e-plus-replacement-pods-11705.webp"
       },
       "brand": "Lost Vape",
       "series": "E-Plus"
@@ -284,28 +243,6 @@
       "series": "Ursa Mini"
     },
     {
-      "id": "lost-vape-ursa-v2-replacement-pods-3-pack-4425",
-      "source_id": "4425",
-      "name": "Ursa V2 Replacement Pods (3-Pack)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2.5mL",
-        "coil_resistance": "0.8ohm",
-        "compatible_with": "Lost Vape Ursa Series",
-        "quantity": "3 pods per pack",
-        "filling_mechanism": "Side Filling",
-        "coil_type": "Integrated Coil",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-ursa-v2-replacement-pods-3-pack-4425.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-ursa-v2-replacement-pods-3-pack-4425.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "Ursa V2"
-    },
-    {
       "id": "lost-vape-ursa-v2-replacement-pods-3-pack-11916",
       "source_id": "11916",
       "name": "Ursa V2 Replacement Pods (3-Pack)",
@@ -326,48 +263,6 @@
       },
       "brand": "Lost Vape",
       "series": "Ursa V2"
-    },
-    {
-      "id": "voopoo-argus-pod-cartridge-4187",
-      "source_id": "4187",
-      "name": "Argus Pod Cartridge",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2.0ml",
-        "coil_resistance": "1.2ohm",
-        "quantity": "3pcs",
-        "compatible_with": "VooPoo Argus Pod System",
-        "filling_method": "Side Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-pod-cartridge-4187.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-pod-cartridge-4187.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus"
-    },
-    {
-      "id": "voopoo-argus-e40-replacement-pods-2ml-2-pods-4772",
-      "source_id": "4772",
-      "name": "Argus E40 Replacement pods 2ml – 2 Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "0.3ohm",
-        "compatible_with": "VooPoo Argus E40",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Side Filling",
-        "coil_type": "Integrated Coil",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-e40-replacement-pods-2ml-2-pods-4772.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-e40-replacement-pods-2ml-2-pods-4772.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus"
     },
     {
       "id": "voopoo-argus-e40-replacement-pod-pack-of-2-6750",
@@ -434,68 +329,6 @@
       "series": "Argus"
     },
     {
-      "id": "voopoo-argus-e40-replacement-pods-2ml-2-pods-12028",
-      "source_id": "12028",
-      "name": "Argus E40 Replacement pods 2ml – 2 Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "0.3ohm",
-        "compatible_with": "VooPoo Argus E40",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Side Filling",
-        "coil_type": "Integrated Coil",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-e40-replacement-pods-2ml-2-pods-12028.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-e40-replacement-pods-2ml-2-pods-12028.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus"
-    },
-    {
-      "id": "voopoo-pnp-x-dtl-cartridge-2-pack-4426",
-      "source_id": "4426",
-      "name": "PnP X DTL Cartridge 2-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "cartridge_type": "Refillable",
-        "compatible_with": "VooPoo PnP X devices",
-        "vape_style": "DTL",
-        "capacity": "5mL",
-        "quantity": "2-Pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-x-dtl-cartridge-2-pack-4426.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-x-dtl-cartridge-2-pack-4426.webp"
-      },
-      "brand": "VooPoo",
-      "series": "PnP"
-    },
-    {
-      "id": "voopoo-pnp-pods-2-pack-4480",
-      "source_id": "4480",
-      "name": "PnP Pods 2-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "4.5ml",
-        "coil_compatibility": "VooPoo PnP Coils",
-        "quantity_per_pack": "2",
-        "compatible_devices": "VooPoo Drag Baby Trio, VooPoo Drag S, VooPoo Drag X, VooPoo Vinci, VooPoo Vinci X, VooPoo Argus Air, VooPoo Argus, VooPoo Argus Pro",
-        "fill_method": "Bottom Fill"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-pods-2-pack-4480.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-pods-2-pack-4480.webp"
-      },
-      "brand": "VooPoo",
-      "series": "PnP"
-    },
-    {
       "id": "voopoo-pnp-pods-2-pack-10650",
       "source_id": "10650",
       "name": "PnP Pods 2-Pack",
@@ -536,45 +369,6 @@
       "series": "PnP"
     },
     {
-      "id": "voopoo-pnp-pods-2-pack-11962",
-      "source_id": "11962",
-      "name": "PnP Pods 2-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "4.5ml",
-        "coil_compatibility": "VooPoo PnP Coils",
-        "quantity_per_pack": "2",
-        "compatible_devices": "VooPoo Drag Baby Trio, VooPoo Drag S, VooPoo Drag X, VooPoo Vinci, VooPoo Vinci X, VooPoo Argus Air, VooPoo Argus, VooPoo Argus Pro",
-        "fill_method": "Bottom Fill"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-pods-2-pack-11962.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-pnp-pods-2-pack-11962.webp"
-      },
-      "brand": "VooPoo",
-      "series": "PnP"
-    },
-    {
-      "id": "voopoo-vmate-replacement-pod-2-pack-4472",
-      "source_id": "4472",
-      "name": "VMate Replacement Pod 2-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "coil_resistance": "0.7ohm",
-        "compatible_with": "V Thru series, VMate series devices",
-        "quantity": "2 pods per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-vmate-replacement-pod-2-pack-4472.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-vmate-replacement-pod-2-pack-4472.webp"
-      },
-      "brand": "VooPoo",
-      "series": "VMate"
-    },
-    {
       "id": "voopoo-vmate-replacement-pod-2-pack-11924",
       "source_id": "11924",
       "name": "VMate Replacement Pod 2-Pack",
@@ -592,28 +386,6 @@
       },
       "brand": "VooPoo",
       "series": "VMate"
-    },
-    {
-      "id": "voopoo-vinci-3-pod-6654",
-      "source_id": "6654",
-      "name": "VINCI 3 POD",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "4mL",
-        "compatible_with": "VooPoo Vinci 3",
-        "coil_resistance": "0.3ohm, 0.6ohm",
-        "coil_type": "Integrated",
-        "filling_mechanism": "Side-fill",
-        "material": "PCTG",
-        "quantity": "2pcs/pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-vinci-3-pod-6654.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-vinci-3-pod-6654.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Vinci"
     },
     {
       "id": "voopoo-vinci-3-pod-11217",
@@ -638,50 +410,6 @@
       "series": "Vinci"
     },
     {
-      "id": "voopoo-vinci-3-pod-12574",
-      "source_id": "12574",
-      "name": "VINCI 3 POD",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "4mL",
-        "compatible_with": "VooPoo Vinci 3",
-        "coil_resistance": "0.3ohm, 0.6ohm",
-        "coil_type": "Integrated",
-        "filling_mechanism": "Side-fill",
-        "material": "PCTG",
-        "quantity": "2pcs/pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-vinci-3-pod-12574.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-vinci-3-pod-12574.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Vinci"
-    },
-    {
-      "id": "voopoo-doric-galaxy-replacement-pod-pack-of-2-6659",
-      "source_id": "6659",
-      "name": "DORIC GALAXY REPLACEMENT POD (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "coil_resistance": "1.2ohm",
-        "coil_type": "Mesh",
-        "quantity": "2 pods per pack",
-        "filling_method": "Side Filling",
-        "compatible_with": "VooPoo Doric Galaxy Pen",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-doric-galaxy-replacement-pod-pack-of-2-6659.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-doric-galaxy-replacement-pod-pack-of-2-6659.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Doric"
-    },
-    {
       "id": "voopoo-doric-galaxy-replacement-pod-pack-of-2-12575",
       "source_id": "12575",
       "name": "DORIC GALAXY REPLACEMENT POD (PACK OF 2)",
@@ -702,70 +430,6 @@
       },
       "brand": "VooPoo",
       "series": "Doric"
-    },
-    {
-      "id": "uwell-caliburn-g2-empty-cartridge-4346",
-      "source_id": "4346",
-      "name": "CALIBURN G2 Empty Cartridge",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "Uwell Caliburn G2 Pod System",
-        "quantity": "2 pods per pack",
-        "coil_type": "FeCrAI UN2 Meshed-H 1.2ohm (pre-installed)",
-        "filling_mechanism": "Top Filling",
-        "material": "PCTG",
-        "resistance": "1.2ohm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-4346.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-4346.webp"
-      },
-      "brand": "Uwell",
-      "series": "Caliburn"
-    },
-    {
-      "id": "uwell-caliburn-g2-replacement-pods-4347",
-      "source_id": "4347",
-      "name": "Caliburn G2 Replacement Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "Uwell Caliburn G2 Pod System",
-        "coil_type": "FeCrAI UN2 Meshed-H",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Top Filling",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-replacement-pods-4347.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-replacement-pods-4347.webp"
-      },
-      "brand": "Uwell",
-      "series": "Caliburn"
-    },
-    {
-      "id": "uwell-caliburn-g2-empty-cartridge-5838",
-      "source_id": "5838",
-      "name": "Caliburn G2 Empty Cartridge",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "Uwell Caliburn G2 Pod System",
-        "quantity": "2 pods per pack",
-        "coil_type": "FeCrAI UN2 Meshed-H",
-        "filling_mechanism": "Top Filling",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-5838.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-5838.webp"
-      },
-      "brand": "Uwell",
-      "series": "Caliburn"
     },
     {
       "id": "uwell-caliburn-koko-refillable-pod-12ohm-original-caliburnkoko-11654",
@@ -922,27 +586,6 @@
       "series": "Caliburn"
     },
     {
-      "id": "uwell-caliburn-g2-empty-cartridge-12301",
-      "source_id": "12301",
-      "name": "Caliburn G2 Empty Cartridge",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "Uwell Caliburn G2 Pod System",
-        "quantity": "2 pods per pack",
-        "coil_type": "FeCrAI UN2 Meshed-H",
-        "filling_mechanism": "Top Filling",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-12301.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-empty-cartridge-12301.webp"
-      },
-      "brand": "Uwell",
-      "series": "Caliburn"
-    },
-    {
       "id": "uwell-valyrian-replacement-pod-3ml-5531",
       "source_id": "5531",
       "name": "VALYRIAN REPLACEMENT POD 3ML",
@@ -983,25 +626,6 @@
       "series": "Marsupod"
     },
     {
-      "id": "vaporesso-xros-series-10ω-mesh-pod-4419",
-      "source_id": "4419",
-      "name": "XROS Series 1.0Ω Mesh Pod",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "1.0Ω",
-        "coil_type": "Mesh",
-        "quantity_per_pack": "4pcs"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-series-10ω-mesh-pod-4419.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-series-10ω-mesh-pod-4419.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "XROS"
-    },
-    {
       "id": "vaporesso-xros-series-10ω-mesh-pod-11879",
       "source_id": "11879",
       "name": "XROS Series 1.0Ω Mesh Pod",
@@ -1019,51 +643,6 @@
       },
       "brand": "Vaporesso",
       "series": "XROS"
-    },
-    {
-      "id": "vaporesso-armour-g-replacement-xl-pod-4423",
-      "source_id": "4423",
-      "name": "Armour G Replacement XL Pod",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "5mL",
-        "quantity": "2 pods per pack",
-        "compatible_with": "Vaporesso Armour Max Kit, Vaporesso Armour S Kit",
-        "filling_method": "Top Filling",
-        "coil_compatibility": "GTi Coils"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-g-replacement-xl-pod-4423.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-g-replacement-xl-pod-4423.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Armour"
-    },
-    {
-      "id": "vaporesso-armour-g-replacement-pods-5837",
-      "source_id": "5837",
-      "name": "Armour G Replacement Pods",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "Vaporesso Armour G Kit",
-        "coil_type": "Integrated Mesh Coil",
-        "coil_resistance": "0.6ohm, 0.8ohm",
-        "filling_mechanism": "Bottom Fill",
-        "quantity_per_pack": "2 pods",
-        "material": "PCTG",
-        "connection": "Magnetic",
-        "vaping_style": "DTL",
-        "adjustable_airflow": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-g-replacement-pods-5837.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-g-replacement-pods-5837.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Armour"
     },
     {
       "id": "vaporesso-armour-g-replacement-xl-pod-11912",
@@ -1111,28 +690,6 @@
       "series": "Armour"
     },
     {
-      "id": "vaporesso-luxe-x-corex-20-pod-pack-of-2-4587",
-      "source_id": "4587",
-      "name": "LUXE X COREX 2.0 POD (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "5ml",
-        "coil_type": "Mesh",
-        "compatible_with": "Vaporesso Luxe X / Luxe XR / Luxe X Pro",
-        "resistance": "0.4ohm / 0.6ohm / 0.8ohm",
-        "quantity": "2 pods per pack",
-        "filling_system": "Bottom Fill",
-        "coil_replaceable": "Non-Replaceable"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-x-corex-20-pod-pack-of-2-4587.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-x-corex-20-pod-pack-of-2-4587.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Luxe"
-    },
-    {
       "id": "vaporesso-luxe-xr-replacement-pod-pack-of-2-10658",
       "source_id": "10658",
       "name": "LUXE XR REPLACEMENT POD (PACK OF 2)",
@@ -1177,50 +734,6 @@
       "series": "Luxe"
     },
     {
-      "id": "vaporesso-luxe-xr-replacement-pod-pack-of-2-11976",
-      "source_id": "11976",
-      "name": "LUXE XR REPLACEMENT POD (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "5ml",
-        "compatible_coils": "GTX Coils",
-        "coil_installation": "Press-Fit",
-        "pod_type": "Refillable",
-        "quantity_per_pack": "2",
-        "filling_method": "Bottom Filling",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-xr-replacement-pod-pack-of-2-11976.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-xr-replacement-pod-pack-of-2-11976.webp"
-      },
-      "brand": "Vaporesso",
-      "series": "Luxe"
-    },
-    {
-      "id": "innokin-arcfire-ks212-replacement-pod-2-pack-4428",
-      "source_id": "4428",
-      "name": "ArcFire KS212 Replacement Pod 2-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "1.2ohm",
-        "quantity": "2 pods per pack",
-        "refillable": "Yes",
-        "compatible_with": "Innokin ArcFire Kit",
-        "coil_type": "Integrated coil",
-        "filling_mechanism": "Side filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-arcfire-ks212-replacement-pod-2-pack-4428.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-arcfire-ks212-replacement-pod-2-pack-4428.webp"
-      },
-      "brand": "Innokin",
-      "series": "ArcFire KS212"
-    },
-    {
       "id": "innokin-arcfire-ks212-replacement-pod-2-pack-11918",
       "source_id": "11918",
       "name": "ArcFire KS212 Replacement Pod 2-Pack",
@@ -1241,48 +754,6 @@
       },
       "brand": "Innokin",
       "series": "ArcFire KS212"
-    },
-    {
-      "id": "smok-rpm-c-pod-2ml-empty-pods-3-pack-4429",
-      "source_id": "4429",
-      "name": "RPM C Pod 2ml – Empty Pods 3-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "SMOK RPM C",
-        "coil_type": "RPM 2 Coils",
-        "quantity": "3 pods per pack",
-        "filling_method": "Side Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/smok-rpm-c-pod-2ml-empty-pods-3-pack-4429.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/smok-rpm-c-pod-2ml-empty-pods-3-pack-4429.webp"
-      },
-      "brand": "SMOK",
-      "series": "RPM"
-    },
-    {
-      "id": "smok-rpm-25w-empty-pod-transparent-black-7458",
-      "source_id": "7458",
-      "name": "RPM 25W Empty Pod – Transparent Black",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "pod_type": "Refillable",
-        "compatible_with": "SMOK RPM 25W Kit",
-        "fill_method": "Side Fill",
-        "coil_installation": "Press-Fit",
-        "material": "PCTG",
-        "color": "Transparent Black"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/smok-rpm-25w-empty-pod-transparent-black-7458.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/smok-rpm-25w-empty-pod-transparent-black-7458.webp"
-      },
-      "brand": "SMOK",
-      "series": "RPM"
     },
     {
       "id": "smok-rpm-25w-empty-pod-transparent-black-11653",
@@ -1327,27 +798,6 @@
       "series": "RPM"
     },
     {
-      "id": "relx-infinity-single-pod-285mgml-5060",
-      "source_id": "5060",
-      "name": "Infinity Single Pod 28.5mg/ml",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "28.5mg/ml",
-        "flavor": "Tobacco",
-        "pod_capacity": "1.9ml",
-        "compatible_with": "RELX Infinity 2",
-        "color": "Red",
-        "adjustable_power": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-infinity-single-pod-285mgml-5060.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-infinity-single-pod-285mgml-5060.webp"
-      },
-      "brand": "RELX",
-      "series": "Pod Pro 2"
-    },
-    {
       "id": "relx-infinity-single-pod-285mgml-10812",
       "source_id": "10812",
       "name": "Infinity Single Pod 28.5mg/ml",
@@ -1369,27 +819,6 @@
       "series": "Pod Pro 2"
     },
     {
-      "id": "horizontech-talons-replacement-pods-x2-5332",
-      "source_id": "5332",
-      "name": "Talons Replacement Pods X2",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "coil_resistance": "1.2ohm",
-        "coil_type": "Mesh",
-        "compatible_with": "HorizonTech Talons Pod System",
-        "quantity": "2 pods per pack",
-        "filling_method": "Side Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/horizontech-talons-replacement-pods-x2-5332.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/horizontech-talons-replacement-pods-x2-5332.webp"
-      },
-      "brand": "HorizonTech",
-      "series": "Talons"
-    },
-    {
       "id": "horizontech-talons-replacement-pods-x2-12125",
       "source_id": "12125",
       "name": "Talons Replacement Pods X2",
@@ -1409,29 +838,6 @@
       },
       "brand": "HorizonTech",
       "series": "Talons"
-    },
-    {
-      "id": "steam-crave-meson-aio-boro-tank-5935",
-      "source_id": "5935",
-      "name": "Meson AIO Boro Tank",
-      "price_aud": 34.95,
-      "currency": "AUD",
-      "specs": {
-        "tank_capacity": "5ml",
-        "material": "Stainless Steel, PCTG",
-        "compatible_with": "Boro devices",
-        "airflow": "Adjustable",
-        "filling_method": "Side Filling",
-        "coil_compatibility": "Steam Crave Meson BVC Coils",
-        "drip_tip_type": "510",
-        "dimensions": "25.5mm x 25.5mm x 39.5mm"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/steam-crave-meson-aio-boro-tank-5935.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/steam-crave-meson-aio-boro-tank-5935.webp"
-      },
-      "brand": "Steam Crave",
-      "series": "Meson AIO"
     },
     {
       "id": "steam-crave-meson-aio-boro-tank-12348",
@@ -1620,158 +1026,6 @@
       },
       "brand": "OXVA",
       "series": "XLIM"
-    },
-    {
-      "id": "voom-mint-pods-6929",
-      "source_id": "6929",
-      "name": "Mint Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-mint-pods-6929.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-mint-pods-6929.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-tobacco-pods-6953",
-      "source_id": "6953",
-      "name": "Tobacco Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-tobacco-pods-6953.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-tobacco-pods-6953.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-ice-strawberry-pods-6954",
-      "source_id": "6954",
-      "name": "Ice Strawberry Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-ice-strawberry-pods-6954.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-ice-strawberry-pods-6954.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-ice-mango-pods-6955",
-      "source_id": "6955",
-      "name": "Ice Mango Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-ice-mango-pods-6955.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-ice-mango-pods-6955.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-ice-grape-pod-6956",
-      "source_id": "6956",
-      "name": "Ice Grape Pod",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-ice-grape-pod-6956.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-ice-grape-pod-6956.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-shisha-double-apple-pods-6989",
-      "source_id": "6989",
-      "name": "Shisha Double Apple Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-shisha-double-apple-pods-6989.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-shisha-double-apple-pods-6989.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-ice-watermelon-pods-6990",
-      "source_id": "6990",
-      "name": "Ice Watermelon Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-ice-watermelon-pods-6990.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-ice-watermelon-pods-6990.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
-    },
-    {
-      "id": "voom-roasted-coffee-pods-6991",
-      "source_id": "6991",
-      "name": "Roasted Coffee Pods",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/mL",
-        "nicotine_type": "Nic Salt",
-        "pod_capacity": "1.2mL",
-        "quantity": "3 pods"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voom-roasted-coffee-pods-6991.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voom-roasted-coffee-pods-6991.webp"
-      },
-      "brand": "VOOM",
-      "series": ""
     },
     {
       "id": "voom-mint-pods-12626",
@@ -1964,27 +1218,6 @@
       "series": "V-Pack"
     },
     {
-      "id": "eleaf-icita-pod-3ml-2pcspack-7819",
-      "source_id": "7819",
-      "name": "iCita Pod 3ml 2pcs/pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "3ml",
-        "coil_type": "Mesh",
-        "coil_resistance": "0.8ohm",
-        "compatible_with": "Eleaf iCita Pod System",
-        "refill_method": "Side Fill",
-        "quantity_per_pack": "2pcs"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/eleaf-icita-pod-3ml-2pcspack-7819.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/eleaf-icita-pod-3ml-2pcspack-7819.webp"
-      },
-      "brand": "Eleaf",
-      "series": "iCita"
-    },
-    {
       "id": "eleaf-icita-pod-3ml-2pcspack-10473",
       "source_id": "10473",
       "name": "iCita Pod 3ml 2pcs/pack",
@@ -2004,90 +1237,6 @@
       },
       "brand": "Eleaf",
       "series": "iCita"
-    },
-    {
-      "id": "eleaf-icita-pod-3ml-2pcspack-11740",
-      "source_id": "11740",
-      "name": "iCita Pod 3ml 2pcs/pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "3ml",
-        "coil_type": "Mesh",
-        "coil_resistance": "0.8ohm",
-        "compatible_with": "Eleaf iCita Pod System",
-        "refill_method": "Side Fill",
-        "quantity_per_pack": "2pcs"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/eleaf-icita-pod-3ml-2pcspack-11740.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/eleaf-icita-pod-3ml-2pcspack-11740.webp"
-      },
-      "brand": "Eleaf",
-      "series": "iCita"
-    },
-    {
-      "id": "geekvape-aegis-nano-replacement-pods-pack-of-2-7857",
-      "source_id": "7857",
-      "name": "AEGIS NANO REPLACEMENT PODS (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "coil_resistance": "0.6ohm / 1.2ohm",
-        "coil_type": "Integrated",
-        "compatible_with": "GeekVape Aegis Nano Kit",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Top-fill"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-nano-replacement-pods-pack-of-2-7857.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-nano-replacement-pods-pack-of-2-7857.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
-    },
-    {
-      "id": "geekvape-aegis-one-replacement-pods-pack-3-7861",
-      "source_id": "7861",
-      "name": "Aegis One Replacement Pods (pack 3)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "0.8ohm / 1.2ohm",
-        "coil_type": "Mesh",
-        "quantity": "3 pods per pack",
-        "compatible_with": "GeekVape Aegis One / 1FC / 1 Kit"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-one-replacement-pods-pack-3-7861.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-one-replacement-pods-pack-3-7861.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
-    },
-    {
-      "id": "geekvape-aegis-boost-plus-pod-with-coils-04-06-ohm-9173",
-      "source_id": "9173",
-      "name": "Aegis Boost Plus pod with coils 0.4 & 0.6 ohm",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "5.5ml",
-        "compatible_coils": "GV Boost Coil Series",
-        "coil_resistance": "0.4ohm, 0.6ohm",
-        "coil_type": "Mesh",
-        "filling_method": "Top Fill",
-        "material": "PCTG",
-        "quantity": "1 Pod, 2 Coils"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-boost-plus-pod-with-coils-04-06-ohm-9173.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-boost-plus-pod-with-coils-04-06-ohm-9173.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
     },
     {
       "id": "geekvape-b100-aegis-boost-pro-2-replacement-pod-pack-of-2-9716",
@@ -2282,47 +1431,6 @@
       "series": "Aegis"
     },
     {
-      "id": "geekvape-aegis-nano-replacement-pods-pack-of-2-11743",
-      "source_id": "11743",
-      "name": "AEGIS NANO REPLACEMENT PODS (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2mL",
-        "coil_resistance": "0.6ohm / 1.2ohm",
-        "coil_type": "Integrated",
-        "compatible_with": "GeekVape Aegis Nano Kit",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Top-fill"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-nano-replacement-pods-pack-of-2-11743.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-nano-replacement-pods-pack-of-2-11743.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
-    },
-    {
-      "id": "geekvape-aegis-one-replacement-podspack-3-11834",
-      "source_id": "11834",
-      "name": "Aegis One Replacement Pods(pack 3)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "0.8ohm / 1.2ohm",
-        "coil_type": "Mesh",
-        "quantity": "3 pods per pack",
-        "compatible_with": "GeekVape Aegis One / 1FC / 1 Kit"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-one-replacement-podspack-3-11834.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-aegis-one-replacement-podspack-3-11834.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Aegis"
-    },
-    {
       "id": "geekvape-aegis-boost-plus-pod-with-coils-04-06-ohm-12562",
       "source_id": "12562",
       "name": "Aegis Boost Plus pod with coils 0.4 & 0.6 ohm",
@@ -2343,28 +1451,6 @@
       },
       "brand": "GeekVape",
       "series": "Aegis"
-    },
-    {
-      "id": "geekvape-q-replacement-pods-3-pack-7869",
-      "source_id": "7869",
-      "name": "Q Replacement Pods 3-Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_with": "GeekVape Sonder Q, GeekVape Wenax Q, GeekVape AQ (Aegis Q)",
-        "coil_type": "Integrated Coil",
-        "resistance": "0.6ohm, 0.8ohm, 1.2ohm",
-        "wattage_range": "12-18W",
-        "quantity": "3 pods per pack",
-        "filling_mechanism": "Top-fill"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-q-replacement-pods-3-pack-7869.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-q-replacement-pods-3-pack-7869.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Q Pod"
     },
     {
       "id": "geekvape-q-pod-pack-of-3-9715",
@@ -2411,26 +1497,6 @@
       "series": "Q Pod"
     },
     {
-      "id": "geekvape-u-pod-3pack-7905",
-      "source_id": "7905",
-      "name": "U Pod 3–Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "0.7ohm",
-        "coil_type": "Meshed",
-        "quantity_per_pack": "3",
-        "compatible_devices": "Wenax U, Sonder U, Obelisk U"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-u-pod-3pack-7905.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-u-pod-3pack-7905.webp"
-      },
-      "brand": "GeekVape",
-      "series": "U Pod"
-    },
-    {
       "id": "geekvape-u-pod-3pack-11960",
       "source_id": "11960",
       "name": "U Pod 3–Pack",
@@ -2449,28 +1515,6 @@
       },
       "brand": "GeekVape",
       "series": "U Pod"
-    },
-    {
-      "id": "geekvape-obelisk-65-replacement-pod-2ml-9178",
-      "source_id": "9178",
-      "name": "Obelisk 65 Replacement Pod 2ml",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "compatible_coils": "GeekVape B Series Coils",
-        "coil_installation": "Press-Fit",
-        "filling_method": "Top Filling",
-        "material": "PCTG",
-        "connection": "Magnetic",
-        "quantity": "1 pod per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-obelisk-65-replacement-pod-2ml-9178.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-obelisk-65-replacement-pod-2ml-9178.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Obelisk"
     },
     {
       "id": "geekvape-obelisk-65-replacement-pod-2ml-12568",
@@ -2598,27 +1642,6 @@
       "series": "TSX"
     },
     {
-      "id": "aspire-tsx-pod-pack-of-2-11738",
-      "source_id": "11738",
-      "name": "TSX POD (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_type": "Mesh",
-        "resistance": "0.8ohm",
-        "compatible_with": "Aspire Cyber X, Aspire Cyber S",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Side Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-tsx-pod-pack-of-2-11738.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-tsx-pod-pack-of-2-11738.webp"
-      },
-      "brand": "Aspire",
-      "series": "TSX"
-    },
-    {
       "id": "aspire-gotek-x-replacement-mesh-pods-2-pack-10589",
       "source_id": "10589",
       "name": "Gotek X Replacement Mesh Pods (2-Pack)",
@@ -2634,26 +1657,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-gotek-x-replacement-mesh-pods-2-pack-10589.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-gotek-x-replacement-mesh-pods-2-pack-10589.webp"
-      },
-      "brand": "Aspire",
-      "series": "Gotek"
-    },
-    {
-      "id": "aspire-gotek-x-replacement-mesh-pods-2-pack-11919",
-      "source_id": "11919",
-      "name": "Gotek X Replacement Mesh Pods (2-Pack)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2.0mL",
-        "coil_type": "Mesh",
-        "quantity": "2 pods per pack",
-        "compatible_with": "Aspire Gotek X Pod Kit",
-        "filling_mechanism": "Side Filling"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-gotek-x-replacement-mesh-pods-2-pack-11919.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-gotek-x-replacement-mesh-pods-2-pack-11919.webp"
       },
       "brand": "Aspire",
       "series": "Gotek"
@@ -2675,27 +1678,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-veynom-air-empty-replacement-pod-10656.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-veynom-air-empty-replacement-pod-10656.webp"
-      },
-      "brand": "Aspire",
-      "series": "Veynom"
-    },
-    {
-      "id": "aspire-veynom-air-empty-replacement-pod-11975",
-      "source_id": "11975",
-      "name": "Veynom Air Empty Replacement Pod",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "5ml",
-        "compatible_coils": "BP Coils",
-        "coil_installation": "Press-fit",
-        "filling_method": "Bottom Filling",
-        "material": "PCTG",
-        "quantity": "1 pod per pack"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-veynom-air-empty-replacement-pod-11975.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-veynom-air-empty-replacement-pod-11975.webp"
       },
       "brand": "Aspire",
       "series": "Veynom"
@@ -2746,28 +1728,6 @@
       "series": "Minican"
     },
     {
-      "id": "aspire-minican-3-pod-12224",
-      "source_id": "12224",
-      "name": "MINICAN 3 POD",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "3ml",
-        "coil_type": "Mesh",
-        "resistance": "0.8ohm, 1.0ohm, 1.2ohm",
-        "filling_type": "Bottom Fill",
-        "material": "PCTG",
-        "compatible_with": "Aspire Minican 3 Device, Aspire Minican 3 Pro Device",
-        "quantity_per_pack": "2pcs"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-minican-3-pod-12224.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-minican-3-pod-12224.webp"
-      },
-      "brand": "Aspire",
-      "series": "Minican"
-    },
-    {
       "id": "aspire-vilter-pro-pod-pack-of-2-11296",
       "source_id": "11296",
       "name": "VILTER PRO POD (PACK OF 2)",
@@ -2783,26 +1743,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pro-pod-pack-of-2-11296.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pro-pod-pack-of-2-11296.webp"
-      },
-      "brand": "Aspire",
-      "series": "Vilter "
-    },
-    {
-      "id": "aspire-vilter-pro-pod-pack-of-2-12613",
-      "source_id": "12613",
-      "name": "VILTER PRO POD (PACK OF 2)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_type": "Mesh",
-        "resistance": "1.2ohm",
-        "quantity": "2 pods per pack",
-        "compatible_with": "Aspire Vilter Pro Pod Kit"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pro-pod-pack-of-2-12613.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pro-pod-pack-of-2-12613.webp"
       },
       "brand": "Aspire",
       "series": "Vilter "
@@ -2825,28 +1765,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pod-pack-of-2-11297.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pod-pack-of-2-11297.webp"
-      },
-      "brand": "Aspire",
-      "series": "Vilter"
-    },
-    {
-      "id": "aspire-vilter-pod-pack-of-2-12614",
-      "source_id": "12614",
-      "name": "VILTER POD (PACK OF 2)",
-      "price_aud": 19.95,
-      "currency": "AUD",
-      "specs": {
-        "pod_capacity": "2ml",
-        "coil_resistance": "1.0ohm",
-        "coil_type": "Mesh",
-        "compatible_with": "Aspire Vilter / Vilter S / Vilter Pro",
-        "quantity": "2 pods per pack",
-        "filling_mechanism": "Bottom Fill",
-        "material": "PCTG"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pod-pack-of-2-12614.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-vilter-pod-pack-of-2-12614.webp"
       },
       "brand": "Aspire",
       "series": "Vilter"
@@ -3169,27 +2087,6 @@
       "series": "BAR Plus"
     },
     {
-      "id": "iget-bar-plus-apple-grape-ice-13381",
-      "source_id": "13381",
-      "name": "BAR Plus Apple Grape Ice",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "6000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "16mL",
-        "battery_capacity": "600mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-plus-apple-grape-ice-13381.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-plus-apple-grape-ice-13381.webp"
-      },
-      "brand": "IGET",
-      "series": "BAR Plus"
-    },
-    {
       "id": "iget-grape-peach-ice-bar-plus-pod-only-13382",
       "source_id": "13382",
       "name": "Grape Peach Ice - BAR Plus POD ONLY",
@@ -3312,7 +2209,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-cherry-pomegranate-13514.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-classic-tobacco-13515",
@@ -3332,7 +2229,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-classic-tobacco-13515.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-clear-ice-moss-pod-only-13516",
@@ -3352,7 +2249,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-clear-ice-moss-pod-only-13516.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-frozen-forest-berry-moss-pod-only-13538",
@@ -3372,7 +2269,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-frozen-forest-berry-moss-pod-only-13538.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-icy-passionfruit-mango-lime-moss-13539",
@@ -3392,7 +2289,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-icy-passionfruit-mango-lime-moss-13539.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-icy-watermelon-burst-moss-13540",
@@ -3412,7 +2309,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-icy-watermelon-burst-moss-13540.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-juicy-grape-ice-moss-13541",
@@ -3432,7 +2329,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-juicy-grape-ice-moss-13541.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-kiwi-passionfruit-guava-ice-moss-pod-only-13542",
@@ -3452,7 +2349,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-kiwi-passionfruit-guava-ice-moss-pod-only-13542.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-mango-bliss-moss-pod-only-13543",
@@ -3472,7 +2369,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-mango-bliss-moss-pod-only-13543.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-cool-mint-13544",
@@ -3492,7 +2389,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-cool-mint-13544.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-13545",
@@ -3512,7 +2409,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-13545.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-strawberry-kiwi-ice-13571",
@@ -3532,7 +2429,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-strawberry-kiwi-ice-13571.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-strawberry-watermelon-ice-moss-13572",
@@ -3552,7 +2449,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-strawberry-watermelon-ice-moss-13572.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-banana-ice-moss-pod-only-13579",
@@ -3572,7 +2469,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-banana-ice-moss-pod-only-13579.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-blackberry-ice-13653",
@@ -3592,7 +2489,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-blackberry-ice-13653.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-apple-bomb-moss-pod-only-13654",
@@ -3612,7 +2509,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-apple-bomb-moss-pod-only-13654.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-double-apple-shisha-moss-pod-only-13655",
@@ -3632,7 +2529,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-double-apple-shisha-moss-pod-only-13655.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-lime-lemonade-13700",
@@ -3652,7 +2549,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-lime-lemonade-13700.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-pod-only-14011",
@@ -3672,7 +2569,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-pod-only-14011.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-14055-lush-bayberry-ice-14012",
@@ -3692,7 +2589,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-14055-lush-bayberry-ice-14012.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "gunnpod-moss-rose-lemonade-14013",
@@ -3712,27 +2609,7 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-rose-lemonade-14013.webp"
       },
       "brand": "Gunnpod",
-      "series": "Moss"
-    },
-    {
-      "id": "gunnpod-moss-14015",
-      "source_id": "14015",
-      "name": "Moss",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "650mAh",
-        "puff_count": "8000 Puffs",
-        "nicotine_strength": "5% (50mg/ml)",
-        "e-liquid_capacity": "15ml",
-        "charging_port": "Micro-USB"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-14015.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-14015.webp"
-      },
-      "brand": "Gunnpod",
-      "series": "Moss"
+      "series": "Pod Only"
     },
     {
       "id": "vigor-storm-blackberry-ice-13798",

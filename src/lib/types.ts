@@ -81,4 +81,7 @@ export interface SearchEntry {
 export interface ListItem {
   productId: string;
   quantity: number;
+  /** Ids produits des saveurs choisies dans un pack MÉLANGÉ (longueur = quantity).
+      Absent → pack homogène (productId répété), comportement d'origine. */
+  flavors?: string[];
 }

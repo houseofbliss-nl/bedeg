@@ -42,7 +42,11 @@ export function packPrice(unitPrice: number | null | undefined, size: number): n
   if (unitPrice == null || Number.isNaN(unitPrice)) return null;
   const packSize = normalizePackSize(size);
   if (packSize === 1) return unitPrice;
-  return Math.round(unitPrice * packSize * PACK_MULTIPLIERS[packSize]);
+  // Total TOUJOURS entier, arrondi PAR EXCÈS (validé 06/12) : on arrondit
+  // d'abord au centime (garder l'exactitude des cibles calibrées 100/130/200/350
+  // malgré les erreurs de flottant), puis au nombre entier supérieur.
+  const raw = unitPrice * packSize * PACK_MULTIPLIERS[packSize];
+  return Math.ceil(Math.round(raw * 100) / 100);
 }
 
 export function packSavingsPercent(size: number): number {

@@ -249,6 +249,17 @@ export function productCard(product: Pick<Product, "image"> | undefined): string
   return product?.image?.card || product?.image?.thumb || FALLBACK_IMAGE;
 }
 
+/**
+ * Image « fiche produit » : ré-encodage Cloudinary de la même image (card, 420²)
+ * en plus grande résolution (900²) pour la page détail — net, sans fichier
+ * supplémentaire. Fallback sur productCard si l'URL n'est pas Cloudinary.
+ */
+export function productDetail(product: Pick<Product, "image"> | undefined): string {
+  const src = productCard(product);
+  if (!src.includes("/upload/")) return src;
+  return src.replace(/c_fill,w_(\d+),h_(\d+)/, "c_fill,w_900,h_900");
+}
+
 export function onImageError(e: React.SyntheticEvent<HTMLImageElement>) {
   const img = e.currentTarget;
   if (img.src.endsWith(FALLBACK_IMAGE)) return;
@@ -279,6 +290,40 @@ export async function loadTrendingIds(): Promise<string[]> {
 export function formatPrice(price: number | null | undefined): string {
   if (price == null || Number.isNaN(price)) return "Price on request";
   return `A$ ${price.toFixed(2)}`;
+}
+
+/**
+ * Prix « avant » (compare-at) façon auvaper.
+ *
+ * Règle métier (validée 06/12) : décalage ALEATOIRE de 5 à 20 $ ajouté au prix
+ * actuel, MAIS déterministe par FAMILLE (marque + série) — toutes les saveurs
+ * d'une même marque+série partagent exactement le même prix barré. Le tirage se
+ * fait une seule fois par famille via un hash stable : il ne change pas d'un
+ * build à l'autre et ne varie jamais entre deux saveurs de la même famille.
+ *
+ * Le prix de vente (price_aud) reste inchangé ; on affiche seulement « avant »
+ * = price_aud + offset.
+ */
+function familyHash(s: string): number {
+  // hash FNV-1a 32 bits — déterministe, sans aléa global
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+const COMPARE_AT_OFFSET_MIN = 5;
+const COMPARE_AT_OFFSET_MAX = 20;
+
+export function compareAtPrice(product: Pick<Product, "brand" | "series" | "price_aud">): number | null {
+  if (product.price_aud == null || Number.isNaN(product.price_aud)) return null;
+  const family = `${product.brand.trim().toLowerCase()}␟${product.series.trim().toLowerCase()}`;
+  const h = familyHash(family);
+  const span = COMPARE_AT_OFFSET_MAX - COMPARE_AT_OFFSET_MIN + 1;
+  const offset = COMPARE_AT_OFFSET_MIN + (h % span);
+  return +(product.price_aud + offset).toFixed(2);
 }
 
 // Re-export brand type

@@ -6,69 +6,24 @@
   "file": "nicotine/pouches.json",
   "brands": [
     {
-      "name": "Thor",
-      "slug": "thor",
-      "product_count": 1
-    },
-    {
       "name": "Lucy",
       "slug": "lucy",
-      "product_count": 42
-    },
-    {
-      "name": "Elf Bar",
-      "slug": "elf-bar",
-      "product_count": 2
-    },
-    {
-      "name": "NEAFS",
-      "slug": "neafs",
-      "product_count": 3
-    },
-    {
-      "name": "IVG",
-      "slug": "ivg",
-      "product_count": 2
-    },
-    {
-      "name": "Iceberg",
-      "slug": "iceberg",
-      "product_count": 12
-    },
-    {
-      "name": "Velo",
-      "slug": "velo",
-      "product_count": 8
+      "product_count": 27
     },
     {
       "name": "Alibarbar",
       "slug": "alibarbar",
-      "product_count": 36
+      "product_count": 12
     },
     {
-      "name": "LOLO",
-      "slug": "lolo",
-      "product_count": 2
+      "name": "SNÜ",
+      "slug": "sn",
+      "product_count": 8
     },
     {
-      "name": "Juice Head",
-      "slug": "juice-head",
-      "product_count": 4
-    },
-    {
-      "name": "Tyson 2.0",
-      "slug": "tyson-2.0",
-      "product_count": 2
-    },
-    {
-      "name": "NYKD",
-      "slug": "nykd",
-      "product_count": 1
-    },
-    {
-      "name": "Après",
-      "slug": "après",
-      "product_count": 2
+      "name": "Iceberg",
+      "slug": "iceberg",
+      "product_count": 6
     },
     {
       "name": "Pablo",
@@ -76,35 +31,125 @@
       "product_count": 6
     },
     {
+      "name": "Velo",
+      "slug": "velo",
+      "product_count": 4
+    },
+    {
+      "name": "Juice Head",
+      "slug": "juice-head",
+      "product_count": 2
+    },
+    {
+      "name": "NEAFS",
+      "slug": "neafs",
+      "product_count": 2
+    },
+    {
+      "name": "Après",
+      "slug": "apr-s",
+      "product_count": 1
+    },
+    {
       "name": "CAMO",
       "slug": "camo",
-      "product_count": 2
+      "product_count": 1
+    },
+    {
+      "name": "Elf Bar",
+      "slug": "elf-bar",
+      "product_count": 1
+    },
+    {
+      "name": "IVG",
+      "slug": "ivg",
+      "product_count": 1
+    },
+    {
+      "name": "LOLO",
+      "slug": "lolo",
+      "product_count": 1
+    },
+    {
+      "name": "NYKD",
+      "slug": "nykd",
+      "product_count": 1
     },
     {
       "name": "Nordic Spirit",
       "slug": "nordic-spirit",
-      "product_count": 2
-    },
-    {
-      "name": "SNÜ",
-      "slug": "snü",
-      "product_count": 14
+      "product_count": 1
     },
     {
       "name": "Rogue",
       "slug": "rogue",
-      "product_count": 2
+      "product_count": 1
+    },
+    {
+      "name": "Thor",
+      "slug": "thor",
+      "product_count": 1
+    },
+    {
+      "name": "Tyson 2.0",
+      "slug": "tyson-2-0",
+      "product_count": 1
     }
   ],
   "series_index": {
+    "Thor": [
+      ""
+    ],
     "Lucy": [
       "Breakers"
+    ],
+    "Elf Bar": [
+      ""
+    ],
+    "NEAFS": [
+      ""
+    ],
+    "IVG": [
+      ""
+    ],
+    "Iceberg": [
+      ""
+    ],
+    "Velo": [
+      ""
+    ],
+    "Alibarbar": [
+      ""
+    ],
+    "LOLO": [
+      ""
+    ],
+    "Juice Head": [
+      ""
+    ],
+    "Tyson 2.0": [
+      ""
     ],
     "NYKD": [
       "UNG"
     ],
+    "Après": [
+      ""
+    ],
+    "Pablo": [
+      ""
+    ],
+    "CAMO": [
+      ""
+    ],
     "Nordic Spirit": [
       "Berry Citrus Regular"
+    ],
+    "SNÜ": [
+      ""
+    ],
+    "Rogue": [
+      ""
     ]
   },
   "products": [
@@ -262,146 +307,6 @@
       "series": "Breakers"
     },
     {
-      "id": "lucy-breakers-8mg-mixpack-7283",
-      "source_id": "7283",
-      "name": "Breakers 8MG Mixpack",
-      "price_aud": 27.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-8mg-mixpack-7283.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-8mg-mixpack-7283.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-pouches-12mg-mixpack-7284",
-      "source_id": "7284",
-      "name": "Pouches 12MG Mixpack",
-      "price_aud": 27.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-pouches-12mg-mixpack-7284.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-pouches-12mg-mixpack-7284.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-4mg-mixpack-7330",
-      "source_id": "7330",
-      "name": "Breakers 4MG Mixpack",
-      "price_aud": 27.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-4mg-mixpack-7330.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-4mg-mixpack-7330.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-apple-cider-7331",
-      "source_id": "7331",
-      "name": "Breakers Apple Cider",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-apple-cider-7331.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-apple-cider-7331.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-capsule-nicotine-pouches-mint-7459",
-      "source_id": "7459",
-      "name": "Breakers Capsule Nicotine Pouches – Mint",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-mint-7459.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-mint-7459.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-capsule-nicotine-pouches-mango-7460",
-      "source_id": "7460",
-      "name": "Breakers Capsule Nicotine Pouches – Mango",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-mango-7460.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-mango-7460.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-capsule-nicotine-pouches-apple-ice-7461",
-      "source_id": "7461",
-      "name": "Breakers Capsule Nicotine Pouches – Apple Ice",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-apple-ice-7461.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-apple-ice-7461.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
       "id": "lucy-nicotine-pouches-winter-green-7462",
       "source_id": "7462",
       "name": "Nicotine Pouches – Winter Green",
@@ -417,66 +322,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-winter-green-7462.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-winter-green-7462.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-capsule-nicotine-pouches-espresso-7463",
-      "source_id": "7463",
-      "name": "Breakers Capsule Nicotine Pouches – Espresso",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-espresso-7463.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-capsule-nicotine-pouches-espresso-7463.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-nicotine-pouches-mint-7464",
-      "source_id": "7464",
-      "name": "Nicotine Pouches – Mint",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-mint-7464.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-mint-7464.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-nicotine-pouches-7465",
-      "source_id": "7465",
-      "name": "Nicotine Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "8mg",
-        "pouch_count": "15",
-        "pouch_type": "All White",
-        "ingredients": "Nicotine, Plant-based fibers, Flavorings, Sweeteners",
-        "country_of_origin": "Sweden"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-7465.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-7465.webp"
       },
       "brand": "Lucy",
       "series": "Breakers"
@@ -556,40 +401,6 @@
       "series": "Breakers"
     },
     {
-      "id": "lucy-nicotine-pouches-cinnamon-6-pack-7712",
-      "source_id": "7712",
-      "name": "Nicotine Pouches Cinnamon (6 pack)",
-      "price_aud": 51.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "4mg",
-        "pack_count": "6"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-cinnamon-6-pack-7712.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-cinnamon-6-pack-7712.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-nicotine-pouches-espresso-6-pack-7713",
-      "source_id": "7713",
-      "name": "Nicotine Pouches Espresso (6 Pack)",
-      "price_aud": 51.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "4mg",
-        "pack_count": "6"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-espresso-6-pack-7713.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-espresso-6-pack-7713.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
       "id": "lucy-breakers-nicotine-pouchesapple-ice-7714",
       "source_id": "7714",
       "name": "Breakers Nicotine Pouches(Apple Ice )",
@@ -602,57 +413,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-nicotine-pouchesapple-ice-7714.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-nicotine-pouchesapple-ice-7714.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-nicotine-pouches-7715",
-      "source_id": "7715",
-      "name": "Breakers Nicotine Pouches",
-      "price_aud": 51.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "4mg",
-        "pack_count": "6"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-nicotine-pouches-7715.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-nicotine-pouches-7715.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-breakers-berry-citrus-7755",
-      "source_id": "7755",
-      "name": "Breakers Berry Citrus",
-      "price_aud": 51.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "4mg",
-        "pack_count": "6"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-breakers-berry-citrus-7755.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-breakers-berry-citrus-7755.webp"
-      },
-      "brand": "Lucy",
-      "series": "Breakers"
-    },
-    {
-      "id": "lucy-nicotine-pouches-6-mix-pack-7756",
-      "source_id": "7756",
-      "name": "Nicotine Pouches (6-Mix pack)",
-      "price_aud": 51.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "4mg",
-        "pack_count": "6"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-6-mix-pack-7756.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lucy-nicotine-pouches-6-mix-pack-7756.webp"
       },
       "brand": "Lucy",
       "series": "Breakers"
@@ -932,23 +692,6 @@
       "series": ""
     },
     {
-      "id": "elf-nicotine-pouches-20-pouchesbox-7787",
-      "source_id": "7787",
-      "name": "Nicotine Pouches (20 pouches/box)",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "3mg",
-        "pouches_per_can": "20"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-nicotine-pouches-20-pouchesbox-7787.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/elf-nicotine-pouches-20-pouchesbox-7787.webp"
-      },
-      "brand": "Elf Bar",
-      "series": ""
-    },
-    {
       "id": "neafs-nicotine-pouches-4185",
       "source_id": "4185",
       "name": "NICOTINE POUCHES",
@@ -986,24 +729,6 @@
       "series": ""
     },
     {
-      "id": "neafs-nicotine-pouches-7860",
-      "source_id": "7860",
-      "name": "NICOTINE POUCHES",
-      "price_aud": 17.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Blueberry Ice",
-        "nicotine_strength": "Strong",
-        "tobacco_free": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/neafs-nicotine-pouches-7860.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/neafs-nicotine-pouches-7860.webp"
-      },
-      "brand": "NEAFS",
-      "series": ""
-    },
-    {
       "id": "ivg-nicotine-pouches-4378",
       "source_id": "4378",
       "name": "Nicotine Pouches",
@@ -1018,25 +743,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/ivg-nicotine-pouches-4378.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/ivg-nicotine-pouches-4378.webp"
-      },
-      "brand": "IVG",
-      "series": ""
-    },
-    {
-      "id": "ivg-nicotine-pouches-7866",
-      "source_id": "7866",
-      "name": "Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "15mg",
-        "flavors": "Ice Mint, Mint, Spearmint, Cola, Mango, Wberry",
-        "age_restriction": "18+",
-        "origin": "British Brand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/ivg-nicotine-pouches-7866.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/ivg-nicotine-pouches-7866.webp"
       },
       "brand": "IVG",
       "series": ""
@@ -1174,138 +880,6 @@
       "series": ""
     },
     {
-      "id": "iceberg-energy-nicotine-pouches-7990",
-      "source_id": "7990",
-      "name": "Energy Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-energy-nicotine-pouches-7990.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-energy-nicotine-pouches-7990.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
-      "id": "iceberg-gummy-bears-nicotine-pouches-7991",
-      "source_id": "7991",
-      "name": "Gummy Bears Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-gummy-bears-nicotine-pouches-7991.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-gummy-bears-nicotine-pouches-7991.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
-      "id": "iceberg-emerald-nicotine-pouches-7992",
-      "source_id": "7992",
-      "name": "Emerald Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-emerald-nicotine-pouches-7992.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-emerald-nicotine-pouches-7992.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
-      "id": "iceberg-crazy-mix-nicotine-pouches-7993",
-      "source_id": "7993",
-      "name": "Crazy Mix Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-crazy-mix-nicotine-pouches-7993.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-crazy-mix-nicotine-pouches-7993.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
-      "id": "iceberg-cherry-nicotine-pouches-7994",
-      "source_id": "7994",
-      "name": "Cherry Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-cherry-nicotine-pouches-7994.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-cherry-nicotine-pouches-7994.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
-      "id": "iceberg-black-nicotine-pouches-8022",
-      "source_id": "8022",
-      "name": "Black Nicotine Pouches",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "50 mg/g",
-        "pouches_per_can": "20",
-        "pouch_weight": "0.75 g",
-        "total_weight": "15 g",
-        "nicotine_per_pouch": "37.5 mg",
-        "manufacturer": "Neopods UAB",
-        "country_of_origin": "Lithuania"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iceberg-black-nicotine-pouches-8022.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iceberg-black-nicotine-pouches-8022.webp"
-      },
-      "brand": "Iceberg",
-      "series": ""
-    },
-    {
       "id": "velo-nicotine-pouches-ruby-berry-strong-5106",
       "source_id": "5106",
       "name": "Nicotine Pouches Ruby Berry Strong",
@@ -1383,542 +957,6 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-6788.webp"
       },
       "brand": "Velo",
-      "series": ""
-    },
-    {
-      "id": "velo-nicotine-pouches-ruby-berry-strong-8076",
-      "source_id": "8076",
-      "name": "Nicotine Pouches Ruby Berry Strong",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "Strong",
-        "nicotine_content_mg_per_pouch": "10",
-        "pouches_per_can": "20",
-        "pouch_weight_grams": "0.7",
-        "format": "Slim"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-ruby-berry-strong-8076.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-ruby-berry-strong-8076.webp"
-      },
-      "brand": "Velo",
-      "series": ""
-    },
-    {
-      "id": "velo-nicotine-pouches-polar-mint-max-8111",
-      "source_id": "8111",
-      "name": "Nicotine Pouches Polar Mint Max",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "Strong",
-        "nicotine_content_mg_per_pouch": "10",
-        "pouches_per_can": "20",
-        "pouch_weight_grams": "0.7",
-        "format": "Slim"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-polar-mint-max-8111.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-polar-mint-max-8111.webp"
-      },
-      "brand": "Velo",
-      "series": ""
-    },
-    {
-      "id": "velo-mini-nicotine-pouches-9610",
-      "source_id": "9610",
-      "name": "MINI NICOTINE POUCHES",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "Strong",
-        "nicotine_content_mg_per_pouch": "10",
-        "pouches_per_can": "20",
-        "pouch_weight_grams": "0.7",
-        "format": "Slim"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/velo-mini-nicotine-pouches-9610.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/velo-mini-nicotine-pouches-9610.webp"
-      },
-      "brand": "Velo",
-      "series": ""
-    },
-    {
-      "id": "velo-nicotine-pouches-9611",
-      "source_id": "9611",
-      "name": "NICOTINE POUCHES",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "Strong",
-        "nicotine_content_mg_per_pouch": "10",
-        "pouches_per_can": "20",
-        "pouch_weight_grams": "0.7",
-        "format": "Slim"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-9611.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/velo-nicotine-pouches-9611.webp"
-      },
-      "brand": "Velo",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-strawberry-raspberry-5108",
-      "source_id": "5108",
-      "name": "Nicotine Pouches Strawberry Raspberry",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-5108.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-5108.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-spearmint-5109",
-      "source_id": "5109",
-      "name": "Nicotine Pouches Spearmint",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-spearmint-5109.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-spearmint-5109.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-freezing-ice-5110",
-      "source_id": "5110",
-      "name": "Nicotine Pouches Freezing Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-freezing-ice-5110.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-freezing-ice-5110.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-watermelon-ice-5111",
-      "source_id": "5111",
-      "name": "Nicotine Pouches Watermelon Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-watermelon-ice-5111.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-watermelon-ice-5111.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-cherry-pomegranate-5161",
-      "source_id": "5161",
-      "name": "Nicotine Pouches Cherry Pomegranate",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-cherry-pomegranate-5161.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-cherry-pomegranate-5161.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-double-apple-5162",
-      "source_id": "5162",
-      "name": "Nicotine Pouches Double Apple",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-double-apple-5162.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-double-apple-5162.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-menthol-5163",
-      "source_id": "5163",
-      "name": "Nicotine Pouches Menthol",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-menthol-5163.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-menthol-5163.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-blackberry-ice-5164",
-      "source_id": "5164",
-      "name": "Nicotine Pouches Blackberry Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-blackberry-ice-5164.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-blackberry-ice-5164.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-grape-ice-5165",
-      "source_id": "5165",
-      "name": "Nicotine Pouches Grape Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-grape-ice-5165.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-grape-ice-5165.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-lemon-mango-5166",
-      "source_id": "5166",
-      "name": "Nicotine Pouches Lemon Mango",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-lemon-mango-5166.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-lemon-mango-5166.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-mango-ice-5167",
-      "source_id": "5167",
-      "name": "Nicotine Pouches Mango Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mango-ice-5167.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mango-ice-5167.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-mint-5168",
-      "source_id": "5168",
-      "name": "Nicotine Pouches Mint",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mint-5168.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mint-5168.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-strawberry-raspberry-8112",
-      "source_id": "8112",
-      "name": "Nicotine Pouches Strawberry Raspberry",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-8112.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-8112.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-spearmint-8113",
-      "source_id": "8113",
-      "name": "Nicotine Pouches Spearmint",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-spearmint-8113.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-spearmint-8113.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-freezing-ice-8114",
-      "source_id": "8114",
-      "name": "Nicotine Pouches Freezing Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-freezing-ice-8114.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-freezing-ice-8114.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-watermelon-ice-8115",
-      "source_id": "8115",
-      "name": "Nicotine Pouches Watermelon Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-watermelon-ice-8115.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-watermelon-ice-8115.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-cherry-pomegranate-8116",
-      "source_id": "8116",
-      "name": "Nicotine Pouches Cherry Pomegranate",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-cherry-pomegranate-8116.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-cherry-pomegranate-8116.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-double-apple-8117",
-      "source_id": "8117",
-      "name": "Nicotine Pouches Double Apple",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-double-apple-8117.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-double-apple-8117.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-menthol-8118",
-      "source_id": "8118",
-      "name": "Nicotine Pouches Menthol",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-menthol-8118.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-menthol-8118.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-blackberry-ice-8119",
-      "source_id": "8119",
-      "name": "Nicotine Pouches Blackberry Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-blackberry-ice-8119.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-blackberry-ice-8119.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-grape-ice-8120",
-      "source_id": "8120",
-      "name": "Nicotine Pouches Grape Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-grape-ice-8120.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-grape-ice-8120.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-lemon-mango-8121",
-      "source_id": "8121",
-      "name": "Nicotine Pouches Lemon Mango",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-lemon-mango-8121.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-lemon-mango-8121.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-mango-ice-8122",
-      "source_id": "8122",
-      "name": "Nicotine Pouches Mango Ice",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mango-ice-8122.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mango-ice-8122.webp"
-      },
-      "brand": "Alibarbar",
-      "series": ""
-    },
-    {
-      "id": "alibarbar-nicotine-pouches-mint-8123",
-      "source_id": "8123",
-      "name": "Nicotine Pouches Mint",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouches_count": "20",
-        "weight": "10g",
-        "nicotine_type": "Synthetic Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mint-8123.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-mint-8123.webp"
-      },
-      "brand": "Alibarbar",
       "series": ""
     },
     {
@@ -2169,25 +1207,6 @@
       "series": ""
     },
     {
-      "id": "lolo-nicotine-pouches-8321",
-      "source_id": "8321",
-      "name": "NICOTINE POUCHES",
-      "price_aud": 27.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "9mg",
-        "pouch_count": "20",
-        "flavor": "Blueberry",
-        "tobacco_free": "yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lolo-nicotine-pouches-8321.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lolo-nicotine-pouches-8321.webp"
-      },
-      "brand": "LOLO",
-      "series": ""
-    },
-    {
       "id": "juice-head-ztn-pouches-5-pack-5536",
       "source_id": "5536",
       "name": "ZTN POUCHES 5 PACK",
@@ -2200,42 +1219,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/juice-head-ztn-pouches-5-pack-5536.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/juice-head-ztn-pouches-5-pack-5536.webp"
-      },
-      "brand": "Juice Head",
-      "series": ""
-    },
-    {
-      "id": "juice-head-nic-pouches-5pk-7332",
-      "source_id": "7332",
-      "name": "Nic Pouches 5pk",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "pouch_count": "20",
-        "flavors": "Watermelon Strawberry,Peach Pineapple,Mango Strawberry,Blueberry Lemon Mint,Raspberry Mint",
-        "nicotine_type": "Tobacco-Free Nicotine"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/juice-head-nic-pouches-5pk-7332.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/juice-head-nic-pouches-5pk-7332.webp"
-      },
-      "brand": "Juice Head",
-      "series": ""
-    },
-    {
-      "id": "juice-head-ztn-pouches-5-pack-8322",
-      "source_id": "8322",
-      "name": "ZTN POUCHES 5 PACK",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "pack_size": "5 pouches",
-        "flavors": "Watermelon Strawberry Mint,Mango Strawberry Mint,Raspberry Lemonade Mint,Peach Pineapple Mint,Blueberry Lemon Mint"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/juice-head-ztn-pouches-5-pack-8322.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/juice-head-ztn-pouches-5-pack-8322.webp"
       },
       "brand": "Juice Head",
       "series": ""
@@ -2278,24 +1261,6 @@
       "series": ""
     },
     {
-      "id": "tyson-20-nicotine-pouches-5-pack-8323",
-      "source_id": "8323",
-      "name": "2.0 NICOTINE POUCHES 5 PACK",
-      "price_aud": 24.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "15mg",
-        "flavors": "Citrus Nook,Wintergreen Uppercut,Mint Brawler,Original Haymaker",
-        "pack_size": "5 pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/tyson-20-nicotine-pouches-5-pack-8323.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/tyson-20-nicotine-pouches-5-pack-8323.webp"
-      },
-      "brand": "Tyson 2.0",
-      "series": ""
-    },
-    {
       "id": "nykd-nicotine-pouches-20ct-can-5-pack-5538",
       "source_id": "5538",
       "name": "NICOTINE POUCHES 20CT CAN (5 PACK)",
@@ -2327,24 +1292,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/après-nicotine-pouches-6488.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/après-nicotine-pouches-6488.webp"
-      },
-      "brand": "Après",
-      "series": ""
-    },
-    {
-      "id": "après-nicotine-pouches-9051",
-      "source_id": "9051",
-      "name": "Nicotine Pouches",
-      "price_aud": 18.99,
-      "currency": "AUD",
-      "specs": {
-        "flavors": "Mint,Cola,Lemon Curd",
-        "nicotine_strength": "6mg",
-        "pouch_count": "20"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/après-nicotine-pouches-9051.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/après-nicotine-pouches-9051.webp"
       },
       "brand": "Après",
       "series": ""
@@ -2475,23 +1422,6 @@
       "series": ""
     },
     {
-      "id": "camo-nicotine-pouches-9575",
-      "source_id": "9575",
-      "name": "NICOTINE POUCHES",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "25 mg/pouch",
-        "pouches_per_can": "20"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/camo-nicotine-pouches-9575.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/camo-nicotine-pouches-9575.webp"
-      },
-      "brand": "CAMO",
-      "series": ""
-    },
-    {
       "id": "nordic-spirit-nicotine-pouches-6789",
       "source_id": "6789",
       "name": "NICOTINE POUCHES",
@@ -2509,28 +1439,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nordic-spirit-nicotine-pouches-6789.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nordic-spirit-nicotine-pouches-6789.webp"
-      },
-      "brand": "Nordic Spirit",
-      "series": "Berry Citrus Regular"
-    },
-    {
-      "id": "nordic-spirit-nicotine-pouches-9612",
-      "source_id": "9612",
-      "name": "NICOTINE POUCHES",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "flavour": "Berry Citrus",
-        "nicotine_strength": "Regular",
-        "pouches_per_can": "20",
-        "nicotine_content_per_pouch": "9 mg",
-        "format": "Slim",
-        "weight_per_pouch": "0.65 g",
-        "total_weight": "13 g"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/nordic-spirit-nicotine-pouches-9612.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/nordic-spirit-nicotine-pouches-9612.webp"
       },
       "brand": "Nordic Spirit",
       "series": "Berry Citrus Regular"
@@ -2626,24 +1534,6 @@
       "series": ""
     },
     {
-      "id": "snü-grape-nic-pouches-7163",
-      "source_id": "7163",
-      "name": "Grape Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snü-grape-nic-pouches-7163.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snü-grape-nic-pouches-7163.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
       "id": "snu-fresh-mint-nic-pouches-7164",
       "source_id": "7164",
       "name": "Fresh Mint Nic Pouches",
@@ -2680,78 +1570,6 @@
       "series": ""
     },
     {
-      "id": "snu-watermelon-nic-pouches-9967",
-      "source_id": "9967",
-      "name": "Watermelon Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snu-watermelon-nic-pouches-9967.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snu-watermelon-nic-pouches-9967.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
-      "id": "snü-triple-mango-nic-pouches-9968",
-      "source_id": "9968",
-      "name": "Triple Mango Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snü-triple-mango-nic-pouches-9968.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snü-triple-mango-nic-pouches-9968.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
-      "id": "snü-strawberry-kiwi-nic-pouches-9969",
-      "source_id": "9969",
-      "name": "Strawberry Kiwi Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snü-strawberry-kiwi-nic-pouches-9969.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snü-strawberry-kiwi-nic-pouches-9969.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
-      "id": "snu-lemon-lime-nic-pouches-9970",
-      "source_id": "9970",
-      "name": "Lemon & Lime Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snu-lemon-lime-nic-pouches-9970.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snu-lemon-lime-nic-pouches-9970.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
       "id": "snu-grape-nic-pouches-9971",
       "source_id": "9971",
       "name": "Grape Nic Pouches",
@@ -2767,44 +1585,6 @@
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snu-grape-nic-pouches-9971.webp"
       },
       "brand": "SNÜ",
-      "series": ""
-    },
-    {
-      "id": "snu-fresh-mint-nic-pouches-9972",
-      "source_id": "9972",
-      "name": "Fresh Mint Nic Pouches",
-      "price_aud": 11.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "60mg per gram",
-        "strength": "Extra Strong",
-        "type": "Nicotine Pouches"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/snu-fresh-mint-nic-pouches-9972.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/snu-fresh-mint-nic-pouches-9972.webp"
-      },
-      "brand": "SNÜ",
-      "series": ""
-    },
-    {
-      "id": "rogue-6mg-mixed-pack-7249",
-      "source_id": "7249",
-      "name": "6MG Mixed Pack",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "6mg",
-        "flavors": "Peppermint,Wintergreen,Mango,Spearmint,Citrus",
-        "product_type": "Nicotine Pouches",
-        "portion_size": "Slim",
-        "manufacturer": "Nicotine On Demand"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/rogue-6mg-mixed-pack-7249.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/rogue-6mg-mixed-pack-7249.webp"
-      },
-      "brand": "Rogue",
       "series": ""
     },
     {

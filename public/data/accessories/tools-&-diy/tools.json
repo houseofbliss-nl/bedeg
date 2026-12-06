@@ -7,23 +7,23 @@
   "file": "accessories/tools-&-diy/tools.json",
   "brands": [
     {
+      "name": "GeekVape",
+      "slug": "geekvape",
+      "product_count": 2
+    },
+    {
       "name": "G Pen",
       "slug": "g-pen",
       "product_count": 1
     },
     {
-      "name": "ProVape",
-      "slug": "provape",
-      "product_count": 2
-    },
-    {
-      "name": "GeekVape",
-      "slug": "geekvape",
-      "product_count": 4
-    },
-    {
       "name": "PAX",
       "slug": "pax",
+      "product_count": 1
+    },
+    {
+      "name": "ProVape",
+      "slug": "provape",
       "product_count": 1
     }
   ],
@@ -31,9 +31,15 @@
     "G Pen": [
       "Dab Tool"
     ],
+    "ProVape": [
+      ""
+    ],
     "GeekVape": [
       "Simple Tool Kit",
       "DIY Mini Tool Kit V2"
+    ],
+    "PAX": [
+      ""
     ]
   },
   "products": [
@@ -59,26 +65,6 @@
       "series": "Dab Tool"
     },
     {
-      "id": "provape-vape-cleaning-kit-5371",
-      "source_id": "5371",
-      "name": "VAPE CLEANING KIT",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "alcohol_concentration": "75% +/- 2%",
-        "alcohol_type": "Isopropyl Alcohol",
-        "bottle_size": "100ml",
-        "includes": "Alcohol spray, cleaning brushes, cotton swabs, cleaning cloth",
-        "intended_use": "Vape device cleaning"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/provape-vape-cleaning-kit-5371.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/provape-vape-cleaning-kit-5371.webp"
-      },
-      "brand": "ProVape",
-      "series": ""
-    },
-    {
       "id": "provape-vape-cleaning-kit-12174",
       "source_id": "12174",
       "name": "VAPE CLEANING KIT",
@@ -99,24 +85,6 @@
       "series": ""
     },
     {
-      "id": "geekvape-simple-tool-kit-8641",
-      "source_id": "8641",
-      "name": "Simple Tool Kit",
-      "price_aud": 19.99,
-      "currency": "AUD",
-      "specs": {
-        "kit_contents": "needle-nose pliers, flush cutter, folding scissors, tweezers, Phillips screwdriver, flathead screwdriver",
-        "case_material": "nylon",
-        "case_closure": "zipper"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-simple-tool-kit-8641.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-simple-tool-kit-8641.webp"
-      },
-      "brand": "GeekVape",
-      "series": "Simple Tool Kit"
-    },
-    {
       "id": "geekvape-simple-tool-kit-12355",
       "source_id": "12355",
       "name": "Simple Tool Kit",
@@ -133,22 +101,6 @@
       },
       "brand": "GeekVape",
       "series": "Simple Tool Kit"
-    },
-    {
-      "id": "geekvape-diy-mini-tool-kit-v2-8671",
-      "source_id": "8671",
-      "name": "DIY Mini Tool Kit V2",
-      "price_aud": 29.99,
-      "currency": "AUD",
-      "specs": {
-        "includes": "needle-nose pliers, flush cutter, folding scissors, Phillips screwdriver, flathead screwdriver, ceramic tweezers, coil jig (2.0mm, 2.5mm, 3.0mm, 3.5mm)"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geekvape-diy-mini-tool-kit-v2-8671.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geekvape-diy-mini-tool-kit-v2-8671.webp"
-      },
-      "brand": "GeekVape",
-      "series": "DIY Mini Tool Kit V2"
     },
     {
       "id": "geekvape-diy-mini-tool-kit-v2-12356",

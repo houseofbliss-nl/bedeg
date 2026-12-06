@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { OrderSummary } from "@/components/OrderSummary";
 
 export const Route = createFileRoute("/order-summary")({
-  head: () => ({ meta: [{ title: "Order Summary — Vape Spot" }] }),
+  head: () => ({ meta: [{ title: "Order Summary — Vapor Lane" }] }),
   component: OrderSummaryPage,
 });
 

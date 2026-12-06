@@ -25,10 +25,10 @@ function ProductPage() {
 
   useEffect(() => {
     if (product) {
-      document.title = `${product.name} — Vape Spot`;
+      document.title = `${product.name} — Vapor Lane`;
     }
     return () => {
-      document.title = "Vape Spot — Premium Vape Catalogue";
+      document.title = "Vapor Lane — Premium Vape Catalogue";
     };
   }, [product]);
 

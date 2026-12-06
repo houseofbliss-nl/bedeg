@@ -19,6 +19,8 @@
  */
 
 @theme inline {
+  --font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -145,5 +147,264 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-title);
+    font-weight: 500;
   }
 }
+
+/*
+ * ── Header façon auvaper ────────────────────────────────────────────────
+ * Transposé de la source (06/12) : barre accent (or #FFC72C chez nous),
+ * texte/icônes noir, logo centré + icônes à droite, menu centré en dessous
+ * séparé par une fine ligne. Bande d'annonce sombre défilante par-dessus.
+ */
+
+.font-title {
+  font-family: var(--font-title);
+}
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Bande d'annonce : entrée en fondu */
+@keyframes vl-announce-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.vl-announce-enter {
+  animation: vl-announce-in 0.5s ease both;
+}
+
+/* Liens de menu : trait qui se déplie au survol (comme auvaper) */
+.menu-link {
+  position: relative;
+}
+.menu-link::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: currentColor;
+  transition: transform 0.25s cubic-bezier(0.104, 0.204, 0.492, 1);
+}
+.menu-link:hover::after,
+.menu-link:focus::after {
+  transform: scaleX(1);
+}
+
+/* Dropdowns de menu (survol), même mouvement qu'auvaper */
+.menu-dropdown {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition:
+    opacity 0.2s,
+    transform 0.2s,
+    visibility 0.2s;
+  pointer-events: none;
+}
+.menu-item:hover > .menu-dropdown,
+.menu-item:focus-within > .menu-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/*
+ * ── Héro carrousel façon auvaper ─────────────────────────────────────────
+ * Transposé de la source (06/12) : slide plein écran, visuel généré en code
+ * (noir + halos or), contenu aligné GAUCHE centré verticalement, titre
+ * Poppins 600, sous-titre Montserrat letter-spacing 0.3em, bouton carré.
+ */
+
+/* Visuels générés (remplacent l'image d'auvaper) */
+.vl-hero-bg {
+  background-color: #0b0b0f;
+  background-image:
+    radial-gradient(1100px 480px at 88% -15%, rgba(255, 199, 44, 0.16), transparent 60%),
+    radial-gradient(760px 420px at -8% 112%, rgba(255, 199, 44, 0.1), transparent 55%),
+    radial-gradient(460px 300px at 55% 120%, rgba(255, 199, 44, 0.06), transparent 60%),
+    linear-gradient(120deg, #0b0b0f 0%, #121016 55%, #0b0b0f 100%);
+}
+.vl-hero-bg-alt {
+  background-color: #0b0b0f;
+  background-image:
+    radial-gradient(1000px 520px at 15% -20%, rgba(255, 199, 44, 0.14), transparent 55%),
+    radial-gradient(700px 440px at 100% 110%, rgba(255, 199, 44, 0.12), transparent 55%),
+    radial-gradient(420px 260px at 80% -10%, rgba(255, 199, 44, 0.08), transparent 60%),
+    linear-gradient(120deg, #0b0b0f 0%, #121016 60%, #0b0b0f 100%);
+}
+
+/* Typo du contenu (relevée chez auvaper) */
+.vl-hero-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0em;
+}
+.vl-hero-subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  line-height: 1.6;
+}
+.vl-hero-body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.vl-hero-btn {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  border-radius: 0;
+}
+
+/* Entrée du contenu (rise-up, 0.8s, même courbe qu'auvaper) */
+@keyframes vl-content-rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.vl-content-rise {
+  animation: vl-content-rise 0.8s cubic-bezier(0.26, 0.54, 0.32, 1) both;
+}
+
+/*
+ * ── Carrousels catégories/marques façon auvaper ─────────────────────────────
+ * Transposé de la source (06/12, `carousel-images-with-text/index.min.css`) :
+ * tuiles 4/ligne desktop (gap 22px), zoom image ×1.06 au survol (transition
+ * 0.5s, overflow hidden), flèches rondes 40px blanches chevron noir (hover
+ * scale 1.1), mobile 1 colonne + défilement touch.
+ */
+
+/* Titre d'une section carrousel (head-title chez auvaper) */
+.vl-carousel-head-title {
+  font-family: var(--font-title);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  font-size: 26px;
+}
+@media (min-width: 768px) {
+  .vl-carousel-head-title {
+    font-size: 30px;
+  }
+}
+
+/* Flèche ronde façon auvaper (fond clair, chevron sombre, hover scale 1.1) */
+.vl-arrow-circle {
+  background-color: #fbfbfb;
+  color: #000;
+  border: 0;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+.vl-arrow-circle svg {
+  height: 16px;
+  width: 16px;
+}
+.vl-arrow-circle:hover {
+  transform: scale(1.1);
+}
+.vl-arrow-circle:disabled {
+  opacity: 0.35;
+  cursor: default;
+  transform: none;
+}
+
+/* Tuile carrousel : image zoomable au survol (scale 1.06, 0.5s) */
+.vl-carousel-tile {
+  display: block;
+  flex-shrink: 0;
+  text-align: center;
+}
+.vl-carousel-tile__image {
+  overflow: hidden;
+  width: 100%;
+}
+.vl-carousel-tile__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.vl-carousel-tile:hover .vl-carousel-tile__image img {
+  transform: scale(1.06);
+}
+.vl-carousel-tile__title {
+  font-family: var(--font-title);
+  font-weight: 500;
+  margin-top: 20px;
+  color: #f4f4f5;
+  letter-spacing: 0.02em;
+}
+
+/* Scroller : masquer la scrollbar mais garder le défilement */
+.vl-carousel-scroll {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+.vl-carousel-scroll::-webkit-scrollbar {
+  display: none;
+}
+.vl-carousel-scroll > * {
+  scroll-snap-align: start;
+}
+
+/* ── Bandeau défilant (ticker) façon auvaper · étape 7 ── */
+.vl-ticker-track {
+  animation: vl-ticker-move 32s linear infinite;
+}
+
+.vl-ticker-wrap:hover .vl-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes vl-ticker-move {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+

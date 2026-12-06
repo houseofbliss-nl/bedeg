@@ -7,11 +7,6 @@
   "file": "vaporizers/concentrate-wax/desktop.json",
   "brands": [
     {
-      "name": "Zenco",
-      "slug": "zenco",
-      "product_count": 2
-    },
-    {
       "name": "Hitoki",
       "slug": "hitoki",
       "product_count": 2
@@ -22,12 +17,30 @@
       "product_count": 2
     },
     {
+      "name": "Zenco",
+      "slug": "zenco",
+      "product_count": 2
+    },
+    {
       "name": "Dr. Dabber",
-      "slug": "dr.-dabber",
+      "slug": "dr-dabber",
       "product_count": 1
     }
   ],
-  "series_index": {},
+  "series_index": {
+    "Zenco": [
+      ""
+    ],
+    "Hitoki": [
+      ""
+    ],
+    "Pulsar": [
+      ""
+    ],
+    "Dr. Dabber": [
+      ""
+    ]
+  },
   "products": [
     {
       "id": "zenco-uno-vaporizer-2435",

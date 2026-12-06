@@ -269,8 +269,8 @@
     },
     {
       "rank": 13,
-      "id": "hqd-cuvie-slick-13016",
-      "source_id": "13016",
+      "id": "hqd-cuvie-slick-12981",
+      "source_id": "12981",
       "name": "CUVIE SLICK",
       "price_aud": 49.99,
       "currency": "AUD",
@@ -283,8 +283,8 @@
         "e-liquid_capacity": "15ml"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13016.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13016.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-12981.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-12981.webp"
       },
       "brand": "HQD",
       "series": "Cuvie Slick 6000"
@@ -492,8 +492,8 @@
     },
     {
       "rank": 22,
-      "id": "vaporesso-xros-3-r-kit-7413",
-      "source_id": "7413",
+      "id": "vaporesso-xros-3-r-kit-11582",
+      "source_id": "11582",
       "name": "Xros 3 R Kit",
       "price_aud": 59.99,
       "currency": "AUD",
@@ -510,8 +510,8 @@
         "display": "LED Indicator"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-7413.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-7413.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-11582.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-xros-3-r-kit-11582.webp"
       },
       "brand": "Vaporesso",
       "series": "XROS "
@@ -549,8 +549,8 @@
     },
     {
       "rank": 24,
-      "id": "gunnpod-moss-kit-13510",
-      "source_id": "13510",
+      "id": "gunnpod-moss-kit-13472",
+      "source_id": "13472",
       "name": "MOSS - KIT",
       "price_aud": 74.99,
       "currency": "AUD",
@@ -569,11 +569,11 @@
         "activation": "Draw-activated"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13510.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13510.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13472.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/gunnpod-moss-kit-13472.webp"
       },
       "brand": "Gunnpod",
-      "series": "MOSS"
+      "series": "Kit"
     },
     {
       "rank": 25,
@@ -744,8 +744,8 @@
     },
     {
       "rank": 33,
-      "id": "six-licks-bluemonia-100ml-4637",
-      "source_id": "4637",
+      "id": "six-licks-bluemonia-100ml-12017",
+      "source_id": "12017",
       "name": "Bluemonia 100ml",
       "price_aud": 39.99,
       "currency": "AUD",
@@ -756,16 +756,16 @@
         "made_in": "UK"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/six-licks-bluemonia-100ml-4637.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/six-licks-bluemonia-100ml-4637.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/six-licks-bluemonia-100ml-12017.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/six-licks-bluemonia-100ml-12017.webp"
       },
       "brand": "Six Licks",
       "series": ""
     },
     {
       "rank": 34,
-      "id": "wake-vape-cactus-fruit-cooler-100ml-4629",
-      "source_id": "4629",
+      "id": "wake-vape-cactus-fruit-cooler-100ml-11977",
+      "source_id": "11977",
       "name": "Cactus Fruit Cooler 100ml",
       "price_aud": 29.99,
       "currency": "AUD",
@@ -777,16 +777,16 @@
         "made_in": "USA"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/wake-vape-cactus-fruit-cooler-100ml-4629.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/wake-vape-cactus-fruit-cooler-100ml-4629.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/wake-vape-cactus-fruit-cooler-100ml-11977.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/wake-vape-cactus-fruit-cooler-100ml-11977.webp"
       },
       "brand": "Wake & Vape",
       "series": ""
     },
     {
       "rank": 35,
-      "id": "innokin-zlide-tank-4147",
-      "source_id": "4147",
+      "id": "innokin-zlide-tank-10507",
+      "source_id": "10507",
       "name": "ZLIDE TANK",
       "price_aud": 44.99,
       "currency": "AUD",
@@ -805,16 +805,16 @@
         "child lock": "Yes"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-zlide-tank-4147.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-zlide-tank-4147.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-zlide-tank-10507.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-zlide-tank-10507.webp"
       },
       "brand": "Innokin",
       "series": "Zlide Tank"
     },
     {
       "rank": 36,
-      "id": "innokin-t22-pro-tank-7416",
-      "source_id": "7416",
+      "id": "innokin-t22-pro-tank-11614",
+      "source_id": "11614",
       "name": "T22 Pro Tank",
       "price_aud": 37.99,
       "currency": "AUD",
@@ -829,16 +829,16 @@
         "diameter": "22mm"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-t22-pro-tank-7416.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-t22-pro-tank-7416.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/innokin-t22-pro-tank-11614.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/innokin-t22-pro-tank-11614.webp"
       },
       "brand": "Innokin",
       "series": "T22 Pro"
     },
     {
       "rank": 37,
-      "id": "uwell-valyrian-iii-3-subohm-tank-4549",
-      "source_id": "4549",
+      "id": "uwell-valyrian-iii-3-subohm-tank-10655",
+      "source_id": "10655",
       "name": "Valyrian III (3) Subohm Tank",
       "price_aud": 64.99,
       "currency": "AUD",
@@ -858,8 +858,8 @@
         "weight": "65g"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-subohm-tank-4549.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-subohm-tank-4549.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-subohm-tank-10655.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-subohm-tank-10655.webp"
       },
       "brand": "Uwell",
       "series": "Valyrian III"
@@ -983,8 +983,8 @@
     },
     {
       "rank": 42,
-      "id": "vaporesso-gti-replacement-coils-5834",
-      "source_id": "5834",
+      "id": "vaporesso-gti-replacement-coils-12298",
+      "source_id": "12298",
       "name": "GTi Replacement Coils",
       "price_aud": 26.99,
       "currency": "AUD",
@@ -996,8 +996,8 @@
         "pack_quantity": "5pcs"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gti-replacement-coils-5834.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-gti-replacement-coils-5834.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gti-replacement-coils-12298.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/vaporesso-gti-replacement-coils-12298.webp"
       },
       "brand": "Vaporesso",
       "series": "GTi"
@@ -1076,8 +1076,8 @@
     },
     {
       "rank": 46,
-      "id": "alibarbar-nicotine-pouches-strawberry-raspberry-8112",
-      "source_id": "8112",
+      "id": "alibarbar-nicotine-pouches-strawberry-raspberry-12035",
+      "source_id": "12035",
       "name": "Nicotine Pouches Strawberry Raspberry",
       "price_aud": 24.99,
       "currency": "AUD",
@@ -1088,8 +1088,8 @@
         "nicotine_type": "Synthetic Nicotine"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-8112.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-8112.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-12035.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-nicotine-pouches-strawberry-raspberry-12035.webp"
       },
       "brand": "Alibarbar",
       "series": ""
@@ -1115,8 +1115,8 @@
     },
     {
       "rank": 48,
-      "id": "trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250",
-      "source_id": "5250",
+      "id": "trē-house-cookies-screams-magic-mushroom-chocolate-bar-10904",
+      "source_id": "10904",
       "name": "COOKIES & SCREAMS MAGIC MUSHROOM CHOCOLATE BAR",
       "price_aud": 44.99,
       "currency": "AUD",
@@ -1128,8 +1128,8 @@
         "blend": "Magic Mushroom Microdose Blend"
       },
       "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250.webp"
+        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-10904.webp",
+        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-10904.webp"
       },
       "brand": "TRĒ House",
       "series": "Magic Mushroom Microdose Chocolate Bar"

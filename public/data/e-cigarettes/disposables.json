@@ -6,9 +6,134 @@
   "file": "e-cigarettes/disposables.json",
   "brands": [
     {
+      "name": "IGET",
+      "slug": "iget",
+      "product_count": 174
+    },
+    {
+      "name": "Alibarbar",
+      "slug": "alibarbar",
+      "product_count": 73
+    },
+    {
+      "name": "Vigor Storm",
+      "slug": "vigor-storm",
+      "product_count": 55
+    },
+    {
+      "name": "Gunnpod",
+      "slug": "gunnpod",
+      "product_count": 47
+    },
+    {
+      "name": "HQD",
+      "slug": "hqd",
+      "product_count": 47
+    },
+    {
+      "name": "Al Fakher",
+      "slug": "al-fakher",
+      "product_count": 46
+    },
+    {
+      "name": "MerryMi",
+      "slug": "merrymi",
+      "product_count": 43
+    },
+    {
+      "name": "Waka",
+      "slug": "waka",
+      "product_count": 37
+    },
+    {
+      "name": "Flum",
+      "slug": "flum",
+      "product_count": 30
+    },
+    {
+      "name": "RabBeats",
+      "slug": "rabbeats",
+      "product_count": 23
+    },
+    {
+      "name": "Veipus",
+      "slug": "veipus",
+      "product_count": 20
+    },
+    {
+      "name": "RELX",
+      "slug": "relx",
+      "product_count": 17
+    },
+    {
+      "name": "Lost Mary",
+      "slug": "lost-mary",
+      "product_count": 14
+    },
+    {
+      "name": "IVG",
+      "slug": "ivg",
+      "product_count": 12
+    },
+    {
+      "name": "Instaflow",
+      "slug": "instaflow",
+      "product_count": 12
+    },
+    {
+      "name": "Solo",
+      "slug": "solo",
+      "product_count": 8
+    },
+    {
+      "name": "Honor",
+      "slug": "honor",
+      "product_count": 7
+    },
+    {
+      "name": "Geek Bar",
+      "slug": "geek-bar",
+      "product_count": 6
+    },
+    {
+      "name": "VooPoo",
+      "slug": "voopoo",
+      "product_count": 4
+    },
+    {
+      "name": "Lost Vape",
+      "slug": "lost-vape",
+      "product_count": 3
+    },
+    {
       "name": "RandM",
       "slug": "randm",
       "product_count": 3
+    },
+    {
+      "name": "Aroma King",
+      "slug": "aroma-king",
+      "product_count": 2
+    },
+    {
+      "name": "Bang",
+      "slug": "bang",
+      "product_count": 2
+    },
+    {
+      "name": "EBDesign",
+      "slug": "ebdesign",
+      "product_count": 2
+    },
+    {
+      "name": "Funky Republic",
+      "slug": "funky-republic",
+      "product_count": 2
+    },
+    {
+      "name": "iJoy",
+      "slug": "ijoy",
+      "product_count": 2
     },
     {
       "name": "Again",
@@ -21,138 +146,8 @@
       "product_count": 1
     },
     {
-      "name": "Al Fakher",
-      "slug": "al-fakher",
-      "product_count": 47
-    },
-    {
-      "name": "Aroma King",
-      "slug": "aroma-king",
-      "product_count": 2
-    },
-    {
-      "name": "Geek Bar",
-      "slug": "geek-bar",
-      "product_count": 8
-    },
-    {
-      "name": "IGET",
-      "slug": "iget",
-      "product_count": 181
-    },
-    {
-      "name": "Bang",
-      "slug": "bang",
-      "product_count": 2
-    },
-    {
-      "name": "Alibarbar",
-      "slug": "alibarbar",
-      "product_count": 82
-    },
-    {
-      "name": "Waka",
-      "slug": "waka",
-      "product_count": 38
-    },
-    {
-      "name": "RELX",
-      "slug": "relx",
-      "product_count": 38
-    },
-    {
-      "name": "Gunnpod",
-      "slug": "gunnpod",
-      "product_count": 47
-    },
-    {
-      "name": "Veipus",
-      "slug": "veipus",
-      "product_count": 20
-    },
-    {
-      "name": "Vigor Storm",
-      "slug": "vigor-storm",
-      "product_count": 55
-    },
-    {
-      "name": "HQD",
-      "slug": "hqd",
-      "product_count": 60
-    },
-    {
-      "name": "Solo",
-      "slug": "solo",
-      "product_count": 8
-    },
-    {
-      "name": "VooPoo",
-      "slug": "voopoo",
-      "product_count": 9
-    },
-    {
-      "name": "Instaflow",
-      "slug": "instaflow",
-      "product_count": 20
-    },
-    {
-      "name": "IVG",
-      "slug": "ivg",
-      "product_count": 12
-    },
-    {
-      "name": "iJoy",
-      "slug": "ijoy",
-      "product_count": 2
-    },
-    {
-      "name": "Lavie",
-      "slug": "lavie",
-      "product_count": 1
-    },
-    {
-      "name": "Lost Vape",
-      "slug": "lost-vape",
-      "product_count": 6
-    },
-    {
-      "name": "Lost Mary",
-      "slug": "lost-mary",
-      "product_count": 15
-    },
-    {
-      "name": "Flum",
-      "slug": "flum",
-      "product_count": 31
-    },
-    {
-      "name": "Funky Republic",
-      "slug": "funky-republic",
-      "product_count": 2
-    },
-    {
       "name": "DigiFlavor",
       "slug": "digiflavor",
-      "product_count": 1
-    },
-    {
-      "name": "North",
-      "slug": "north",
-      "product_count": 1
-    },
-    {
-      "name": "RAZ",
-      "slug": "raz",
-      "product_count": 1
-    },
-    {
-      "name": "Packwoods",
-      "slug": "packwoods",
-      "product_count": 1
-    },
-    {
-      "name": "HorizonTech",
-      "slug": "horizontech",
       "product_count": 1
     },
     {
@@ -161,28 +156,33 @@
       "product_count": 1
     },
     {
-      "name": "EBDesign",
-      "slug": "ebdesign",
-      "product_count": 2
-    },
-    {
-      "name": "Honor",
-      "slug": "honor",
-      "product_count": 7
-    },
-    {
-      "name": "RabBeats",
-      "slug": "rabbeats",
-      "product_count": 23
-    },
-    {
-      "name": "MerryMi",
-      "slug": "merrymi",
-      "product_count": 43
+      "name": "HorizonTech",
+      "slug": "horizontech",
+      "product_count": 1
     },
     {
       "name": "JNR",
       "slug": "jnr",
+      "product_count": 1
+    },
+    {
+      "name": "Lavie",
+      "slug": "lavie",
+      "product_count": 1
+    },
+    {
+      "name": "North",
+      "slug": "north",
+      "product_count": 1
+    },
+    {
+      "name": "Packwoods",
+      "slug": "packwoods",
+      "product_count": 1
+    },
+    {
+      "name": "RAZ",
+      "slug": "raz",
       "product_count": 1
     }
   ],
@@ -203,6 +203,9 @@
       "Crown Bar 15K Hypermax",
       "Crown Bar 8K"
     ],
+    "Aroma King": [
+      ""
+    ],
     "Geek Bar": [
       "Pulse X 25K",
       "Pulse 9000",
@@ -219,6 +222,9 @@
       "Moon K5000",
       "Star L7000",
       "Bar Pro"
+    ],
+    "Bang": [
+      ""
     ],
     "Alibarbar": [
       "Upload 25k",
@@ -249,12 +255,24 @@
       "Cuvie Slick 6000",
       "Miracle"
     ],
+    "Solo": [
+      ""
+    ],
     "VooPoo": [
       "Argus Bar Pro Max"
+    ],
+    "Instaflow": [
+      ""
+    ],
+    "IVG": [
+      ""
     ],
     "iJoy": [
       "SD22000",
       "Woofr 15000"
+    ],
+    "Lavie": [
+      ""
     ],
     "Lost Vape": [
       "Orion OB5500",
@@ -269,6 +287,33 @@
     "Flum": [
       "Pebble 6000"
     ],
+    "Funky Republic": [
+      ""
+    ],
+    "DigiFlavor": [
+      ""
+    ],
+    "North": [
+      ""
+    ],
+    "RAZ": [
+      ""
+    ],
+    "Packwoods": [
+      ""
+    ],
+    "HorizonTech": [
+      ""
+    ],
+    "Esco Bars": [
+      ""
+    ],
+    "EBDesign": [
+      ""
+    ],
+    "Honor": [
+      ""
+    ],
     "RabBeats": [
       "RC10000"
     ],
@@ -279,6 +324,9 @@
       "Blade",
       "CL3 10000",
       "MR10000"
+    ],
+    "JNR": [
+      ""
     ]
   },
   "products": [
@@ -1017,26 +1065,6 @@
       "series": "Crown Bar 15K Hypermax"
     },
     {
-      "id": "al-fakher-crown-bar-gum-flavor-15000-pro-max-13612",
-      "source_id": "13612",
-      "name": "Crown Bar Gum Flavor 15000 PRO MAX",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg/ml",
-        "puff_count": "15000",
-        "display": "LED",
-        "battery_indicator": "Yes",
-        "e-liquid_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/al-fakher-crown-bar-gum-flavor-15000-pro-max-13612.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/al-fakher-crown-bar-gum-flavor-15000-pro-max-13612.webp"
-      },
-      "brand": "Al Fakher",
-      "series": "Crown Bar 15K Hypermax"
-    },
-    {
       "id": "al-fakher-gum-mint-pro-max-crown-bar-13613",
       "source_id": "13613",
       "name": "Gum Mint - PRO MAX - Crown Bar",
@@ -1383,32 +1411,6 @@
       "series": "Pulse X 25K"
     },
     {
-      "id": "geek-bar-pulse-x-25k-2056",
-      "source_id": "2056",
-      "name": "Pulse X 25k",
-      "price_aud": 69.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "25000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "18mL",
-        "battery_capacity": "820mAh",
-        "charging_port": "USB-C",
-        "display_screen": "Yes",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Dual Mesh",
-        "vaping_mode": "Pulse/Regular",
-        "battery_indicator": "Yes",
-        "e-liquid_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-x-25k-2056.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-x-25k-2056.webp"
-      },
-      "brand": "Geek Bar",
-      "series": "Pulse X 25K"
-    },
-    {
       "id": "geek-bar-pulse-x-25k-puff-disposable-vape-20ml-8125",
       "source_id": "8125",
       "name": "Pulse X 25k Puff Disposable Vape 20ml",
@@ -1501,31 +1503,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-meloso-max-9000-disposable-10137.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geek-bar-meloso-max-9000-disposable-10137.webp"
-      },
-      "brand": "Geek Bar",
-      "series": "Meloso MAX 9000"
-    },
-    {
-      "id": "geek-bar-meloso-max-9000-disposable-11533",
-      "source_id": "11533",
-      "name": "Meloso MAX 9000 Disposable",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "14mL",
-        "battery_capacity": "600mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "display_screen": "Yes",
-        "battery_indicator": "Yes",
-        "e-liquid_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-meloso-max-9000-disposable-11533.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/geek-bar-meloso-max-9000-disposable-11533.webp"
       },
       "brand": "Geek Bar",
       "series": "Meloso MAX 9000"
@@ -1669,75 +1646,6 @@
       "series": "Bar 3500"
     },
     {
-      "id": "iget-bar-12753",
-      "source_id": "12753",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12753.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12753.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
-      "id": "iget-bar-12754",
-      "source_id": "12754",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12754.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12754.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
-      "id": "iget-bar-12755",
-      "source_id": "12755",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12755.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12755.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
       "id": "iget-rock-bar-12756",
       "source_id": "12756",
       "name": "Rock Bar",
@@ -1756,29 +1664,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-rock-bar-12756.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-rock-bar-12756.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
-      "id": "iget-bar-12757",
-      "source_id": "12757",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12757.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12757.webp"
       },
       "brand": "IGET",
       "series": "Bar 3500"
@@ -1945,29 +1830,6 @@
       "series": "Bar 3500"
     },
     {
-      "id": "iget-bar-12836",
-      "source_id": "12836",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12836.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12836.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
       "id": "iget-bar-cherry-blueberry-12837",
       "source_id": "12837",
       "name": "Bar Cherry Blueberry",
@@ -2032,29 +1894,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-double-apple-12839.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-double-apple-12839.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
-      "id": "iget-bar-12840",
-      "source_id": "12840",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12840.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12840.webp"
       },
       "brand": "IGET",
       "series": "Bar 3500"
@@ -2147,29 +1986,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-orange-mango-pineapple-ice-bar-12881.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-orange-mango-pineapple-ice-bar-12881.webp"
-      },
-      "brand": "IGET",
-      "series": "Bar 3500"
-    },
-    {
-      "id": "iget-bar-12882",
-      "source_id": "12882",
-      "name": "Bar",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "3500",
-        "nicotine_strength": "5% (50mg/ml)",
-        "battery_capacity": "1500mAh",
-        "e-liquid_capacity": "12ml",
-        "dimensions": "41.3*21.3*94.5mm",
-        "weight": "62g",
-        "coil_type": "Mesh Coil",
-        "charging_port": "None"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12882.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-bar-12882.webp"
       },
       "brand": "IGET",
       "series": "Bar 3500"
@@ -6118,29 +5934,6 @@
       "series": "Ingot 9000"
     },
     {
-      "id": "alibarbar-ingot-strawberry-lychee-9000-puffs-11830",
-      "source_id": "11830",
-      "name": "INGOT STRAWBERRY LYCHEE 9000 PUFFS",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-strawberry-lychee-9000-puffs-11830.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-strawberry-lychee-9000-puffs-11830.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
       "id": "alibarbar-ingot-9000-puffs-tobacco-classic-11831",
       "source_id": "11831",
       "name": "INGOT 9000 Puffs Tobacco Classic",
@@ -6159,29 +5952,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-puffs-tobacco-classic-11831.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-puffs-tobacco-classic-11831.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
-      "id": "alibarbar-ingot-9000-puffs-tobacco-classic-12077",
-      "source_id": "12077",
-      "name": "INGOT 9000 Puffs Tobacco Classic",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-puffs-tobacco-classic-12077.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-puffs-tobacco-classic-12077.webp"
       },
       "brand": "Alibarbar",
       "series": "Ingot 9000"
@@ -6649,29 +6419,6 @@
       "series": "Ingot 9000"
     },
     {
-      "id": "alibarbar-ingot-9000-13877",
-      "source_id": "13877",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13877.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13877.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
       "id": "alibarbar-chupa-chups-strawberry-ingot-9000-13878",
       "source_id": "13878",
       "name": "Chupa Chups Strawberry – INGOT 9000",
@@ -6787,52 +6534,6 @@
       "series": "Ingot 9000"
     },
     {
-      "id": "alibarbar-ingot-9000-13883",
-      "source_id": "13883",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13883.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13883.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
-      "id": "alibarbar-ingot-9000-13884",
-      "source_id": "13884",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13884.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13884.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
       "id": "alibarbar-mango-magic-ingot-9000-13885",
       "source_id": "13885",
       "name": "Mango Magic – INGOT 9000",
@@ -6918,29 +6619,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ribena-ingot-9000-13888.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ribena-ingot-9000-13888.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
-      "id": "alibarbar-ingot-9000-13889",
-      "source_id": "13889",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13889.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13889.webp"
       },
       "brand": "Alibarbar",
       "series": "Ingot 9000"
@@ -7038,29 +6716,6 @@
       "series": "Ingot 9000"
     },
     {
-      "id": "alibarbar-ingot-9000-13924",
-      "source_id": "13924",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13924.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-13924.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
       "id": "alibarbar-ingot-9000-strawberry-watermelon-14016",
       "source_id": "14016",
       "name": "Ingot 9000 Strawberry Watermelon",
@@ -7079,52 +6734,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-strawberry-watermelon-14016.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-strawberry-watermelon-14016.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
-      "id": "alibarbar-ingot-9000-14017",
-      "source_id": "14017",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-14017.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-14017.webp"
-      },
-      "brand": "Alibarbar",
-      "series": "Ingot 9000"
-    },
-    {
-      "id": "alibarbar-ingot-9000-14018",
-      "source_id": "14018",
-      "name": "INGOT 9000",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "2350mAh",
-        "puff_count": "9000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "22mL",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "battery_indicator": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-14018.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-14018.webp"
       },
       "brand": "Alibarbar",
       "series": "Ingot 9000"
@@ -7910,27 +7519,6 @@
       "series": "Smash 6000"
     },
     {
-      "id": "waka-smash-6000-puffs-4286",
-      "source_id": "4286",
-      "name": "Smash 6000 Puffs",
-      "price_aud": 39.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/mL",
-        "battery_capacity": "500mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "coil": "Mesh Coil"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/waka-smash-6000-puffs-4286.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/waka-smash-6000-puffs-4286.webp"
-      },
-      "brand": "Waka",
-      "series": "Smash 6000"
-    },
-    {
       "id": "waka-smash-6000-puffs-10-pack-4287",
       "source_id": "4287",
       "name": "Smash 6000 Puffs (10 Pack)",
@@ -8120,27 +7708,6 @@
       "series": "SPARTA"
     },
     {
-      "id": "relx-sparta-2229",
-      "source_id": "2229",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2229.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2229.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
       "id": "relx-sparta-blueberry-splash-2230",
       "source_id": "2230",
       "name": "SPARTA Blueberry Splash",
@@ -8162,90 +7729,6 @@
       "series": "SPARTA"
     },
     {
-      "id": "relx-sparta-2231",
-      "source_id": "2231",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2231.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2231.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2258",
-      "source_id": "2258",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2258.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2258.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2259",
-      "source_id": "2259",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2259.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2259.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2260",
-      "source_id": "2260",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2260.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2260.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
       "id": "relx-sparta-peach-strawberry-2261",
       "source_id": "2261",
       "name": "SPARTA Peach Strawberry",
@@ -8262,48 +7745,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-peach-strawberry-2261.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-peach-strawberry-2261.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2262",
-      "source_id": "2262",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2262.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2262.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2263",
-      "source_id": "2263",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2263.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2263.webp"
       },
       "brand": "RELX",
       "series": "SPARTA"
@@ -8351,69 +7792,6 @@
       "series": "SPARTA"
     },
     {
-      "id": "relx-sparta-2266",
-      "source_id": "2266",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2266.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2266.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2267",
-      "source_id": "2267",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2267.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2267.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
-      "id": "relx-sparta-2268",
-      "source_id": "2268",
-      "name": "SPARTA",
-      "price_aud": 59.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "780mAh",
-        "puff_count": "18000-24000",
-        "nicotine_strength": "5%",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sparta-2268.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sparta-2268.webp"
-      },
-      "brand": "RELX",
-      "series": "SPARTA"
-    },
-    {
       "id": "relx-sparta-watermelon-kiwi-2269",
       "source_id": "2269",
       "name": "SPARTA Watermelon Kiwi",
@@ -8433,204 +7811,6 @@
       },
       "brand": "RELX",
       "series": "SPARTA"
-    },
-    {
-      "id": "relx-kiwifruit-guava-8000i-puff-18mgml-5061",
-      "source_id": "5061",
-      "name": "Kiwifruit Guava 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-kiwifruit-guava-8000i-puff-18mgml-5061.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-kiwifruit-guava-8000i-puff-18mgml-5061.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-8000i-lemon-lime-5062",
-      "source_id": "5062",
-      "name": "MagicGo 8000i Lemon Lime",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-lemon-lime-5062.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-lemon-lime-5062.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-blackberry-8000i-puff-18mgml-5063",
-      "source_id": "5063",
-      "name": "MagicGo Blackberry 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-blackberry-8000i-puff-18mgml-5063.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-blackberry-8000i-puff-18mgml-5063.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-sweet-banana-ice-8000i-puff-18mgml-5064",
-      "source_id": "5064",
-      "name": "Sweet Banana (Ice) 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-sweet-banana-ice-8000i-puff-18mgml-5064.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-sweet-banana-ice-8000i-puff-18mgml-5064.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-8000i-watermelon-ice-5065",
-      "source_id": "5065",
-      "name": "MagicGo 8000i Watermelon Ice",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-watermelon-ice-5065.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-watermelon-ice-5065.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-vanilla-cream-ice-8000i-puff-18mgml-5066",
-      "source_id": "5066",
-      "name": "MagicGo Vanilla Cream (Ice) 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-vanilla-cream-ice-8000i-puff-18mgml-5066.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-vanilla-cream-ice-8000i-puff-18mgml-5066.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-grape-8000i-puff-18mgml-5067",
-      "source_id": "5067",
-      "name": "Grape 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-grape-8000i-puff-18mgml-5067.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-grape-8000i-puff-18mgml-5067.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-8000i-cherry-pomegranate-18mgml-5068",
-      "source_id": "5068",
-      "name": "MagicGo 8000i Cherry Pomegranate 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-cherry-pomegranate-18mgml-5068.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-cherry-pomegranate-18mgml-5068.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-strawberry-kiwifruit-8000i-puff-18mgml-5069",
-      "source_id": "5069",
-      "name": "Strawberry Kiwifruit 8000i Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-strawberry-kiwifruit-8000i-puff-18mgml-5069.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-strawberry-kiwifruit-8000i-puff-18mgml-5069.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-strawberry-watermelon-8000-puff-18mgml-5070",
-      "source_id": "5070",
-      "name": "Strawberry Watermelon 8000 Puff 18mg/mL",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-strawberry-watermelon-8000-puff-18mgml-5070.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-strawberry-watermelon-8000-puff-18mgml-5070.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
-    },
-    {
-      "id": "relx-magicgo-8000i-triple-berry-5105",
-      "source_id": "5105",
-      "name": "MagicGo 8000i Triple Berry",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "8000",
-        "nicotine_strength": "18mg/mL",
-        "display": "Digital"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-triple-berry-5105.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/relx-magicgo-8000i-triple-berry-5105.webp"
-      },
-      "brand": "RELX",
-      "series": "MagicGo 8000i"
     },
     {
       "id": "relx-kiwifruit-guava-8000i-puff-18mgml-10813",
@@ -11792,48 +10972,6 @@
       "series": "Cuvie Slick 6000"
     },
     {
-      "id": "hqd-cuvie-slick-13015",
-      "source_id": "13015",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13015.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13015.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13016",
-      "source_id": "13016",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13016.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13016.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
       "id": "hqd-cuvie-slick-cherry-pomegranate-6000-puffs-13017",
       "source_id": "13017",
       "name": "CUVIE SLICK Cherry Pomegranate 6000 Puffs",
@@ -11897,48 +11035,6 @@
       "series": "Cuvie Slick 6000"
     },
     {
-      "id": "hqd-cuvie-slick-13020",
-      "source_id": "13020",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13020.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13020.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13021",
-      "source_id": "13021",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13021.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13021.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
       "id": "hqd-cuvie-slick-lemon-mint-13022",
       "source_id": "13022",
       "name": "CUVIE SLICK Lemon Mint",
@@ -11955,27 +11051,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-lemon-mint-13022.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-lemon-mint-13022.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13023",
-      "source_id": "13023",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13023.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13023.webp"
       },
       "brand": "HQD",
       "series": "Cuvie Slick 6000"
@@ -12023,27 +11098,6 @@
       "series": "Cuvie Slick 6000"
     },
     {
-      "id": "hqd-cuvie-slick-13026",
-      "source_id": "13026",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13026.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13026.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
       "id": "hqd-cuvie-slick-strawberry-banana-13027",
       "source_id": "13027",
       "name": "CUVIE SLICK Strawberry Banana",
@@ -12065,27 +11119,6 @@
       "series": "Cuvie Slick 6000"
     },
     {
-      "id": "hqd-cuvie-slick-13028",
-      "source_id": "13028",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13028.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13028.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
       "id": "hqd-cuvie-slick-strawberry-watermelon-13029",
       "source_id": "13029",
       "name": "CUVIE SLICK Strawberry Watermelon",
@@ -12102,90 +11135,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-strawberry-watermelon-13029.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-strawberry-watermelon-13029.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-6000-puffs-13116",
-      "source_id": "13116",
-      "name": "CUVIE SLICK 6000 Puffs",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-6000-puffs-13116.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-6000-puffs-13116.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13419",
-      "source_id": "13419",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13419.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13419.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13420",
-      "source_id": "13420",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13420.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13420.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13426",
-      "source_id": "13426",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13426.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13426.webp"
       },
       "brand": "HQD",
       "series": "Cuvie Slick 6000"
@@ -12228,48 +11177,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-blackberry-raspberry-lemon-13428.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-blackberry-raspberry-lemon-13428.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-13429",
-      "source_id": "13429",
-      "name": "CUVIE SLICK",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13429.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-13429.webp"
-      },
-      "brand": "HQD",
-      "series": "Cuvie Slick 6000"
-    },
-    {
-      "id": "hqd-cuvie-slick-6000-puffs-13573",
-      "source_id": "13573",
-      "name": "CUVIE SLICK 6000 Puffs",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "1400mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/ml",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No",
-        "e-liquid_capacity": "15ml"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-6000-puffs-13573.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/hqd-cuvie-slick-6000-puffs-13573.webp"
       },
       "brand": "HQD",
       "series": "Cuvie Slick 6000"
@@ -12703,30 +11610,6 @@
       "series": ""
     },
     {
-      "id": "argusbar-pro-max-4815",
-      "source_id": "4815",
-      "name": "Pro Max",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "700mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/mL",
-        "e-liquid_capacity": "10mL",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "coil_type": "Mesh Coil",
-        "activation": "Draw Activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4815.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4815.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus Bar Pro Max"
-    },
-    {
       "id": "argus-bar-pro-max-watermelon-ice-disposable-vape-20mg-4816",
       "source_id": "4816",
       "name": "Pro Max Watermelon Ice Disposable Vape – 20mg",
@@ -12774,29 +11657,6 @@
       "series": "Argus Bar Pro Max"
     },
     {
-      "id": "iget-argus-bar-pro-max-4818",
-      "source_id": "4818",
-      "name": "Argus Bar Pro Max",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "650mAh",
-        "puff_count": "10000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "20mL",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "coil_type": "Mesh Coil"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-argus-bar-pro-max-4818.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-argus-bar-pro-max-4818.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus Bar Pro Max"
-    },
-    {
       "id": "voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859",
       "source_id": "4859",
       "name": "Argus Bar Pro Max Spearmint Disposable Vape – 20mg",
@@ -12816,77 +11676,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus Bar Pro Max"
-    },
-    {
-      "id": "argusbar-pro-max-4860",
-      "source_id": "4860",
-      "name": "Pro Max",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "700mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/mL",
-        "e-liquid_capacity": "10mL",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "coil_type": "Mesh Coil",
-        "activation": "Draw Activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4860.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4860.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus Bar Pro Max"
-    },
-    {
-      "id": "argusbar-pro-max-4861",
-      "source_id": "4861",
-      "name": "Pro Max",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "700mAh",
-        "puff_count": "6000",
-        "nicotine_strength": "50mg/mL",
-        "e-liquid_capacity": "10mL",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "coil_type": "Mesh Coil",
-        "activation": "Draw Activated"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4861.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-4861.webp"
-      },
-      "brand": "VooPoo",
-      "series": "Argus Bar Pro Max"
-    },
-    {
-      "id": "iget-argus-bar-pro-max-4862",
-      "source_id": "4862",
-      "name": "Argus Bar Pro Max",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "battery_capacity": "650mAh",
-        "puff_count": "10000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "20mL",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "display_screen": "Yes",
-        "coil_type": "Mesh Coil"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-argus-bar-pro-max-4862.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/iget-argus-bar-pro-max-4862.webp"
       },
       "brand": "VooPoo",
       "series": "Argus Bar Pro Max"
@@ -12914,40 +11703,6 @@
       },
       "brand": "VooPoo",
       "series": "Argus Bar Pro Max"
-    },
-    {
-      "id": "instaflow-4500-lemon-lime-disposable-vape-20mg-4863",
-      "source_id": "4863",
-      "name": "4500 Lemon Lime Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/instaflow-4500-lemon-lime-disposable-vape-20mg-4863.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/instaflow-4500-lemon-lime-disposable-vape-20mg-4863.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "insta-flow-4500-fresh-mint-mojito-disposable-vape-20mg-4864",
-      "source_id": "4864",
-      "name": "4500 Fresh Mint Mojito Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-fresh-mint-mojito-disposable-vape-20mg-4864.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-fresh-mint-mojito-disposable-vape-20mg-4864.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
     },
     {
       "id": "insta-flow-4500-mixed-fruits-disposable-vape-20mg-4897",
@@ -12984,74 +11739,6 @@
       "series": ""
     },
     {
-      "id": "instaflow-4500-kiwi-passion-guava-disposable-vape-20mg-4899",
-      "source_id": "4899",
-      "name": "4500 Kiwi Passion Guava Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/instaflow-4500-kiwi-passion-guava-disposable-vape-20mg-4899.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/instaflow-4500-kiwi-passion-guava-disposable-vape-20mg-4899.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "insta-flow-4500-sour-apple-disposable-vape-20mg-4900",
-      "source_id": "4900",
-      "name": "4500 Sour Apple Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-sour-apple-disposable-vape-20mg-4900.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-sour-apple-disposable-vape-20mg-4900.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "insta-flow-4500-polar-mint-disposable-vape-20mg-4901",
-      "source_id": "4901",
-      "name": "4500 Polar Mint Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-polar-mint-disposable-vape-20mg-4901.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-polar-mint-disposable-vape-20mg-4901.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "insta-flow-4500-watermelon-ice-disposable-vape-20mg-4902",
-      "source_id": "4902",
-      "name": "4500 Watermelon Ice Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-watermelon-ice-disposable-vape-20mg-4902.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-watermelon-ice-disposable-vape-20mg-4902.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
       "id": "insta-flow-4500-triple-mango-disposable-vape-20mg-4942",
       "source_id": "4942",
       "name": "4500 Triple Mango Disposable Vape – 20mg",
@@ -13064,23 +11751,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-triple-mango-disposable-vape-20mg-4942.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-triple-mango-disposable-vape-20mg-4942.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "instaflow-4500-grape-ice-disposable-vape-20mg-4943",
-      "source_id": "4943",
-      "name": "4500 Grape Ice Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/instaflow-4500-grape-ice-disposable-vape-20mg-4943.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/instaflow-4500-grape-ice-disposable-vape-20mg-4943.webp"
       },
       "brand": "Instaflow",
       "series": ""
@@ -13115,23 +11785,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-fresh-mint-mojito-disposable-vape-20mg-10747.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/insta-flow-4500-fresh-mint-mojito-disposable-vape-20mg-10747.webp"
-      },
-      "brand": "Instaflow",
-      "series": ""
-    },
-    {
-      "id": "instaflow-4500-mixed-fruits-disposable-vape-20mg-10748",
-      "source_id": "10748",
-      "name": "4500 Mixed Fruits Disposable Vape – 20mg",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "nicotine_strength": "20mg",
-        "approximate_puffs": "4500"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/instaflow-4500-mixed-fruits-disposable-vape-20mg-10748.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/instaflow-4500-mixed-fruits-disposable-vape-20mg-10748.webp"
       },
       "brand": "Instaflow",
       "series": ""
@@ -13553,27 +12206,6 @@
       "series": ""
     },
     {
-      "id": "lost-vape-orion-ob5500-disposable-7167",
-      "source_id": "7167",
-      "name": "Orion OB5500 Disposable",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puffs": "5500",
-        "nicotine_strength": "5% (50mg/mL)",
-        "battery_capacity": "500mAh",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "14mL",
-        "coil_type": "Mesh Coil"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-ob5500-disposable-7167.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-ob5500-disposable-7167.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "Orion OB5500"
-    },
-    {
       "id": "lost-vape-orion-ob5500-disposable-11527",
       "source_id": "11527",
       "name": "Orion OB5500 Disposable",
@@ -13593,51 +12225,6 @@
       },
       "brand": "Lost Vape",
       "series": "Orion OB5500"
-    },
-    {
-      "id": "lost-vape-orion-bar-disposable-10000-puffs-7168",
-      "source_id": "7168",
-      "name": "Orion Bar Disposable (10,000 Puffs)",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puffs": "10000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "e-liquid_capacity": "20mL",
-        "battery_capacity": "650mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "coil_type": "Mesh Coil",
-        "draw_activation": "Yes"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-bar-disposable-10000-puffs-7168.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-bar-disposable-10000-puffs-7168.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "Orion Bar"
-    },
-    {
-      "id": "lost-vape-orion-bar-disposable-7500-puffs-7170",
-      "source_id": "7170",
-      "name": "Orion Bar Disposable – 7500 Puffs",
-      "price_aud": 54.99,
-      "currency": "AUD",
-      "specs": {
-        "puffs": "7500",
-        "nicotine_strength": "5% (50mg/mL)",
-        "battery_capacity": "650mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "Yes",
-        "coil": "Mesh coil",
-        "e-liquid_capacity": "18mL"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-bar-disposable-7500-puffs-7170.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-vape-orion-bar-disposable-7500-puffs-7170.webp"
-      },
-      "brand": "Lost Vape",
-      "series": "Orion Bar"
     },
     {
       "id": "lost-vape-orion-bar-disposable-10000-puffs-11528",
@@ -13683,27 +12270,6 @@
       },
       "brand": "Lost Vape",
       "series": "Orion Bar"
-    },
-    {
-      "id": "lost-mary-mo5000-disposable-7169",
-      "source_id": "7169",
-      "name": "MO5000 Disposable",
-      "price_aud": 49.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "5000",
-        "nicotine_strength": "5% (50mg/mL)",
-        "battery_capacity": "500mAh",
-        "charging_port": "USB-C",
-        "e-liquid_capacity": "13mL",
-        "coil_type": "Mesh Coil"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-mo5000-disposable-7169.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/lost-mary-mo5000-disposable-7169.webp"
-      },
-      "brand": "Lost Mary",
-      "series": "MO5000"
     },
     {
       "id": "lost-mary-mo5000-disposable-11529",
@@ -14619,27 +13185,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/flum-pebble-rechargeable-disposable-6000-puffs-10140.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/flum-pebble-rechargeable-disposable-6000-puffs-10140.webp"
-      },
-      "brand": "Flum",
-      "series": "Pebble 6000"
-    },
-    {
-      "id": "flum-pebble-rechargeable-disposable-6000-puffs-11535",
-      "source_id": "11535",
-      "name": "Pebble Rechargeable Disposable 6000 Puffs",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "puff_count": "6000",
-        "nicotine_strength": "5%",
-        "e-liquid_capacity": "14ml",
-        "battery_capacity": "600mAh",
-        "charging_port": "USB-C",
-        "adjustable_airflow": "No"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/flum-pebble-rechargeable-disposable-6000-puffs-11535.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/flum-pebble-rechargeable-disposable-6000-puffs-11535.webp"
       },
       "brand": "Flum",
       "series": "Pebble 6000"

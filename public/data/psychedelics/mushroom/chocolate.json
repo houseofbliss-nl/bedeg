@@ -8,8 +8,8 @@
   "brands": [
     {
       "name": "TRĒ House",
-      "slug": "trē-house",
-      "product_count": 6
+      "slug": "tr-house",
+      "product_count": 3
     }
   ],
   "series_index": {
@@ -18,66 +18,6 @@
     ]
   },
   "products": [
-    {
-      "id": "trē-house-fruity-cereal-magic-mushroom-chocolate-bar-5208",
-      "source_id": "5208",
-      "name": "FRUITY CEREAL MAGIC MUSHROOM CHOCOLATE BAR",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Fruity Cereal",
-        "chocolate_type": "White Chocolate",
-        "net_weight": "50g / 1.76oz",
-        "squares_per_bar": "15",
-        "blend": "Magic Mushroom Microdose Blend"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/trē-house-fruity-cereal-magic-mushroom-chocolate-bar-5208.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/trē-house-fruity-cereal-magic-mushroom-chocolate-bar-5208.webp"
-      },
-      "brand": "TRĒ House",
-      "series": "Magic Mushroom Microdose Chocolate Bar"
-    },
-    {
-      "id": "trē-house-peanut-butter-magic-mushroom-chocolate-bar-5249",
-      "source_id": "5249",
-      "name": "PEANUT BUTTER MAGIC MUSHROOM CHOCOLATE BAR",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Fruity Cereal",
-        "chocolate_type": "White Chocolate",
-        "net_weight": "50g / 1.76oz",
-        "squares_per_bar": "15",
-        "blend": "Magic Mushroom Microdose Blend"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/trē-house-peanut-butter-magic-mushroom-chocolate-bar-5249.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/trē-house-peanut-butter-magic-mushroom-chocolate-bar-5249.webp"
-      },
-      "brand": "TRĒ House",
-      "series": "Magic Mushroom Microdose Chocolate Bar"
-    },
-    {
-      "id": "trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250",
-      "source_id": "5250",
-      "name": "COOKIES & SCREAMS MAGIC MUSHROOM CHOCOLATE BAR",
-      "price_aud": 44.99,
-      "currency": "AUD",
-      "specs": {
-        "flavor": "Fruity Cereal",
-        "chocolate_type": "White Chocolate",
-        "net_weight": "50g / 1.76oz",
-        "squares_per_bar": "15",
-        "blend": "Magic Mushroom Microdose Blend"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/trē-house-cookies-screams-magic-mushroom-chocolate-bar-5250.webp"
-      },
-      "brand": "TRĒ House",
-      "series": "Magic Mushroom Microdose Chocolate Bar"
-    },
     {
       "id": "trē-house-fruity-cereal-magic-mushroom-chocolate-bar-10890",
       "source_id": "10890",

@@ -9,7 +9,7 @@
     {
       "name": "Aspire",
       "slug": "aspire",
-      "product_count": 2
+      "product_count": 1
     }
   ],
   "series_index": {
@@ -33,25 +33,6 @@
       "image": {
         "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-huracan-replacement-glass-tube-11007.webp",
         "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-huracan-replacement-glass-tube-11007.webp"
-      },
-      "brand": "Aspire",
-      "series": "Huracan"
-    },
-    {
-      "id": "aspire-huracan-replacement-glass-tube-12266",
-      "source_id": "12266",
-      "name": "HURACAN REPLACEMENT GLASS TUBE",
-      "price_aud": 14.99,
-      "currency": "AUD",
-      "specs": {
-        "material": "Pyrex Glass",
-        "capacity": "6ml",
-        "compatible_with": "Aspire Huracan Tank",
-        "color": "Clear"
-      },
-      "image": {
-        "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-huracan-replacement-glass-tube-12266.webp",
-        "card": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_420,h_420,f_webp,q_auto:good/vapespot-v9/aspire-huracan-replacement-glass-tube-12266.webp"
       },
       "brand": "Aspire",
       "series": "Huracan"

@@ -81,10 +81,10 @@ export function Sidebar({
             <SheetHeader className="px-5 pt-5 pb-4">
               <SheetTitle asChild>
                 <div className="flex items-center justify-between">
-                  <Link to="/" onClick={close} aria-label="Vape Spot">
+                  <Link to="/" onClick={close} aria-label="Vapor Lane">
                     <img
                       src="/images/logo-vapespot.webp"
-                      alt="Vape Spot"
+                      alt="Vapor Lane"
                       className="h-8 w-auto"
                     />
                   </Link>
@@ -123,9 +123,9 @@ export function Sidebar({
                 className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#2A2A33] transition-colors"
               >
                 <div className="h-10 w-10 rounded-full bg-[#1C1C24] flex items-center justify-center text-[10px] font-semibold text-[#9CA3AF]">
-                  List
+                  Cart
                 </div>
-                <span className="text-[15px] font-medium text-[#9CA3AF] flex-1">My List</span>
+                <span className="text-[15px] font-medium text-[#9CA3AF] flex-1">My Cart</span>
                 {listCount > 0 && (
                   <span className="min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[11px] font-semibold flex items-center justify-center">
                     {listCount}
