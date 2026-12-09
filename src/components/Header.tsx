@@ -76,14 +76,20 @@ export function Header() {
           className="grid grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_1fr] items-center px-4 md:px-6"
           style={{ backgroundColor: GOLD, color: DARK }}
         >
-          {/* Logo — centré sur desktop, à gauche sur mobile */}
+          {/* Logo — centré sur desktop, à gauche sur mobile.
+              Image sur fond noir opaque : intégrée dans un badge noir arrondi
+              posé sur la barre or, pour que son fond se fonde proprement. */}
           <Link
             to="/"
             aria-label="Vapor Lane — home"
             className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center py-3 md:py-3.5"
           >
-            <span className="font-title text-[22px] md:text-[26px] font-bold tracking-[0.12em] leading-none">
-              VAPOR&nbsp;LANE
+            <span className="inline-flex items-center bg-[#0B0B0F] rounded-md md:rounded-lg px-2 md:px-3 lg:px-4 py-1">
+              <img
+                src="/images/logo-vapor-lane.jpg"
+                alt="Vapor Lane"
+                className="h-10 md:h-12 lg:h-14 w-auto object-contain"
+              />
             </span>
           </Link>
 
