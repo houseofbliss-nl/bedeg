@@ -20,6 +20,10 @@ dist-ssr
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
+wrangler.toml
+
+# Infra Durable Objects (worker separe, depose via `npx wrangler deploy`)
+do-worker/
 
 # Editor directories and files
 .vscode/*
@@ -34,3 +38,6 @@ dist-ssr
 
 # Backups de donnees (nettoyages 06/12)
 public/data.bak-*
+
+# Backup temporaire (ne pas deployer)
+public/data/meta.pre-nav-20261209.json

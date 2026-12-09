@@ -1,13 +1,16 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
-import { Bitcoin, Gift, Info, Landmark, Mail, MapPin, Minus, Plus, Send, ShieldAlert, Tag, Trash2, Wallet } from "lucide-react";
+import { ArrowLeft, Bitcoin, Gift, Info, Landmark, Mail, MapPin, Minus, Plus, Send, ShieldAlert, Tag, Trash2, Wallet } from "lucide-react";
 import { findProduct, formatPrice, onImageError, productCard } from "@/lib/data";
-import { useMyList } from "@/lib/storage";
+import { getRecentOrder, saveLastOrder, useMyList } from "@/lib/storage";
 import type { ListItem, Product } from "@/lib/types";
 import { cleanFlavorName } from "@/lib/flavor";
-import { buildTelegramMessage, buildTelegramUrl, buildOrderLines } from "@/lib/telegram";
+import { buildOrderLines, lineTotal } from "@/lib/telegram";
 import { formatPackPrice, nextPackSize, packPrice, previousPackSize, normalizePackSize } from "@/lib/pricing";
+import { getClientId, getVisitorLabel } from "@/lib/chat";
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export function MyList() {
   const { items, setQuantity, remove } = useMyList();
@@ -62,16 +65,79 @@ export function MyList() {
     (s, l) => s + (packPrice(l.product.price_aud, l.quantity) ?? 0),
     0,
   );
-  const message = buildTelegramMessage(orderLines, deliveryAddress, deliveryMethod, customerEmail);
-  const telegramUrl = buildTelegramUrl(message);
   const minReached = summaryTotal >= 100;
   const missingAmount = Math.max(0, 100 - summaryTotal);
-  const handleTelegramClick = async () => {
+
+  // ── Étape 1 : POST /checkout réel (remplace le lien Telegram direct) ──
+  const [placedOrder, setPlacedOrder] = useState<string | null>(null);
+  const [placedTotal, setPlacedTotal] = useState<number | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const submittingRef = useRef(false);
+  // Token d'idempotence : STABLE par tentative de checkout → un double-clic ou
+  // un retour réseau renvoie la MÊME commande au serveur, jamais une copie.
+  // Régénéré seulement après un envoi RÉUSSI (l'utilisatrice peut en passer une
+  // nouvelle) ; un échec garde le même token (retry de la même tentative).
+  const tokenRef = useRef<string>(typeof crypto !== "undefined" && crypto.randomUUID ? crypto.randomUUID() : "t" + Date.now().toString(36));
+  // Commande passée il y a < 15 min (décision 21/11 : panier conservé).
+  // Orientation pour éviter le DOUBLON si le client re-valide son panier.
+  const recentOrder = getRecentOrder();
+
+  const handlePlaceOrder = async () => {
+    if (submittingRef.current) return;
+    const email = customerEmail.trim().toLowerCase();
+    if (!EMAIL_RE.test(email)) {
+      toast.error("Please enter a valid email — we need it to confirm your order.");
+      return;
+    }
+    if (orderLines.length === 0) return;
+    submittingRef.current = true;
+    setSubmitting(true);
+    const clientToken = tokenRef.current;
     try {
-      await navigator.clipboard.writeText(message);
-      toast.success("Order copied — paste it if it doesn't appear automatically.");
+      const res = await fetch("/checkout", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          email,
+          customerName: "",
+          deliveryAddress: deliveryAddress.trim(),
+          deliveryMethod,
+          items: orderLines.map((l) => ({
+            productId: l.product.id,
+            name: l.product.name,
+            quantity: l.quantity,
+            // Prix unitaire effectif : le discount dégressif est déjà appliqué
+            // au total de la ligne → priceAud * quantity = total ligne. Le
+            // serveur recalcule le total depuis ces unités + arrondit en excès.
+            priceAud: Math.round((lineTotal(l) / l.quantity) * 100) / 100,
+          })),
+          clientId: getClientId(),
+          visitorLabel: getVisitorLabel(),
+          clientToken,
+        }),
+      });
+      const data = (await res.json().catch(() => null)) as { orderNumber?: string; totalAud?: number; error?: string } | null;
+      if (!res.ok || !data || !data.orderNumber) {
+        const err = data?.error;
+        toast.error(
+          err === "too_many_orders"
+            ? "Too many orders — please wait a moment and try again."
+            : err === "min_order_100"
+              ? "Minimum order is A$100. Add more items and try again."
+              : "We couldn't place your order. Please try again.",
+        );
+        return;
+      }
+      saveLastOrder(data.orderNumber);
+      setPlacedTotal(data.totalAud ?? null);
+      setPlacedOrder(data.orderNumber);
+      // Nouvelle tentative (prochaine commande) = nouveau token.
+      tokenRef.current = typeof crypto !== "undefined" && crypto.randomUUID ? crypto.randomUUID() : "t" + Date.now().toString(36);
     } catch {
-      // Clipboard peut être indisponible ; le lien Telegram s'ouvre quand même.
+      toast.error("Network error — please check your connection and try again.");
+    } finally {
+      submittingRef.current = false;
+      setSubmitting(false);
     }
   };
 
@@ -95,7 +161,70 @@ export function MyList() {
         </Link>
       </div>
 
-      {items.length === 0 || lines.length === 0 ? (
+      {placedOrder ? (
+        /* ── Confirmation de commande (façon auvaper, noir/or) ── */
+        <div className="px-4 lg:px-6">
+          <div className="max-w-[560px] mx-auto mt-10 md:mt-16 border border-[#26262E] rounded-[14px] bg-[#14141A] overflow-hidden">
+            <div className="bg-[#FFC72C] px-6 py-5 flex items-center gap-4">
+              <div className="shrink-0 h-11 w-11 rounded-full bg-[#0B0B0F] flex items-center justify-center">
+                <span className="text-[#FFC72C] font-bold text-[20px] leading-none">✓</span>
+              </div>
+              <div>
+                <p className="text-[#0B0B0F] font-title font-bold uppercase text-[18px] md:text-[20px] leading-tight">
+                  Order confirmed
+                </p>
+                <p className="text-[#0B0B0F]/80 text-[13px] font-semibold mt-0.5">
+                  We've received your order — thank you!
+                </p>
+              </div>
+            </div>
+
+            <div className="px-6 py-6 space-y-4">
+              <div className="space-y-1">
+                <p className="text-[12px] uppercase tracking-[0.16em] text-[#9CA3AF] font-semibold">
+                  Order number
+                </p>
+                <p className="text-[26px] md:text-[30px] font-bold text-[#FFC72C]">
+                  {placedOrder}
+                </p>
+              </div>
+
+              <div className="border-t border-[#26262E] pt-4 space-y-2.5 text-[14px]">
+                <div className="flex items-center justify-between text-[#F4F4F5]">
+                  <span>Total to pay</span>
+                  <span className="font-bold">
+                    {placedTotal != null ? formatPrice(placedTotal) : formatPrice(summaryTotal)} AUD
+                  </span>
+                </div>
+                <div className="flex items-start justify-between gap-4 text-[#9CA3AF]">
+                  <span>Payment instructions</span>
+                  <span className="text-right text-[13px]">
+                    PayID, Bank Transfer, Crypto or Gift Card —{" "}
+                    <span className="text-[#FFC72C] font-semibold">15% off</span> with Crypto or Gift Card.
+                  </span>
+                </div>
+              </div>
+
+              <div className="bg-[#1C1C24] rounded-lg px-4 py-3.5 flex items-start gap-3">
+                <Info className="h-4 w-4 text-[#D4AF37] shrink-0 mt-0.5" strokeWidth={2} />
+                <p className="text-[13px] text-[#9CA3AF] leading-snug">
+                  Payment details and delivery tracking are sent to{" "}
+                  <span className="text-[#F4F4F5] font-semibold">{customerEmail.trim()}</span>.
+                  If something's missing, expect a message from our team shortly.
+                </p>
+              </div>
+
+              <Link
+                to="/"
+                className="w-full inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] rounded-none py-4 text-[15px] font-bold hover:opacity-90 transition-opacity"
+              >
+                <ArrowLeft className="h-4 w-4" strokeWidth={2} />
+                Continue shopping
+              </Link>
+            </div>
+          </div>
+        </div>
+      ) : items.length === 0 || lines.length === 0 ? (
         /* ── Panier vide (façon auvaper) ── */
         <div className="px-4 py-16 text-center space-y-5">
           <p className="text-[15px] text-[#9CA3AF]">
@@ -110,6 +239,17 @@ export function MyList() {
         </div>
       ) : (
         <div className="px-4 lg:px-6">
+          {/* ── Anti-doublon : commande passée il y a < 15 min ── */}
+          {recentOrder && (
+            <div className="mt-4 border border-[#F5B800]/40 rounded-[14px] px-4 py-3.5 bg-[#26200C] flex items-start gap-3">
+              <Info className="h-4 w-4 text-[#FFC72C] shrink-0 mt-0.5" strokeWidth={2} />
+              <p className="text-[13px] text-[#FFC72C] leading-snug">
+                You placed order <span className="font-bold">{recentOrder.id}</span> recently.
+                Check your inbox before ordering again — this avoids a duplicate order.
+              </p>
+            </div>
+          )}
+
           {/* ── Header colonnes (desktop) ── */}
           <div className="hidden md:flex items-center pb-3 text-[13px] md:text-[15px] text-[#71717A]">
             <span className="flex-grow">All Products</span>
@@ -427,18 +567,26 @@ export function MyList() {
                 </div>
               </div>
 
-              {/* ── CTA Checkout → Telegram (directement) ── */}
+              {/* ── CTA Checkout → POST /checkout (étape 1) ── */}
               {minReached ? (
-                <a
-                  href={telegramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={handleTelegramClick}
-                  className="mt-4 w-full inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] rounded-none py-4 text-[15px] font-bold hover:opacity-90 transition-opacity"
+                <button
+                  type="button"
+                  onClick={handlePlaceOrder}
+                  disabled={submitting}
+                  className="mt-4 w-full inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-wait bg-[#FFC72C] text-[#0B0B0F] rounded-none py-4 text-[15px] font-bold hover:opacity-90 transition-opacity"
                 >
-                  <Send className="h-4 w-4" strokeWidth={2} />
-                  Checkout on Telegram
-                </a>
+                  {submitting ? (
+                    <>
+                      <span className="h-4 w-4 rounded-full border-2 border-[#0B0B0F]/30 border-t-[#0B0B0F] animate-spin" aria-hidden />
+                      Placing your order…
+                    </>
+                  ) : (
+                    <>
+                      <Send className="h-4 w-4" strokeWidth={2} />
+                      Place order
+                    </>
+                  )}
+                </button>
               ) : (
                 <div className="mt-4 w-full">
                   <button
@@ -447,7 +595,7 @@ export function MyList() {
                     className="w-full inline-flex items-center justify-center gap-2 bg-[#E5E5E5] text-[#71717A] rounded-none py-4 text-[15px] font-bold cursor-not-allowed"
                   >
                     <Send className="h-4 w-4" strokeWidth={2} />
-                    Checkout
+                    Place order
                   </button>
                   <p className="text-center text-[12px] text-[#E53E3E] mt-2 font-medium">
                     Minimum order not reached. Add A${missingAmount.toFixed(2)} more to place your order.
@@ -455,7 +603,7 @@ export function MyList() {
                 </div>
               )}
               <p className="text-center text-[12px] text-[#71717A] mt-2">
-                Tax included. Your order is sent to us on Telegram.
+                Tax included. An order confirmation is sent to the email you entered.
               </p>
 
               <div className="mt-4 text-[12px] md:text-[13px] font-semibold text-[#D4AF37]">

@@ -5,7 +5,37 @@ import { normalizePackSize } from "./pricing";
 const KEYS = {
   age: "ageVerified",
   list: "vape:my-list",
+  lastOrder: "vape:last-order",
 } as const;
+
+// Dernière commande passée (panier conservé volontairement — décision 21/11).
+// Servi à prévenir une commande EN DOUBLE si le client re-valide son panier.
+export interface LastOrder {
+  id: string;
+  at: number; // epoch ms
+}
+
+export function saveLastOrder(id: string) {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(KEYS.lastOrder, JSON.stringify({ id, at: Date.now() }));
+  } catch {
+    /* ignoré */
+  }
+}
+
+/** Commande passée récemment (≤ 15 min) ? null sinon. */
+export function getRecentOrder(): LastOrder | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const o = JSON.parse(window.localStorage.getItem(KEYS.lastOrder) ?? "null") as LastOrder | null;
+    if (!o) return null;
+    if (Date.now() - o.at > 15 * 60 * 1000) return null;
+    return o;
+  } catch {
+    return null;
+  }
+}
 
 // Durée de vie de la vérification d'âge : 30 jours (cahier des charges age gate).
 const AGE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
