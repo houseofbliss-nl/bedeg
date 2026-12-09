@@ -79,6 +79,7 @@ import { AgeGate } from "@/components/AgeGate";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
+import { ChatWidget } from "@/components/ChatWidget";
 import { Toaster } from "@/components/ui/sonner";
 
 function RootComponent() {
@@ -94,6 +95,7 @@ function RootComponent() {
           </main>
           <Footer />
           <MobileBottomNav />
+          <ChatWidget />
         </div>
       </AgeGate>
       <Toaster />

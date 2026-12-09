@@ -1,4 +1,5 @@
 import { Mail } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { buildTelegramUrl, TELEGRAM_HANDLE } from "@/lib/telegram";
 
 /*
@@ -44,6 +45,14 @@ export function Footer() {
                 </a>
               </li>
               <li>Live chat — we reply 24/7.</li>
+              <li>
+                <Link
+                  to="/track"
+                  className="hover:text-[#FFC72C] transition-colors"
+                >
+                  Track your order
+                </Link>
+              </li>
               <li>Courier delivery 30 min–2 hrs, or Australia Post.</li>
             </ul>
           </div>

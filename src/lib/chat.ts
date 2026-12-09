@@ -54,3 +54,54 @@ export function getVisitorLabel(): string {
   }
   return label;
 }
+
+// ── Liaison checkout → chat (Étape 4) ─────────────────────────────────────
+// Le widget se RECONNECTE avec ?order=&email=&amount= dès qu'une commande est
+// passée : le DO épinglera la conversation sur VL-XXXX (+ bulle « Order placed »).
+export interface OrderPlacedInfo {
+  order: string;
+  email: string;
+  totalAud?: number;
+}
+
+// Appelé par MyList.tsx au succès du POST /checkout (événement DOM).
+export function emitOrderPlaced(info: OrderPlacedInfo): void {
+  write("vape:chat-last-total", info.totalAud ?? 0);
+  try {
+    window.dispatchEvent(new CustomEvent("vape:order-placed", { detail: info }));
+  } catch {
+    /* environnement sans DOM (test) */
+  }
+}
+
+// Dernière commande NON encore « rattachée » au chat (≤ 15 min, clé une seule fois)
+// + email/total persistés au checkout. Retourne null si rien à rattacher.
+export function readOrderAttach(): OrderPlacedInfo | null {
+  const recent = (() => {
+    try {
+      const o = JSON.parse(localStorage.getItem("vape:last-order") ?? "null") as
+        | { id: string; at: number }
+        | null;
+      if (!o) return null;
+      if (Date.now() - o.at > 15 * 60 * 1000) return null;
+      return o;
+    } catch {
+      return null;
+    }
+  })();
+  if (!recent) return null;
+  const doneKey = "vape:chat-attached:" + recent.id;
+  if (localStorage.getItem(doneKey)) return null;
+  const email = localStorage.getItem("vape:contact-email") ?? "";
+  const total = Number(localStorage.getItem("vape:chat-last-total") ?? "0");
+  return { order: recent.id, email, totalAud: total > 0 ? total : undefined };
+}
+
+// Marque la commande comme rattachée (le widget n'attache qu'une fois).
+export function markOrderAttached(orderId: string): void {
+  try {
+    localStorage.setItem("vape:chat-attached:" + orderId, "1");
+  } catch {
+    /* ignoré */
+  }
+}

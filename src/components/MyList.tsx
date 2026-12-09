@@ -4,11 +4,11 @@ import { toast } from "sonner";
 import { ArrowLeft, Bitcoin, Gift, Info, Landmark, Mail, MapPin, Minus, Plus, Send, ShieldAlert, Tag, Trash2, Wallet } from "lucide-react";
 import { findProduct, formatPrice, onImageError, productCard } from "@/lib/data";
 import { getRecentOrder, saveLastOrder, useMyList } from "@/lib/storage";
+import { getClientId, getVisitorLabel, emitOrderPlaced } from "@/lib/chat";
 import type { ListItem, Product } from "@/lib/types";
 import { cleanFlavorName } from "@/lib/flavor";
 import { buildOrderLines, lineTotal } from "@/lib/telegram";
 import { formatPackPrice, nextPackSize, packPrice, previousPackSize, normalizePackSize } from "@/lib/pricing";
-import { getClientId, getVisitorLabel } from "@/lib/chat";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -131,6 +131,13 @@ export function MyList() {
       saveLastOrder(data.orderNumber);
       setPlacedTotal(data.totalAud ?? null);
       setPlacedOrder(data.orderNumber);
+      // Rattache la conversation du widget au nouvel ordre (Étape 4) : le DO
+      // épinglera email/VL-XXXX et injectera la bulle « Order placed ».
+      emitOrderPlaced({
+        order: data.orderNumber,
+        email,
+        totalAud: data.totalAud ?? undefined,
+      });
       // Nouvelle tentative (prochaine commande) = nouveau token.
       tokenRef.current = typeof crypto !== "undefined" && crypto.randomUUID ? crypto.randomUUID() : "t" + Date.now().toString(36);
     } catch {
