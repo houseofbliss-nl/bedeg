@@ -9,18 +9,12 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as OrderSummaryRouteImport } from './routes/order-summary'
 import { Route as MyListRouteImport } from './routes/my-list'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as ProductsCategoryRouteImport } from './routes/products.$category'
 import { Route as ProductIdRouteImport } from './routes/product.$id'
 
-const OrderSummaryRoute = OrderSummaryRouteImport.update({
-  id: '/order-summary',
-  path: '/order-summary',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const MyListRoute = MyListRouteImport.update({
   id: '/my-list',
   path: '/my-list',
@@ -50,7 +44,6 @@ const ProductIdRoute = ProductIdRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
-  '/order-summary': typeof OrderSummaryRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products/': typeof ProductsIndexRoute
@@ -58,7 +51,6 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
-  '/order-summary': typeof OrderSummaryRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products': typeof ProductsIndexRoute
@@ -67,7 +59,6 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
-  '/order-summary': typeof OrderSummaryRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products/': typeof ProductsIndexRoute
@@ -77,23 +68,15 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/my-list'
-    | '/order-summary'
     | '/product/$id'
     | '/products/$category'
     | '/products/'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/my-list'
-    | '/order-summary'
-    | '/product/$id'
-    | '/products/$category'
-    | '/products'
+  to: '/' | '/my-list' | '/product/$id' | '/products/$category' | '/products'
   id:
     | '__root__'
     | '/'
     | '/my-list'
-    | '/order-summary'
     | '/product/$id'
     | '/products/$category'
     | '/products/'
@@ -102,7 +85,6 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   MyListRoute: typeof MyListRoute
-  OrderSummaryRoute: typeof OrderSummaryRoute
   ProductIdRoute: typeof ProductIdRoute
   ProductsCategoryRoute: typeof ProductsCategoryRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
@@ -110,13 +92,6 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/order-summary': {
-      id: '/order-summary'
-      path: '/order-summary'
-      fullPath: '/order-summary'
-      preLoaderRoute: typeof OrderSummaryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/my-list': {
       id: '/my-list'
       path: '/my-list'
@@ -158,7 +133,6 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   MyListRoute: MyListRoute,
-  OrderSummaryRoute: OrderSummaryRoute,
   ProductIdRoute: ProductIdRoute,
   ProductsCategoryRoute: ProductsCategoryRoute,
   ProductsIndexRoute: ProductsIndexRoute,

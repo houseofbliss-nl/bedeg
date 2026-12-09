@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { toast } from "sonner";
 import { Bitcoin, Gift, Info, Landmark, Mail, MapPin, Minus, Plus, Send, ShieldAlert, Tag, Trash2, Wallet } from "lucide-react";
 import { findProduct, formatPrice, onImageError, productCard } from "@/lib/data";
 import { useMyList } from "@/lib/storage";
@@ -11,8 +12,9 @@ import { formatPackPrice, nextPackSize, packPrice, previousPackSize, normalizePa
 export function MyList() {
   const { items, setQuantity, remove } = useMyList();
   const [products, setProducts] = useState<Product[]>([]);
-  // Adresse + email saisis sur le panier : persistés, repris par /order-summary
-  // et inclus dans le message Telegram (clés partagées avec OrderSummary).
+  // Adresse + email saisis sur le panier : persistés et inclus dans le
+  // message Telegram envoyé directement au clic sur Checkout (plus de page
+  // /order-summary intermédiaire).
   const [deliveryAddress, setDeliveryAddress] = useState(() => {
     try {
       return window.localStorage.getItem("vape:delivery-address") ?? "";
@@ -27,6 +29,7 @@ export function MyList() {
       return "";
     }
   });
+  const [deliveryMethod, setDeliveryMethod] = useState<"courier" | "australia_post">("courier");
 
   const persist = (key: string, value: string) => {
     try {
@@ -59,7 +62,18 @@ export function MyList() {
     (s, l) => s + (packPrice(l.product.price_aud, l.quantity) ?? 0),
     0,
   );
-  const url = buildTelegramUrl(buildTelegramMessage(orderLines));
+  const message = buildTelegramMessage(orderLines, deliveryAddress, deliveryMethod, customerEmail);
+  const telegramUrl = buildTelegramUrl(message);
+  const minReached = summaryTotal >= 100;
+  const missingAmount = Math.max(0, 100 - summaryTotal);
+  const handleTelegramClick = async () => {
+    try {
+      await navigator.clipboard.writeText(message);
+      toast.success("Order copied — paste it if it doesn't appear automatically.");
+    } catch {
+      // Clipboard peut être indisponible ; le lien Telegram s'ouvre quand même.
+    }
+  };
 
   return (
     <div className="pb-10 lg:max-w-5xl lg:mx-auto">
@@ -384,19 +398,65 @@ export function MyList() {
                 />
               </div>
 
-              {/* CTA Checkout (conserve le vrai flux → /order-summary) */}
-              <div className="mt-4 space-y-2">
-                <Link
-                  to="/order-summary"
-                  className="w-full inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] rounded-none py-4 text-[15px] font-bold hover:opacity-90 transition-opacity"
+              {/* ── Delivery method (choix conservé, l'envoi va DIRECTEMENT sur Telegram) ── */}
+              <div className="mt-4 bg-[#1C1C24] rounded-[14px] px-4 py-4 space-y-2">
+                <p className="text-[13px] font-extrabold text-[#F4F4F5]">Choose delivery method</p>
+                <div className="grid grid-cols-2 gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setDeliveryMethod("courier")}
+                    className={`flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[12px] md:text-[13px] font-bold border-2 transition-colors ${
+                      deliveryMethod === "courier"
+                        ? "bg-[#26200C] border-[#FFC72C] text-[#FFC72C]"
+                        : "bg-[#14141A] border-[#3A3A44] text-[#9CA3AF]"
+                    }`}
+                  >
+                    🛵 Local Courier
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setDeliveryMethod("australia_post")}
+                    className={`flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[12px] md:text-[13px] font-bold border-2 transition-colors ${
+                      deliveryMethod === "australia_post"
+                        ? "bg-[#26200C] border-[#FFC72C] text-[#FFC72C]"
+                        : "bg-[#14141A] border-[#3A3A44] text-[#9CA3AF]"
+                    }`}
+                  >
+                    📮 Australia Post
+                  </button>
+                </div>
+              </div>
+
+              {/* ── CTA Checkout → Telegram (directement) ── */}
+              {minReached ? (
+                <a
+                  href={telegramUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={handleTelegramClick}
+                  className="mt-4 w-full inline-flex items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] rounded-none py-4 text-[15px] font-bold hover:opacity-90 transition-opacity"
                 >
                   <Send className="h-4 w-4" strokeWidth={2} />
-                  Checkout
-                </Link>
-                <p className="text-center text-[12px] text-[#71717A]">
-                  Tax included and shipping calculated at checkout.
-                </p>
-              </div>
+                  Checkout on Telegram
+                </a>
+              ) : (
+                <div className="mt-4 w-full">
+                  <button
+                    type="button"
+                    disabled
+                    className="w-full inline-flex items-center justify-center gap-2 bg-[#E5E5E5] text-[#71717A] rounded-none py-4 text-[15px] font-bold cursor-not-allowed"
+                  >
+                    <Send className="h-4 w-4" strokeWidth={2} />
+                    Checkout
+                  </button>
+                  <p className="text-center text-[12px] text-[#E53E3E] mt-2 font-medium">
+                    Minimum order not reached. Add A${missingAmount.toFixed(2)} more to place your order.
+                  </p>
+                </div>
+              )}
+              <p className="text-center text-[12px] text-[#71717A] mt-2">
+                Tax included. Your order is sent to us on Telegram.
+              </p>
 
               <div className="mt-4 text-[12px] md:text-[13px] font-semibold text-[#D4AF37]">
                 <p>
