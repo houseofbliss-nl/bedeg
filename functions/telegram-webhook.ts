@@ -88,9 +88,11 @@ async function downloadTelegramPhoto(env: any, photo: Array<{ file_id: string }>
 
 export async function onRequestPost({ request, env }: any): Promise<Response> {
   // ── Sécurité : secret token du webhook ────────────────────────────────
-  const secret = env.TELEGRAM_WEBHOOK_SECRET as string | undefined;
+  // trim : la valeur posée via `wrangler pages secret put` peut garder une
+  // fin de ligne parasite — on compare sur la version lavée.
+  const secret = String(env.TELEGRAM_WEBHOOK_SECRET ?? "").trim();
   if (secret) {
-    const header = request.headers.get("X-Telegram-Bot-Api-Secret-Token");
+    const header = (request.headers.get("X-Telegram-Bot-Api-Secret-Token") ?? "").trim();
     if (!header || header !== secret) {
       return new Response("forbidden", { status: 403 });
     }

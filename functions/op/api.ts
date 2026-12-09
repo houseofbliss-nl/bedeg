@@ -52,8 +52,8 @@ async function pushToChat(env: any, clientId: string, text: string): Promise<boo
 
 export async function onRequest({ request, env }: any): Promise<Response> {
   const url = new URL(request.url);
-  const slug = url.searchParams.get("slug") ?? "";
-  const secret = (env.OP_SLUG as string | undefined) ?? "";
+  const slug = (url.searchParams.get("slug") ?? "").trim();
+  const secret = String(env.OP_SLUG ?? "").trim();
   if (!secret || slug !== secret) {
     return json({ ok: false, error: "forbidden" }, 403);
   }
