@@ -17,21 +17,25 @@ const PACK_TIERS = [
     qty: "Buy 2",
     rate: "1 unit ≈ A$50",
     note: "Save ~9%",
-    to: "/products/e-cigarettes",
+    to: "/products/$category",
+    params: { category: "e-cigarettes" },
+    search: { sub: "disposables" },
     cta: "Shop Disposables",
   },
   {
     qty: "Buy 5",
     rate: "1 unit ≈ A$40",
     note: "Save ~27%",
-    to: "/products/e-liquids",
+    to: "/products/$category",
+    params: { category: "e-liquids" },
     cta: "Shop E-Liquids",
   },
   {
     qty: "Buy 10",
     rate: "1 unit ≈ A$35",
     note: "Save ~36%",
-    to: "/products/pods-cartridges",
+    to: "/products/$category",
+    params: { category: "pods-cartridges" },
     cta: "Shop Pods",
   },
 ] as const;
@@ -60,6 +64,8 @@ export function BulkBuyBanner() {
               <span className="text-[#9CA3AF]">{t.note}</span>{" "}
               <Link
                 to={t.to}
+                params={t.params}
+                search={t.search ?? {}}
                 className="inline-block mt-1 ml-1 bg-[#FFC72C] text-[#0B0B0F] font-title font-medium px-3 py-1.5 text-[12px] uppercase tracking-[0.08em] hover:opacity-85 transition-opacity"
               >
                 {t.cta}
