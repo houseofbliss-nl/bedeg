@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Hero } from "@/components/Hero";
 import { CategoryCarousel } from "@/components/CategoryCarousel";
+import { BulkBuyBanner } from "@/components/BulkBuyBanner";
 import { BrandCarousel } from "@/components/BrandCarousel";
 import { PromoBanner } from "@/components/PromoBanner";
 import { TrendingProducts } from "@/components/TrendingProducts";
@@ -23,6 +24,7 @@ function Home() {
       <Hero />
       <div className="max-w-7xl mx-auto w-full space-y-10">
         <CategoryCarousel />
+        <BulkBuyBanner />
         <BrandCarousel />
         <PromoBanner />
         <TrendingProducts />

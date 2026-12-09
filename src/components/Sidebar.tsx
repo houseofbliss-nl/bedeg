@@ -1,28 +1,96 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
-import { ChevronRight, Send, X } from "lucide-react";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-} from "@/components/ui/sheet";
-import {
-  buildNavTree,
-  categoryImage,
-  loadMeta,
-  onImageError,
-  subcategoryImage,
-  subSubImage,
-} from "@/lib/data";
-import type { NavNode } from "@/lib/data";
+import { useState } from "react";
+import { ChevronDown, Minus, Send, X } from "lucide-react";
+import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { useMyList } from "@/lib/storage";
 import { TELEGRAM_HANDLE, buildTelegramUrl, buildTelegramMessage } from "@/lib/telegram";
+import {
+  MORE_NAV,
+  VAPE_STORE_NAV,
+  type NavBranch,
+  type NavItem,
+  type NavLeaf,
+} from "@/lib/shopNav";
 
-type Page =
-  | { level: "root" }
-  | { level: "sub"; cat: NavNode }
-  | { level: "subsub"; cat: NavNode; sub: NavNode };
+/*
+ * Tiroir de navigation façon auvaper (relevé à la source 09/12).
+ * Accordéon 100 % texte : sous-menus imbriqués qui s'ouvrent/ferment inline,
+ * titres gras uppercase, icône chevron (↓ fermé / − ouvert), aucun visuel.
+ * Structure = MÊME source que le header (shopNav.ts) : groupe VAPE STORE
+ * (types d'appareils) puis MORE PRODUCTS (rayons dérivés), jamais le libellé
+ * racine en double. Tête = logo + fermeture, pied = contact Telegram.
+ */
+
+const navBranch = (item: NavItem): item is NavBranch =>
+  "children" in item && item.children.length > 0;
+
+/** Lien d'une feuille de nav — construit depuis les slugs réels. */
+function leafLink(item: NavLeaf) {
+  return {
+    to: "/products/$category" as const,
+    params: { category: item.to.replace(/^\/products\//, "") },
+    search: item.search ?? {},
+  };
+}
+
+function NavRow({
+  item,
+  depth,
+  onClose,
+}: {
+  item: NavItem;
+  depth: number;
+  onClose: () => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const hasChildren = navBranch(item);
+  const pad = depth === 0 ? "px-5" : "pl-[35px] pr-5";
+
+  if (!hasChildren) {
+    const link = leafLink(item);
+    return (
+      <li>
+        <Link
+          to={link.to}
+          params={link.params}
+          search={link.search}
+          onClick={onClose}
+          className={`flex items-center justify-between py-3 ${pad} hover:bg-[#2A2A33] transition-colors`}
+        >
+          <span className="font-medium capitalize text-[#F4F4F5] text-[15px]">
+            {item.label}
+          </span>
+        </Link>
+      </li>
+    );
+  }
+
+  return (
+    <li>
+      <button
+        type="button"
+        onClick={() => setOpen((o) => !o)}
+        className={`w-full flex items-center justify-between py-3 ${pad} hover:bg-[#2A2A33] transition-colors`}
+      >
+        <span className="uppercase tracking-[0.04em] text-[#F4F4F5] text-[15px] font-semibold">
+          {item.label}
+        </span>
+        {open ? (
+          <Minus className="h-4 w-4 text-[#FFC72C]" strokeWidth={1.75} />
+        ) : (
+          <ChevronDown className="h-4 w-4 text-[#FFC72C]" strokeWidth={1.75} />
+        )}
+      </button>
+      {open && (
+        <ul className="space-y-0.5">
+          {item.children.map((child) => (
+            <NavRow key={child.label} item={child} depth={depth + 1} onClose={onClose} />
+          ))}
+        </ul>
+      )}
+    </li>
+  );
+}
 
 export function Sidebar({
   open,
@@ -31,299 +99,114 @@ export function Sidebar({
   open: boolean;
   onOpenChange: (v: boolean) => void;
 }) {
-  const [tree, setTree] = useState<NavNode[]>([]);
-  const [page, setPage] = useState<Page>({ level: "root" });
   const { items } = useMyList();
   const listCount = items.reduce((s, i) => s + i.quantity, 0);
 
-  useEffect(() => {
-    loadMeta().then((m) => setTree(buildNavTree(m))).catch(() => setTree([]));
-  }, []);
-
-  // Reset to root whenever sidebar closes
-  useEffect(() => {
-    if (!open) setPage({ level: "root" });
-  }, [open]);
-
   const close = () => onOpenChange(false);
 
-  const leafLink = (node: NavNode, parent?: NavNode, grand?: NavNode) => {
-    if (grand && parent) {
-      return {
-        to: "/products/$category" as const,
-        params: { category: grand.slug },
-        search: { sub: parent.slug, subsub: node.slug },
-      };
-    }
-    if (parent) {
-      return {
-        to: "/products/$category" as const,
-        params: { category: parent.slug },
-        search: { sub: node.slug },
-      };
-    }
-    return {
-      to: "/products/$category" as const,
-      params: { category: node.slug },
-      search: {},
-    };
-  };
+  // Groupes façon auvaper — MÊME source que le header (shopNav.ts).
+  const navGroups: { title: string; items: NavItem[] }[] = [
+    { title: "Vape Store", items: VAPE_STORE_NAV },
+    { title: "More Products", items: MORE_NAV },
+  ];
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange}>
       <SheetContent
         side="left"
-        className="w-[300px] sm:w-[340px] p-0 bg-[#14141A] border-r-0 overflow-y-auto [&>button]:hidden"
+        className="w-[300px] sm:w-[340px] p-0 bg-[#14141A] border-r-0 flex flex-col [&>button]:hidden"
       >
-        {/* ── ROOT PAGE ── */}
-        {page.level === "root" && (
-          <>
-            <SheetHeader className="px-5 pt-5 pb-4">
-              <SheetTitle asChild>
-                <div className="flex items-center justify-between">
-                  <Link to="/" onClick={close} aria-label="Vapor Lane">
-                    <img
-                      src="/images/logo-vapor-lane.jpg"
-                      alt="Vapor Lane"
-                      className="h-8 w-auto"
-                    />
-                  </Link>
-                  <button
-                    type="button"
-                    onClick={close}
-                    aria-label="Close"
-                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
-                  >
-                    <X className="h-5 w-5" />
-                  </button>
-                </div>
-              </SheetTitle>
-            </SheetHeader>
+        {/* Tête : logo + fermeture */}
+        <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#26262E]">
+          <SheetTitle asChild>
+            <div className="flex items-center justify-between">
+              <Link to="/" onClick={close} aria-label="Vapor Lane">
+                <img
+                  src="/images/logo-vapor-lane.jpg"
+                  alt="Vapor Lane"
+                  className="h-8 w-auto"
+                />
+              </Link>
+              <button
+                type="button"
+                onClick={close}
+                aria-label="Close"
+                className="p-1.5 text-[#F4F4F5] hover:opacity-70"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+          </SheetTitle>
+        </SheetHeader>
 
-            <div className="px-3 pb-4">
+        {/* Navigation accordéon nour l'ensemble des catégories et sous-catégories */}
+        <nav className="flex-1 overflow-y-auto py-3">
+          <ul className="space-y-0.5">
+            {/* Accueil */}
+            <li>
               <Link
                 to="/"
                 onClick={close}
-                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#2A2A33] transition-colors"
+                className="flex items-center justify-between px-5 py-3 hover:bg-[#2A2A33] transition-colors"
               >
-                <div className="h-10 w-10 rounded-full bg-[#1C1C24] flex items-center justify-center overflow-hidden">
-                  <img
-                    src="/images/cat/Hero-mobile.webp"
-                    alt=""
-                    className="w-full h-full object-cover"
-                    onError={onImageError}
-                  />
-                </div>
-                <span className="text-[15px] font-semibold text-[#F4F4F5]">Home</span>
+                <span className="text-[15px] font-bold uppercase tracking-[0.04em] text-[#F4F4F5]">
+                  Home
+                </span>
               </Link>
+            </li>
 
+            {/* Groupes façon auvaper : VAPE STORE / MORE PRODUCTS */}
+            {navGroups.map((g) => (
+              <li key={g.title}>
+                <p className="px-5 pt-3 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#9CA3AF]">
+                  {g.title}
+                </p>
+                <ul className="space-y-0.5">
+                  {g.items.map((item) => (
+                    <NavRow key={item.label} item={item} depth={0} onClose={close} />
+                  ))}
+                </ul>
+              </li>
+            ))}
+
+            {/* Mon panier */}
+            <li>
               <Link
                 to="/my-list"
                 onClick={close}
-                className="flex items-center gap-3 px-2 py-2.5 hover:bg-[#2A2A33] transition-colors"
+                className="flex items-center justify-between px-5 py-3 hover:bg-[#2A2A33] transition-colors"
               >
-                <div className="h-10 w-10 rounded-full bg-[#1C1C24] flex items-center justify-center text-[10px] font-semibold text-[#9CA3AF]">
-                  Cart
-                </div>
-                <span className="text-[15px] font-medium text-[#9CA3AF] flex-1">My Cart</span>
+                <span className="text-[15px] font-bold uppercase tracking-[0.04em] text-[#F4F4F5]">
+                  My Cart
+                </span>
                 {listCount > 0 && (
                   <span className="min-w-[22px] h-[22px] px-1.5 rounded-full bg-[#FFC72C] text-[#0B0B0F] text-[11px] font-semibold flex items-center justify-center">
                     {listCount}
                   </span>
                 )}
               </Link>
+            </li>
+          </ul>
+        </nav>
 
-              <p className="px-2 pt-5 pb-2 text-[11px] font-semibold tracking-[0.1em] text-[#FFC72C]">
-                CATEGORIES
-              </p>
-
-              <div className="space-y-0.5">
-                {tree.map((cat) => {
-                  const isLeaf = cat.action === "load";
-                  return (
-                    <div key={cat.slug}>
-                      {isLeaf ? (
-                        <Link
-                          {...leafLink(cat)}
-                          onClick={close}
-                          className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
-                        >
-                          <img
-                            src={categoryImage(cat.slug)}
-                            alt=""
-                            className="h-12 w-12 object-contain shrink-0"
-                            onError={onImageError}
-                          />
-                          <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
-                            {cat.label}
-                          </span>
-                        </Link>
-                      ) : (
-                        <button
-                          type="button"
-                          onClick={() => setPage({ level: "sub", cat })}
-                          className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
-                        >
-                          <img
-                            src={categoryImage(cat.slug)}
-                            alt=""
-                            className="h-12 w-12 object-contain shrink-0"
-                            onError={onImageError}
-                          />
-                          <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
-                            {cat.label}
-                          </span>
-                        </button>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-
-              <a
-                href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 flex items-center gap-3 p-4 bg-[#1C1C24]"
-              >
-                <div className="h-10 w-10 rounded-full bg-[#FFC72C] flex items-center justify-center text-[#0B0B0F] shrink-0">
-                  <Send className="h-5 w-5" strokeWidth={1.75} />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-[11px] text-[#9CA3AF]">Contact us on</p>
-                  <p className="text-sm font-bold leading-tight text-[#F4F4F5]">Telegram</p>
-                  <p className="text-[11px] text-[#9CA3AF]">We reply fast 24/7</p>
-                </div>
-              </a>
+        {/* Pied : contact Telegram */}
+        <div className="border-t border-[#26262E] px-4 py-4">
+          <a
+            href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 p-4 bg-[#1C1C24]"
+          >
+            <div className="h-10 w-10 rounded-full bg-[#FFC72C] flex items-center justify-center text-[#0B0B0F] shrink-0">
+              <Send className="h-5 w-5" strokeWidth={1.75} />
             </div>
-          </>
-        )}
-
-        {/* ── SUB PAGE ── */}
-        {page.level === "sub" && (
-          <>
-            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#26262E]">
-              <SheetTitle asChild>
-                <div className="flex items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setPage({ level: "root" })}
-                    aria-label="Back"
-                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
-                  >
-                    <ChevronRight className="h-5 w-5 rotate-180" />
-                  </button>
-                  <span className="text-[17px] font-bold text-[#F4F4F5] capitalize flex-1">
-                    {page.cat.label}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={close}
-                    aria-label="Close"
-                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
-                  >
-                    <X className="h-5 w-5" />
-                  </button>
-                </div>
-              </SheetTitle>
-            </SheetHeader>
-
-            <div className="px-3 py-2 space-y-0.5">
-              {page.cat.children.map((sub) => {
-                const isLeaf = sub.action === "load";
-                return (
-                  <div key={sub.slug}>
-                    {isLeaf ? (
-                      <Link
-                        {...leafLink(sub, page.cat)}
-                        onClick={close}
-                        className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
-                      >
-                        <img
-                          src={subcategoryImage(sub.slug)}
-                          alt=""
-                          className="h-10 w-10 object-contain shrink-0"
-                          onError={onImageError}
-                        />
-                        <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 capitalize">
-                          {sub.label}
-                        </span>
-                      </Link>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={() => setPage({ level: "subsub", cat: page.cat, sub })}
-                        className="w-full flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
-                      >
-                        <img
-                          src={subcategoryImage(sub.slug)}
-                          alt=""
-                          className="h-10 w-10 object-contain shrink-0"
-                          onError={onImageError}
-                        />
-                        <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 text-left capitalize">
-                          {sub.label}
-                        </span>
-                      </button>
-                    )}
-                  </div>
-                );
-              })}
+            <div className="min-w-0">
+              <p className="text-[11px] text-[#9CA3AF]">Contact us on</p>
+              <p className="text-sm font-bold leading-tight text-[#F4F4F5]">Telegram</p>
+              <p className="text-[11px] text-[#9CA3AF]">We reply fast 24/7</p>
             </div>
-          </>
-        )}
-
-        {/* ── SUBSUB PAGE ── */}
-        {page.level === "subsub" && (
-          <>
-            <SheetHeader className="px-5 pt-5 pb-4 border-b border-[#26262E]">
-              <SheetTitle asChild>
-                <div className="flex items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => setPage({ level: "sub", cat: page.cat })}
-                    aria-label="Back"
-                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
-                  >
-                    <ChevronRight className="h-5 w-5 rotate-180" />
-                  </button>
-                  <span className="text-[17px] font-bold text-[#F4F4F5] capitalize flex-1">
-                    {page.sub.label}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={close}
-                    aria-label="Close"
-                    className="p-1.5 text-[#F4F4F5] hover:opacity-70"
-                  >
-                    <X className="h-5 w-5" />
-                  </button>
-                </div>
-              </SheetTitle>
-            </SheetHeader>
-
-            <div className="px-3 py-2 space-y-0.5">
-              {page.sub.children.map((ss) => (
-                <Link
-                  key={ss.slug}
-                  {...leafLink(ss, page.sub, page.cat)}
-                  onClick={close}
-                  className="flex items-center gap-3 px-2 py-3 hover:bg-[#2A2A33] transition-colors"
-                >
-                  <img
-                    src={subSubImage(page.sub.slug, ss.slug)}
-                    alt=""
-                    className="h-10 w-10 object-contain shrink-0"
-                    onError={onImageError}
-                  />
-                  <span className="text-[15px] font-medium text-[#F4F4F5] flex-1 capitalize">
-                    {ss.label}
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </>
-        )}
+          </a>
+        </div>
       </SheetContent>
     </Sheet>
   );

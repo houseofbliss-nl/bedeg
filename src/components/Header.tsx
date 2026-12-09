@@ -5,47 +5,36 @@ import { useMyList } from "@/lib/storage";
 import { Sidebar } from "./Sidebar";
 import { SearchDialog } from "./SearchDialog";
 import { TELEGRAM_HANDLE, buildTelegramUrl, buildTelegramMessage } from "@/lib/telegram";
+import {
+  BRAND_SPACES,
+  MORE_NAV,
+  VAPE_STORE_NAV,
+  type NavBranch,
+  type NavItem,
+} from "@/lib/shopNav";
 
 const GOLD = "#FFC72C";
 const DARK = "#0B0B0F";
+
+/* NavItem avec brasse — helper pour les enfants d'un élément (si branche). */
+function navBranch(item: NavItem): item is NavBranch {
+  return "children" in item && item.children.length > 0;
+}
 
 /*
  * Contenu du header : 100 % à nous (décisions du cahier des charges).
  * La disposition reprend celle d'auvaper relevée à la source (06/12) :
  * bande d'annonce sombre en haut, barre accent (or) avec logo centré +
  * icônes à droite, ligne de menu centrée en dessous.
+ * Schéma des items façon auvaper : VAPE STORE (types d'appareils) /
+ * MORE PRODUCTS (rayons dérivés) / BRAND SPACES (marques) / WHY CHOOSE US.
+ * Les libellés et destinations viennent de src/lib/shopNav.ts (liens TOUJOURS
+ * construits depuis les slugs réels — jamais depuis un label affiché).
  */
 const ANNOUNCEMENTS = [
   "Live chat — we reply 24/7",
   "Courier delivery 30 min–2 hrs across Australia",
   "Pay with crypto and get -15% off",
-];
-
-const STORE_MENU = [
-  { label: "E Cigarettes", to: "/products/e-cigarettes" },
-  { label: "Pods & Cartridges", to: "/products/pods-cartridges" },
-  { label: "E Liquids", to: "/products/e-liquids" },
-  { label: "Accessories", to: "/products/accessories" },
-  { label: "Cannabinoids", to: "/products/cannabinoids" },
-  { label: "Edibles", to: "/products/edibles" },
-  { label: "Nicotine", to: "/products/nicotine" },
-  { label: "Psychedelics", to: "/products/psychedelics" },
-  { label: "Vaporizers", to: "/products/vaporizers" },
-  { label: "Tabac", to: "/products/tabac" },
-] as const;
-
-const BRANDS_MENU = [
-  "IGET",
-  "Alibarbar",
-  "Gunnpod",
-  "GeekVape",
-  "VooPoo",
-  "Vaporesso",
-  "SMOK",
-  "Aspire",
-  "Uwell",
-  "HQD",
-  "Al Fakher",
 ];
 
 export function Header() {
@@ -165,16 +154,46 @@ export function Header() {
                   <span className="text-[10px]">▾</span>
                 </button>
                 <div className="menu-dropdown absolute left-1/2 -translate-x-1/2 top-full pt-2 w-max z-50">
-                  <div className="bg-[#0B0B0F] border border-[#26262E] grid grid-cols-2 gap-x-4 px-3 py-3 min-w-[440px] shadow-xl">
-                    {STORE_MENU.map((item) => (
-                      <Link
-                        key={item.label}
-                        to={item.to}
-                        className="px-4 py-2.5 text-sm text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
-                      >
-                        {item.label}
-                      </Link>
-                    ))}
+                  <div className="bg-[#0B0B0F] border border-[#26262E] px-3 py-3 min-w-[560px] shadow-xl">
+                    <div className="grid grid-cols-2 gap-x-6 gap-y-1">
+                      {VAPE_STORE_NAV.map((item) => {
+                        if (!navBranch(item)) {
+                          return (
+                            <Link
+                              key={item.label}
+                              to={item.to}
+                              search={item.search}
+                              className="px-4 py-2.5 text-sm text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
+                            >
+                              {item.label}
+                            </Link>
+                          );
+                        }
+                        return (
+                          <div key={item.label} className="mb-2">
+                            <Link
+                              to={item.to}
+                              search={item.search}
+                              className="block px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.08em] text-[#FFC72C] hover:text-[#FFD966] transition-colors"
+                            >
+                              {item.label}
+                            </Link>
+                            <div className="ml-2 border-l border-[#26262E] pl-2">
+                              {item.children.map((k) => (
+                                <Link
+                                  key={k.label}
+                                  to={k.to}
+                                  search={k.search}
+                                  className="block px-3 py-1.5 text-[13px] text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
+                                >
+                                  {k.label}
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
                     <div className="col-span-2 border-t border-[#26262E] mt-1 pt-1">
                       <Link
                         to="/products/e-cigarettes"
@@ -187,18 +206,72 @@ export function Header() {
                 </div>
               </li>
 
-              {/* BRANDS */}
+              {/* MORE PRODUCTS */}
               <li className="menu-item relative">
                 <button
                   type="button"
                   className="menu-link flex items-center gap-1 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
                 >
-                  Brands
+                  More Products
+                  <span className="text-[10px]">▾</span>
+                </button>
+                <div className="menu-dropdown absolute left-1/2 -translate-x-1/2 top-full pt-2 w-max z-50">
+                  <div className="bg-[#0B0B0F] border border-[#26262E] px-3 py-3 min-w-[440px] shadow-xl">
+                    <div className="grid grid-cols-1 gap-x-6 gap-y-1">
+                      {MORE_NAV.map((item) => {
+                        if (!navBranch(item)) {
+                          return (
+                            <Link
+                              key={item.label}
+                              to={item.to}
+                              search={item.search}
+                              className="block px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.08em] text-[#FFC72C] hover:text-[#FFD966] transition-colors"
+                            >
+                              {item.label}
+                            </Link>
+                          );
+                        }
+                        return (
+                          <div key={item.label} className="mb-2">
+                            <Link
+                              to={item.to}
+                              search={item.search}
+                              className="block px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.08em] text-[#FFC72C] hover:text-[#FFD966] transition-colors"
+                            >
+                              {item.label}
+                            </Link>
+                            <div className="ml-2 border-l border-[#26262E] pl-2">
+                              {item.children.map((k) => (
+                                <Link
+                                  key={k.label}
+                                  to={k.to}
+                                  search={k.search}
+                                  className="block px-3 py-1.5 text-[13px] text-[#E8E8EE] hover:bg-[#1C1C24] hover:text-[#FFC72C] transition-colors"
+                                >
+                                  {k.label}
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              {/* BRAND SPACES */}
+              <li className="menu-item relative">
+                <button
+                  type="button"
+                  className="menu-link flex items-center gap-1 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
+                >
+                  Brand Spaces
                   <span className="text-[10px]">▾</span>
                 </button>
                 <div className="menu-dropdown absolute left-1/2 -translate-x-1/2 top-full pt-2 w-max z-50">
                   <div className="bg-[#0B0B0F] border border-[#26262E] grid grid-cols-2 gap-x-4 px-4 py-3 min-w-[420px] shadow-xl">
-                    {BRANDS_MENU.map((brand) => (
+                    {BRAND_SPACES.map((brand) => (
                       <Link
                         key={brand}
                         to={"/products/e-cigarettes"}

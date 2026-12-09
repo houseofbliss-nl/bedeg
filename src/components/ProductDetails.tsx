@@ -13,6 +13,7 @@ import {
   compareAtPrice,
   formatPrice,
   loadLeafFile,
+  loadMeta,
   loadSearchIndex,
   onImageError,
   productDetail,
@@ -131,7 +132,7 @@ export function ProductDetails({ product }: { product: Product }) {
   const [flavorEligible, setFlavorEligible] = useState<boolean>(false);
   const { add, addPack } = useMyList();
   const [related, setRelated] = useState<Product[]>([]);
-  const [crumbs, setCrumbs] = useState<{ label: string; href?: string }[]>([]);
+  const [crumbs, setCrumbs] = useState<{ label: string; slug: string }[]>([]);
 
   // Produit prévisualisé : la 1re saveur choisie du pack (gauche du titre/prix).
   const activeProduct =
@@ -167,6 +168,22 @@ export function ProductDetails({ product }: { product: Product }) {
       const idx = await loadSearchIndex();
       const hit = idx.find((s) => s.id === product.id);
       if (!hit) return;
+      // Fil d'Ariane : libellés amiaux depuis meta.json, liens construits depuis
+      // les SLUGS réels (jamais reconstruits depuis un libellé affiché).
+      const meta = await loadMeta();
+      if (cancelled) return;
+      const labelOf = new Map<string, string>();
+      for (const cat of meta.categories) {
+        labelOf.set(cat.slug, cat.label);
+        for (const sub of cat.subcategories) {
+          labelOf.set(sub.slug, sub.label);
+          for (const ss of sub.sub_subcategories) labelOf.set(ss.slug, ss.label);
+        }
+      }
+      const crumbList = hit.path.map((slug) => ({
+        slug,
+        label: labelOf.get(slug) ?? slug.replace(/-/g, " "),
+      }));
       const leaf = await loadLeafFile(hit.file);
       if (cancelled || !leaf) return;
       const all = leaf.products;
@@ -188,7 +205,7 @@ export function ProductDetails({ product }: { product: Product }) {
         .filter((p) => family(p) !== family(product))
         .sort(() => Math.random() - 0.5);
       setRelated(rest);
-      setCrumbs(hit.path.map((p) => ({ label: p })));
+      setCrumbs(crumbList);
       setFlavorEligible(isFlavorEligible(hit.path, product.brand));
       setQty(1);
 
@@ -239,7 +256,8 @@ export function ProductDetails({ product }: { product: Product }) {
     return () => { cancelled = true; };
   }, [product.id]);
 
-  const crumbsToShow = crumbs.length > 0 ? crumbs : [{ label: product.brand }];
+  // Crumbs du path produit ; si vide (path inconnu), on ne montre que Home → nom.
+  const crumbsToShow = crumbs.filter((c) => c.slug && c.label);
 
   return (
     <article className="pb-8">
@@ -260,28 +278,40 @@ export function ProductDetails({ product }: { product: Product }) {
 
         {/* Colonne infos droite — .product-info.product__column-sticky */}
         <div className="px-4 md:px-6 lg:px-0 space-y-5 pt-4 lg:pt-0 lg:mt-2">
-          {/* Fil d'Ariane — Home / … / nom produit grisé */}
+          {/* Fil d'Ariane — Home / catégorie / sous-cat / nom produit grisé */}
           <nav className="flex items-center gap-1.5 text-xs text-[#9CA3AF] capitalize flex-wrap">
             <Link to="/" className="text-[#FFC72C] hover:underline">Home</Link>
-            {crumbsToShow.map((c, i) => (
-              <span key={i} className="flex items-center gap-1.5">
-                <ChevronRight className="h-3 w-3 text-[#71717A]" />
-                {i === crumbsToShow.length - 1 ? (
-                  <span className="text-[#71717A] truncate max-w-[160px] md:max-w-[240px]">
-                    {product.name}
-                  </span>
-                ) : (
+            {crumbsToShow.map((c, i) => {
+              // Chaque niveau du path = un lien (slugs réels) ; le nom produit
+              // est ajouté à la fin, grisé, après le dernier chevron.
+              const catSlug = crumbsToShow[0]?.slug;
+              const subSlug = crumbsToShow[1]?.slug;
+              const linkSearch =
+                i === 0
+                  ? {}
+                  : i === 1
+                    ? { sub: c.slug }
+                    : { sub: subSlug ?? "", subsub: c.slug };
+              return (
+                <span key={i} className="flex items-center gap-1.5">
+                  <ChevronRight className="h-3 w-3 text-[#71717A]" />
                   <Link
                     to="/products/$category"
-                    params={{ category: c.label.toLowerCase().replace(/\s+/g, "-") }}
-                    search={{}}
+                    params={{ category: catSlug ?? "" }}
+                    search={linkSearch}
                     className="text-[#FFC72C] hover:underline capitalize"
                   >
                     {c.label}
                   </Link>
-                )}
+                </span>
+              );
+            })}
+            <span className="flex items-center gap-1.5">
+              <ChevronRight className="h-3 w-3 text-[#71717A]" />
+              <span className="text-[#71717A] truncate max-w-[160px] md:max-w-[240px]">
+                {product.name}
               </span>
-            ))}
+            </span>
           </nav>
 
           {/* Titre — .product-title : 27px desktop / 20px mobile */}

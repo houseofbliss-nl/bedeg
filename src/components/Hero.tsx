@@ -118,7 +118,7 @@ export function Hero() {
           {/* Contenu — aligné gauche, centré verticalement (comme auvaper) */}
           <div className="absolute top-1/2 -translate-y-1/2 left-6 right-6 md:left-[12%] md:right-auto md:w-[70%] md:max-w-[600px] z-[3]">
             <div key={i === idx ? `on-${i}` : `off-${i}`} className={i === idx ? "vl-content-rise" : ""}>
-              <p className="vl-hero-subtitle text-[11px] md:text-sm text-[#FFC72C] uppercase">
+              <p className="vl-hero-subtitle text-[13px] md:text-[15px] text-[#FFC72C] uppercase">
                 {slide.subtitle}
               </p>
               <h1 className="vl-hero-title text-[32px] md:text-[40px] text-[#FFFFFF] mt-3 md:mt-4 uppercase">
