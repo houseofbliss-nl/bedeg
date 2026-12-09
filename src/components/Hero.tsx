@@ -11,14 +11,23 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * Tous les textes sont les nôtres ; les photos sont libres de droits.
  */
 
-const SLIDES = [
+const SLIDES: {
+  subtitle: string;
+  title: string;
+  body: string;
+  cta: string;
+  to: string;
+  img: string;
+  imgDesktop?: string;
+}[] = [
   {
     subtitle: "Aussie Vape Store",
     title: "Premium Disposables & Pods",
     body: "IGET, Alibarbar, Gunnpod, GeekVape & more — 100% authentic products.",
     cta: "Shop Now",
     to: "/products/e-cigarettes",
-    img: "/images/hero/hero-1.jpg",
+    img: "/images/hero/hero-1-mobile.jpg",
+    imgDesktop: "/images/hero/hero-1-desktop.jpg",
   },
   {
     subtitle: "Pay Your Way",
@@ -26,7 +35,8 @@ const SLIDES = [
     body: "Bitcoin, USDT & more — get 15% off at checkout.",
     cta: "Shop E-Liquids",
     to: "/products/e-liquids",
-    img: "/images/hero/hero-2.jpg",
+    img: "/images/hero/hero-2-mobile.jpg",
+    imgDesktop: "/images/hero/hero-2-desktop.jpg",
   },
   {
     subtitle: "Fast Australian Delivery",
@@ -36,7 +46,7 @@ const SLIDES = [
     to: "/products/pods-cartridges",
     img: "/images/hero/hero-3.jpg",
   },
-] as const;
+];
 
 const AUTOPLAY_MS = 5000;
 
@@ -75,13 +85,18 @@ export function Hero() {
           }`}
           aria-hidden={i !== idx}
         >
-          {/* Photo plein écran */}
-          <img
-            src={slide.img}
-            alt=""
-            loading={i === 0 ? "eager" : "lazy"}
-            className="absolute inset-0 w-full h-full object-cover object-center"
-          />
+          {/* Photo plein écran (slide 1 : image desktop sur tablette/ordi, mobile sinon) */}
+          <picture>
+            {slide.imgDesktop && (
+              <source media="(min-width: 768px)" srcSet={slide.imgDesktop} />
+            )}
+            <img
+              src={slide.img}
+              alt=""
+              loading={i === 0 ? "eager" : "lazy"}
+              className="absolute inset-0 w-full h-full object-cover object-center"
+            />
+          </picture>
 
           {/* Voile sombre pour la lisibilité des textes */}
           <div

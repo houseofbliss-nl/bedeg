@@ -83,7 +83,7 @@ export function Sidebar({
                 <div className="flex items-center justify-between">
                   <Link to="/" onClick={close} aria-label="Vapor Lane">
                     <img
-                      src="/images/logo-vapespot.webp"
+                      src="/images/logo-vapor-lane.jpg"
                       alt="Vapor Lane"
                       className="h-8 w-auto"
                     />
