@@ -136,6 +136,8 @@ export function ChatWidget() {
       if (info?.order) {
         markOrderAttached(info.order);
         connect(info);
+        // Après commande : on ouvre le chat plein écran pour confirmer.
+        setOpen(true);
       }
     };
     window.addEventListener("vape:order-placed", onOrder);
@@ -205,16 +207,16 @@ export function ChatWidget() {
         )}
       </button>
 
-      {/* ── Panneau chat ── */}
+      {/* ── Panneau chat — PLEIN ÉCRAN ── */}
       {isOpen && (
         <div
-          className="fixed z-40 bottom-[132px] md:bottom-[84px] right-[20px] md:right-[28px] w-[calc(100vw-40px)] max-w-[390px] max-h-[min(72vh,560px)] rounded-[16px] border border-[#26262E] bg-[#0B0B0F]/[.97] shadow-[0_24px_60px_rgba(0,0,0,.6)] flex flex-col"
+          className="fixed inset-0 z-50 bg-[#0B0B0F] flex flex-col"
         >
           {/* Header */}
-          <div className="flex items-center justify-between px-4 py-3 border-b border-[#26262E]">
-            <div className="flex items-center gap-2">
-              <MessageCircle className="h-4.5 w-4.5 text-[#FFC72C]" strokeWidth={2} />
-              <span className="font-title font-bold uppercase text-[13px] tracking-wide text-[#F4F4F5]">Vapor Lane Support</span>
+          <div className="flex items-center justify-between px-5 py-4 border-b border-[#26262E] bg-[#0B0B0F]/[.98]">
+            <div className="flex items-center gap-2.5">
+              <MessageCircle className="h-5 w-5 text-[#FFC72C]" strokeWidth={2} />
+              <span className="font-title font-bold uppercase text-[14px] tracking-wide text-[#F4F4F5]">Vapor Lane Support</span>
             </div>
             <button
               type="button"
@@ -222,12 +224,12 @@ export function ChatWidget() {
               aria-label="Close chat"
               className="text-[#9CA3AF] hover:text-[#FFC72C]"
             >
-              <X className="h-4 w-4" strokeWidth={2} />
+              <X className="h-5 w-5" strokeWidth={2} />
             </button>
           </div>
 
           {/* Badge statut */}
-          <div className="px-4 py-2 flex items-center gap-2 text-[12px]">
+          <div className="px-5 py-2 flex items-center gap-2 text-[12px]">
             {conn === "open" ? (
               <>
                 <span className="h-3.5 w-3.5 rounded-full bg-[#FFC72C]" />
@@ -242,7 +244,7 @@ export function ChatWidget() {
           </div>
 
           {/* Messages */}
-          <div className="px-3 py-2 space-y-2 flex-1 overflow-y-auto min-h-[180px]">
+          <div className="px-4 py-3 space-y-2 flex-1 overflow-y-auto">
             {messages.length === 0 && conn === "open" && (
               <p className="text-[12px] text-[#9CA3AF] px-2 py-4">
                 👋 Hi there! Ask us anything — a real person will reply here shortly.
@@ -267,7 +269,7 @@ export function ChatWidget() {
                         <img
                           src={m.image}
                           alt={m.text || "photo"}
-                          className="rounded-md max-h-[220px] w-full object-contain"
+                          className="rounded-md max-h-[48vh] w-full object-contain"
                           loading="lazy"
                         />
                       ) : (
