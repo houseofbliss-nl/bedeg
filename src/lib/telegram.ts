@@ -41,7 +41,7 @@ function fmt(p: number | null | undefined): string {
   return `A$${p.toFixed(2)}`;
 }
 
-export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", deliveryMethod: "courier" | "australia_post" = "courier"): string {
+export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", deliveryMethod: "courier" | "australia_post" = "courier", email = ""): string {
   if (lines.length === 0) {
     return "Hello! I'd like to place an order on Vapor Lane.";
   }
@@ -85,6 +85,10 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
     ? ["🛵  DELIVERY METHOD", "    Hand-delivered by local courier — usually 30 min–2hrs.", "    (Or via Australia Post if requested.)"].join("\n")
     : ["📮  DELIVERY METHOD", "    Via Australia Post — 1–3 business days, depending on location."].join("\n");
 
+  const emailSection = email.trim()
+    ? ["📧  CUSTOMER EMAIL", `    ${email.trim()}`].join("\n")
+    : null;
+
   const payment = [
     "💳  PAYMENT",
     "    PayID or Bank Transfer: standard total.",
@@ -106,6 +110,7 @@ export function buildTelegramMessage(lines: OrderLine[], deliveryAddress = "", d
     addressSection,
     divider,
     deliveryMethodSection,
+    ...(emailSection ? [divider, emailSection] : []),
     divider,
     payment,
     divider,

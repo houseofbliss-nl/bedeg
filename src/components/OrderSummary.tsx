@@ -19,8 +19,23 @@ import { formatPackPrice } from "@/lib/pricing";
 export function OrderSummary() {
   const { items } = useMyList();
   const [products, setProducts] = useState<Product[]>([]);
-  const [deliveryAddress, setDeliveryAddress] = useState("");
+  const [deliveryAddress, setDeliveryAddress] = useState(() => {
+    // Pré-rempli depuis le panier (/my-list) où l'adresse a pu être saisie.
+    try {
+      return window.localStorage.getItem("vape:delivery-address") ?? "";
+    } catch {
+      return "";
+    }
+  });
   const [deliveryMethod, setDeliveryMethod] = useState<"courier" | "australia_post">("courier");
+  // Email saisi sur le panier /my-list, transmis au magasin via Telegram.
+  const customerEmail = (() => {
+    try {
+      return window.localStorage.getItem("vape:contact-email") ?? "";
+    } catch {
+      return "";
+    }
+  })();
 
   useEffect(() => {
     let cancelled = false;
@@ -34,7 +49,7 @@ export function OrderSummary() {
   }, [items]);
 
   const lines = buildOrderLines(items, products);
-  const message = buildTelegramMessage(lines, deliveryAddress, deliveryMethod);
+  const message = buildTelegramMessage(lines, deliveryAddress, deliveryMethod, customerEmail);
   const url = buildTelegramUrl(message);
 
   const handleTelegramClick = async () => {
