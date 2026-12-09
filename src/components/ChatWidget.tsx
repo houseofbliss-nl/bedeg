@@ -22,7 +22,7 @@ interface ChatMessage {
 }
 
 const WS = () =>
-  `${window.location.origin.replace(/^http/, "ws")}/chat/${getClientId()}?username=${encodeURIComponent(getVisitorLabel())}`;
+  `${window.location.origin.replace(/^http/, "ws")}/chat/${getClientId()}?ref=${encodeURIComponent(getClientId())}&username=${encodeURIComponent(getVisitorLabel())}`;
 
 function fmtTime(iso?: string): string {
   if (!iso) return "";
