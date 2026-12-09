@@ -7,6 +7,9 @@ const KEYS = {
   list: "vape:my-list",
 } as const;
 
+// Durée de vie de la vérification d'âge : 30 jours (cahier des charges age gate).
+const AGE_TTL_MS = 30 * 24 * 60 * 60 * 1000;
+
 function read<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
   try {
@@ -19,16 +22,42 @@ function read<T>(key: string, fallback: T): T {
 
 function write<T>(key: string, value: T) {
   if (typeof window === "undefined") return;
-  window.localStorage.setItem(key, JSON.stringify(value));
-  window.dispatchEvent(new CustomEvent("vape:storage", { detail: { key } }));
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+    window.dispatchEvent(new CustomEvent("vape:storage", { detail: { key } }));
+  } catch {
+    // localStorage indisponible (privé, bloqué…) : on ne fait pas planter le site ;
+    // sans persistance le modal sera simplement affiché à chaque visite (règle du cahier).
+  }
+}
+
+// Lecture de la vérification d'âge, compatible avec l'ANCIEN format (avant 09/12,
+// valeur brute `true`, sans expiration) : ces visiteurs restent vérifiés.
+function getAgeVerified(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    const raw = window.localStorage.getItem(KEYS.age);
+    if (raw == null) return false;
+    const data = JSON.parse(raw);
+    if (data === true) return true; // ancien format : vérifié, pas d'expiration
+    if (data && typeof data === "object") {
+      const expiresAt = (data as { expiresAt?: number }).expiresAt;
+      if (typeof expiresAt === "number") return expiresAt > Date.now();
+    }
+    return false;
+  } catch {
+    return false;
+  }
 }
 
 export function useAgeVerified() {
-  const [verified, setVerified] = useState<boolean>(() =>
-    read<boolean>(KEYS.age, false)
-  );
+  const [verified, setVerified] = useState<boolean>(() => getAgeVerified());
   const verify = useCallback(() => {
-    write(KEYS.age, true);
+    try {
+      write(KEYS.age, { expiresAt: Date.now() + AGE_TTL_MS });
+    } catch {
+      // persistance impossible : on valide quand même pour la session en cours
+    }
     setVerified(true);
   }, []);
   return { verified, verify };
