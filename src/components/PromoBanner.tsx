@@ -12,19 +12,23 @@ const OFFERS = [
   {
     name: "A$100 minimum",
     deal: "— courier delivery usually 30 min–2 hrs",
-    to: "/products/e-cigarettes",
+    to: "/products/$category",
+    params: { category: "e-cigarettes" },
+    search: { sub: "disposables" },
     cta: "Shop Vapes",
   },
   {
     name: "Crypto payment",
     deal: "— get 15% off at checkout",
-    to: "/products/e-liquids",
+    to: "/products/$category",
+    params: { category: "e-liquids" },
     cta: "Shop E-Liquids",
   },
   {
     name: "100% authentic",
     deal: "— genuine products from top brands",
-    to: "/products/pods-cartridges",
+    to: "/products/$category",
+    params: { category: "pods-cartridges" },
     cta: "Shop Pods",
   },
 ] as const;
@@ -52,6 +56,8 @@ export function PromoBanner() {
               <span className="text-[#FFC72C] font-medium">{o.deal}</span>{" "}
               <Link
                 to={o.to}
+                params={o.params}
+                search={o.search ?? {}}
                 className="inline-block mt-1 ml-1 bg-[#FFC72C] text-[#0B0B0F] font-title font-medium px-3 py-1.5 text-[12px] uppercase tracking-[0.08em] hover:opacity-85 transition-opacity"
               >
                 {o.cta}

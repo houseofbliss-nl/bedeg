@@ -68,6 +68,7 @@ function TileScroller({ items, ariaLabel }: { items: NavItem[]; ariaLabel: strin
   const scrollerRef = useRef<HTMLDivElement>(null);
   const [canPrev, setCanPrev] = useState(false);
   const [canNext, setCanNext] = useState(false);
+  const [paused, setPaused] = useState(false);
 
   const updateArrows = () => {
     const el = scrollerRef.current;
@@ -80,6 +81,24 @@ function TileScroller({ items, ariaLabel }: { items: NavItem[]; ariaLabel: strin
     updateArrows();
   }, [items.length]);
 
+  // Auto-défilement façon auvaper (Splide : autoplay="true" autoplay-speed="5")
+  // — le carrousel avance seul toutes les 5 s, en boucle (fin → retour au début),
+  // et marque une pause dès que la souris est dessus pour laisser naviguer.
+  useEffect(() => {
+    if (paused) return;
+    const id = setInterval(() => {
+      const el = scrollerRef.current;
+      if (!el || el.scrollWidth <= el.clientWidth) return;
+      const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 8;
+      if (atEnd) {
+        el.scrollTo({ left: 0, behavior: "smooth" });
+      } else {
+        el.scrollBy({ left: el.clientWidth * 0.8, behavior: "smooth" });
+      }
+    }, 5000);
+    return () => clearInterval(id);
+  }, [paused]);
+
   const scrollBy = (mult: number) => {
     const el = scrollerRef.current;
     if (!el) return;
@@ -87,7 +106,12 @@ function TileScroller({ items, ariaLabel }: { items: NavItem[]; ariaLabel: strin
   };
 
   return (
-    <>
+    <div
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onTouchStart={() => setPaused(true)}
+      onTouchEnd={() => setPaused(false)}
+    >
       <div className="flex items-center justify-between px-4 md:px-6">
         <div className="flex items-center gap-3">
           <h2 className="vl-carousel-head-title text-[#F4F4F5] uppercase">
@@ -125,7 +149,7 @@ function TileScroller({ items, ariaLabel }: { items: NavItem[]; ariaLabel: strin
           <Tile key={item.label} item={item} />
         ))}
       </div>
-    </>
+    </div>
   );
 }
 
