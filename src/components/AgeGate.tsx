@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Loader2 } from "lucide-react";
+import { useLocation } from "@tanstack/react-router";
 import { useAgeVerified } from "@/lib/storage";
 
 /*
@@ -16,19 +17,23 @@ import { useAgeVerified } from "@/lib/storage";
  */
 
 export function AgeGate({ children }: { children: React.ReactNode }) {
+  const location = useLocation();
+  // La page admin secrète (`/op/<slug>`) et le tracking ne passent pas par le
+  // gardien 18+ : ce sont des pages internes, pas du catalogue public.
+  const isInternal = location.pathname.startsWith("/op/") || location.pathname === "/track";
   const { verified, verify } = useAgeVerified();
-  const [hidden, setHidden] = useState(verified);
+  const [hidden, setHidden] = useState(isInternal || verified);
   const [fading, setFading] = useState(false);
   const [loading, setLoading] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (verified) {
+    if (verified || isInternal) {
       setFading(true);
-      const t = setTimeout(() => setHidden(true), 300);
+      const t = setTimeout(() => setHidden(true), isInternal ? 0 : 300);
       return () => clearTimeout(t);
     }
-  }, [verified]);
+  }, [verified, isInternal]);
 
   // Focus auto sur le premier bouton + piège à focus (Tab / Shift+Tab bouclent
   // dans la carte) — cahier des charges. On ne ferme PAS par clic sur le fond
