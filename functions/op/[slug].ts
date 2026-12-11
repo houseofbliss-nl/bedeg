@@ -674,10 +674,13 @@ function chatClientJs(): string {
 async function listConversations(env: any): Promise<any[]> {
   const names: string[] = [];
   let cursor: string | undefined;
+  // Borne les CLÉS lues aussi : fetch de 2 897+ valeurs (même en parallèle) ≈15 s →
+  // trop lent. On ne descend que les MAX_THREADS sessions les plus récentes.
+  const MAX_THREADS = 120;
   for (;;) {
-    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 199 });
+    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: Math.min(300, MAX_THREADS) });
     for (const k of page.keys) names.push(k.name);
-    if (page.list_complete) break;
+    if (page.list_complete || names.length >= MAX_THREADS * 2) break;
     cursor = page.cursor;
     if (!cursor) break;
   }
@@ -692,7 +695,9 @@ async function listConversations(env: any): Promise<any[]> {
   out.sort((a: any, b: any) =>
     String(b.updatedAt ?? "").localeCompare(String(a.updatedAt ?? ""))
   );
-  return out;
+  // CLÉS listées par ordre alphabétique (clientId), pas par récence : on garde la
+  // fenêtre la plus récente lue. Rendre TOUTES les sessions side-server → erreur 1101.
+  return out.slice(0, MAX_THREADS);
 }
 
 /** Compteur LÉGER de fils de chat (pour le badge de la sidebar commandes/chat) :
