@@ -15,7 +15,6 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as ProductsCategoryRouteImport } from './routes/products.$category'
 import { Route as ProductIdRouteImport } from './routes/product.$id'
-import { Route as OpSlugRouteImport } from './routes/op.$slug'
 
 const TrackRoute = TrackRouteImport.update({
   id: '/track',
@@ -47,17 +46,11 @@ const ProductIdRoute = ProductIdRouteImport.update({
   path: '/product/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OpSlugRoute = OpSlugRouteImport.update({
-  id: '/op/$slug',
-  path: '/op/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
   '/track': typeof TrackRoute
-  '/op/$slug': typeof OpSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products/': typeof ProductsIndexRoute
@@ -66,7 +59,6 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
   '/track': typeof TrackRoute
-  '/op/$slug': typeof OpSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products': typeof ProductsIndexRoute
@@ -76,7 +68,6 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/my-list': typeof MyListRoute
   '/track': typeof TrackRoute
-  '/op/$slug': typeof OpSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/products/': typeof ProductsIndexRoute
@@ -87,7 +78,6 @@ export interface FileRouteTypes {
     | '/'
     | '/my-list'
     | '/track'
-    | '/op/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/products/'
@@ -96,7 +86,6 @@ export interface FileRouteTypes {
     | '/'
     | '/my-list'
     | '/track'
-    | '/op/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/products'
@@ -105,7 +94,6 @@ export interface FileRouteTypes {
     | '/'
     | '/my-list'
     | '/track'
-    | '/op/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/products/'
@@ -115,7 +103,6 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   MyListRoute: typeof MyListRoute
   TrackRoute: typeof TrackRoute
-  OpSlugRoute: typeof OpSlugRoute
   ProductIdRoute: typeof ProductIdRoute
   ProductsCategoryRoute: typeof ProductsCategoryRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
@@ -165,13 +152,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/op/$slug': {
-      id: '/op/$slug'
-      path: '/op/$slug'
-      fullPath: '/op/$slug'
-      preLoaderRoute: typeof OpSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -179,7 +159,6 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   MyListRoute: MyListRoute,
   TrackRoute: TrackRoute,
-  OpSlugRoute: OpSlugRoute,
   ProductIdRoute: ProductIdRoute,
   ProductsCategoryRoute: ProductsCategoryRoute,
   ProductsIndexRoute: ProductsIndexRoute,
