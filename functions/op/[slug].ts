@@ -672,22 +672,44 @@ function chatClientJs(): string {
 // trié de la plus récente à la plus ancienne. Durable Objects ne s'énumèrent
 // pas globalement → c'est ce KV qui fait office de registre.
 async function listConversations(env: any): Promise<any[]> {
-  const out: any[] = [];
+  const names: string[] = [];
   let cursor: string | undefined;
   for (;;) {
-    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 1000 });
-    for (const k of page.keys) {
-      const raw = await env.VAPORLANE_ORDERS.get(k.name, "json");
-      if (raw) out.push(raw);
-    }
+    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 199 });
+    for (const k of page.keys) names.push(k.name);
     if (page.list_complete) break;
     cursor = page.cursor;
     if (!cursor) break;
+  }
+  // GET tous les fils en fenêtre parallèle bornée (~20 en vol) — indispensable :
+  // avec des milliers de sessions le `get` séquentiel fait dépasser le timeout CF.
+  const out: any[] = [];
+  for (let i = 0; i < names.length; i += 20) {
+    const chunk = names.slice(i, i + 20);
+    const rows = await Promise.all(chunk.map((n) => env.VAPORLANE_ORDERS.get(n, "json")));
+    for (const raw of rows) if (raw) out.push(raw);
   }
   out.sort((a: any, b: any) =>
     String(b.updatedAt ?? "").localeCompare(String(a.updatedAt ?? ""))
   );
   return out;
+}
+
+/** Compteur LÉGER de fils de chat (pour le badge de la sidebar commandes/chat) :
+ *  liste juste les clés chat-index: sans fetch chaque valeur — le nombre de
+ *  sessions peut être de l'ordre de plusieurs milliers sur Vapor Lane, le N+1
+ *  mettait le chargement de l'admin hors timeout. */
+async function countConversations(env: any): Promise<number> {
+  let n = 0;
+  let cursor: string | undefined;
+  for (;;) {
+    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 1000 });
+    n += page.keys.length;
+    if (page.list_complete) break;
+    cursor = page.cursor;
+    if (!cursor) break;
+  }
+  return n;
 }
 
 // Vue « all conversations » : un thread par ligne (identité + dernière activité),
@@ -927,8 +949,10 @@ export async function onRequestGet(context: any): Promise<Response> {
   if (!authed) return new Response(loginPage(), { headers: { "content-type": "text/html; charset=utf-8" } });
 
   const csrf = cookie ? await csrfToken(env.COOKIE_SECRET, cookie) : "";
+  // Comptage LÉGER (clés seules) — ne pas fetch chaque fil ici : des milliers de
+  // sessions rendraient le chargement hors timeout (fix quota/volume Vapor Lane).
+  const convsCount = await countConversations(env);
   const url0 = new URL(context.request.url);
-  const convsCount = (await listConversations(env)).length;
   if (String(url0.searchParams.get("view") ?? "") === "chat") {
     // Vue « chat » : TOUS les fils, y compris visiteurs sans commande, répondables.
     const convs = await listConversations(env);
