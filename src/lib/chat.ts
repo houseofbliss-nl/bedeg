@@ -105,3 +105,17 @@ export function markOrderAttached(orderId: string): void {
     /* ignoré */
   }
 }
+
+// Événement global « ouvrir le chat » (28/11, port vapespot) : tout bouton
+// « Chat » du site (Header/Hero/Sidebar/barre du bas) le dispatch ; le widget
+// s'y abonne pour ouvrir le panneau directement, sans ancrer de commande.
+export const CHAT_OPEN_EVENT = "vape:chat-open";
+
+export function openChat(): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.dispatchEvent(new CustomEvent(CHAT_OPEN_EVENT));
+  } catch {
+    /* ignoré */
+  }
+}
