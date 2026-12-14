@@ -396,6 +396,63 @@
   animation: vl-ticker-move 32s linear infinite;
 }
 
+/* ── Double couche SEO (cahier des charges T0) ──
+ * Le `<section class="seo-block">` injecté par le prerender contient le contenu
+ * statique lu par Google (HTML non-JS). Dès que le JS s'active, `.js` est posé
+ * sur <html> et le bloc disparaît : l'humain ne voit que la SPA React.
+ */
+html.js .seo-block {
+  display: none;
+}
+
+/* Sans JS (crawlers, no-JS) : on rend le bloc lisible, sur fond sombre cohérent. */
+.seo-block {
+  padding: 2rem 1.5rem;
+  background: #0b0b0f;
+  color: #f4f4f5;
+  font-family: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.seo-block h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #ffc72c;
+}
+.seo-block h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin-top: 1.75rem;
+  color: #f4f4f5;
+}
+.seo-block p {
+  margin: 0.6rem 0;
+  font-size: 0.95rem;
+}
+.seo-block a {
+  color: #ffc72c;
+  text-decoration: underline;
+}
+.seo-block ul {
+  margin: 0.5rem 0 0 1.25rem;
+  padding: 0;
+}
+.seo-block li {
+  margin: 0.35rem 0;
+  font-size: 0.95rem;
+}
+.seo-block img {
+  max-width: 420px;
+  height: auto;
+  border-radius: 8px;
+}
+.seo-block strong {
+  color: #ffc72c;
+}
+
 .vl-ticker-wrap:hover .vl-ticker-track {
   animation-play-state: paused;
 }
