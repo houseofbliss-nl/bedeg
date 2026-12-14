@@ -235,6 +235,114 @@ for (const file of leafFiles) {
 // on utilise l'entrée search). On complète depuis search pour les champs manquants.
 const searchById = new Map(search.map((s) => [s.id, s]));
 
+// ── Index pour le maillage interne (T1) ─────────────────────────────────────
+// produitsParMarque / produitsParCategorie : pour le bloc « You may also like ».
+const byBrand = new Map();
+const byCategory = new Map();
+for (const p of productsById.values()) {
+  const brand = (p.brand || "").trim();
+  if (brand) {
+    if (!byBrand.has(brand)) byBrand.set(brand, []);
+    byBrand.get(brand).push(p);
+  }
+  const cat = catOf(p);
+  if (cat) {
+    if (!byCategory.has(cat)) byCategory.set(cat, []);
+    byCategory.get(cat).push(p);
+  }
+}
+
+// Rotation déterministe par slug (leçon VapeSpot) : chaque page liste une
+// sélection différente mais stable d'un build à l'autre.
+function hashStr(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+// Catégorie (path[0]) d'un produit : vient de search.json, PAS de la leaf
+// (la leaf a `path` undefined). searchById a été construit depuis search.
+function catOf(p) {
+  if (Array.isArray(p.path) && p.path[0]) return p.path[0];
+  const s = searchById.get(p.id);
+  return s && Array.isArray(s.path) && s.path[0] ? s.path[0] : null;
+}
+
+// Sélectionne jusqu'à `max` produits « You may also like » : même marque d'abord
+// (max 2), puis même catégorie. 1 produit/marque d'abord (leçon ef4e4be : sur la
+// fiche produit, le filtre appareil est sans objet — on reste sur le catalogue réel).
+function alsoLike(p, max = 3) {
+  const id = p.id;
+  const brand = (p.brand || "").trim();
+  const cat = catOf(p);
+  const picked = [];
+  const used = new Set([id]);
+
+  const pool = [];
+  if (brand && byBrand.has(brand)) pool.push(...byBrand.get(brand).filter((x) => x.id !== id));
+  if (cat && byCategory.has(cat)) pool.push(...byCategory.get(cat).filter((x) => x.id !== id));
+
+  // rotation : on démarre la lecture à un offset déterministe basé sur le slug
+  const offset = hashStr(id) % Math.max(1, pool.length);
+  for (let i = 0; i < pool.length && picked.length < max; i++) {
+    const cand = pool[(offset + i) % pool.length];
+    if (used.has(cand.id)) continue;
+    if (picked.some((x) => x.brand === cand.brand && x.series === cand.series)) continue; // évite doublon série
+    used.add(cand.id);
+    picked.push(cand);
+  }
+  return picked;
+}
+
+// Alias de clés specs (le catalog utilise des noms de clés variables selon la
+// catégorie : puff_count / puffs / puff, e-liquid_capacity / e-liquid_capacity_ml / capacity…).
+// Groupe de spécs : [aliases, libellé court]. Le libellé rend la meta desc lisible
+// et SEO (« 300 puffs », « 2.8 mL », « 5% nic », « 550mAh ») au lieu de valeurs nues.
+const DESC_SPEC_PRIORITY = [
+  { aliases: ["puff_count", "puffs", "puff"], label: "puffs" },
+  { aliases: ["e-liquid_capacity", "e-liquid_capacity_ml", "volume", "capacity"], label: "mL" },
+  { aliases: ["nicotine_strength", "nicotine"], label: "nic" },
+  { aliases: ["battery_capacity", "battery_capacity_mah", "battery"], label: "mAh" },
+];
+const DESC_SUFFIX = "Fast courier delivery across Australia.";
+function specValue(specs, aliases) {
+  for (const a of aliases) {
+    const v = specs[a];
+    if (v != null && String(v) !== "") return String(v);
+  }
+  return null;
+}
+function productDesc(p) {
+  const name = p.name || "";
+  const brand = p.brand ? `${p.brand} ` : "";
+  const price = fmtPrice(p.price_aud);
+  let s = `${brand}${name}`;
+  if (price && s.length + 4 + price.length <= 96) s += ` — ${price}`;
+  const specs = p.specs || {};
+  for (const g of DESC_SPEC_PRIORITY) {
+    const v = specValue(specs, g.aliases);
+    if (v == null) continue;
+    // skip si la valeur porte déjà le label (ex « 800mAh » + label « mAh » → doublon)
+    const hasLabel = g.label && v.toLowerCase().includes(g.label.toLowerCase());
+    const piece = ` ${v}${hasLabel ? "" : " " + g.label}`;
+    if (s.length + piece.length + DESC_SUFFIX.length + 2 <= 158) s += piece;
+  }
+  return (s + ". " + DESC_SUFFIX).slice(0, 158);
+}
+
+// Titre produit ≤58, anti-doublon marque.
+function productTitle(p) {
+  const name = p.name || "";
+  // si le nom contient déjà la marque, on n'ajoute pas « — Vapor Lane » complet ;
+  // on garde « — Vapor Lane » comme suffixe de marque (personnalisation Vapor Lane).
+  const maxName = 58 - 13; // 13 = " — Vapor Lane"
+  const core = name.length > maxName ? name.slice(0, maxName - 1).trimEnd() + "…" : name;
+  return `${core} — Vapor Lane`;
+}
+
 // ── Génération : home ───────────────────────────────────────────────────────
 const homeSeoBlock = `
   <section class="seo-block">
@@ -287,10 +395,23 @@ for (const s of search) {
   const catLabel = pathCat ? labelBySlug.get(pathCat) : null;
 
   const price = fmtPrice(p.price_aud);
-  const descBase = `${p.brand ? p.brand + " " : ""}${name}`.slice(0, 118);
-  const desc =
-    (price ? `${descBase} — ${price}. ` : `${descBase}. `) +
-    "Fast courier delivery across Australia.";
+  const desc = productDesc(p);
+  const title = productTitle(p);
+
+  // Maillage « You may also like » (T1) — liens texte statiques dans le seo-block
+  const related = alsoLike(p, 3);
+  const relatedHtml = related.length
+    ? `
+    <h2>You may also like</h2>
+    <ul>
+      ${related
+        .map(
+          (r) =>
+            `<li><a href="${SITE}/product/${encodeURIComponent(r.id)}/">${esc(r.name)}</a></li>`,
+        )
+        .join("\n      ")}
+    </ul>`
+    : "";
 
   const seoBlock = `
   <section class="seo-block">
@@ -299,6 +420,7 @@ for (const s of search) {
     ${price ? `<p><strong>Price:</strong> ${esc(price)}</p>` : ""}
     ${p.image?.card || p.image?.thumb ? `<p><img src="${esc(p.image?.card || p.image?.thumb)}" alt="${esc(name)}" width="420" height="420" /></p>` : ""}
     <p>Buy ${esc(name)} from Vapor Lane. ${catLabel ? esc(catLabel) + " — " : ""}Fast courier delivery across Australia.</p>
+    ${relatedHtml}
     <p><a href="${SITE}/">Vapor Lane</a></p>
   </section>
 `;
@@ -306,7 +428,7 @@ for (const s of search) {
   writePage(
     `product/${encodeURIComponent(id)}/index.html`,
     buildPage({
-      title: `${name.slice(0, 52)} — Vapor Lane`,
+      title,
       desc,
       canonical: `${SITE}/product/${encodeURIComponent(id)}/`,
       hreflangPath: `/product/${encodeURIComponent(id)}/`,
