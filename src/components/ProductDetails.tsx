@@ -271,6 +271,9 @@ export function ProductDetails({ product }: { product: Product }) {
               src={productDetail(activeProduct)}
               alt={activeProduct.name}
               onError={onImageError}
+              fetchPriority="high"
+              width={900}
+              height={900}
               className="h-full w-full object-contain"
             />
           </div>

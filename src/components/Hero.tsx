@@ -94,6 +94,9 @@ export function Hero() {
               src={slide.img}
               alt=""
               loading={i === 0 ? "eager" : "lazy"}
+              {...(i === 0 ? { fetchPriority: "high" } : {})}
+              width={1080}
+              height={1350}
               className="absolute inset-0 w-full h-full object-cover object-center"
             />
           </picture>

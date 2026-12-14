@@ -1,0 +1,101 @@
+========================================================================
+SOUMISSION GOOGLE SEARCH CONSOLE — VAPOR LANE (puffstorea420.shop)
+Plan T9 : 50 URL à demander en indexation, réparties sur 5 jours (~10/jour)
+Généré le 2026-12-14 — ordre de priorité du cahier T9 :
+catégories → marques → guides → institutionnelles → villes → produits.
+TOUTES les URL sont en slash final (forme canonique servie en prod).
+========================================================================
+
+COMMENT SOUMETTRE (Google Search Console) :
+  1. Inspecter l'URL de CHAQUE ligne (le champ en haut de GSC, ou via
+     "Inspecter une URL" dans la barre de recherche).
+  2. STRICTEMENT ce critère : uniquement si le statut n'est PAS déjà
+     "Indexée" / "Submitted and indexed" → cliquer "DEMANDER L'INDEXATION".
+     (Règle T9 : ne JAMAIS re-demander une URL déjà indexée — ça n'accélère
+     rien et pollue le quota. "Inspecter" = contrôle d'état seul.)
+  3. Un jour = une dizaine de demandes max (quota GSC ~ livré par lot).
+  4. Après la 1ère journée : resoumettre le sitemap UNE SEULE FOIS
+     (Sitemaps > [votre sitemap] > "Resoumettre") pour annoncer les
+     changements en masse au crawler.
+  5. Revenir vérifier J+3 dans GSC (Impressions/Positions par URL).
+
+TERRAIN DÉJÀ COUVERT (ne pas re-demander si déjà indexé) :
+  - https://puffstorea420.shop/  (la home, déjà indexée depuis le socle)
+
+========================================================================
+JOUR 1 — fondations + catégories (priorité maximale)
+========================================================================
+https://puffstorea420.shop/
+https://puffstorea420.shop/products/accessories/
+https://puffstorea420.shop/products/cannabinoids/
+https://puffstorea420.shop/products/e-cigarettes/
+https://puffstorea420.shop/products/e-liquids/
+https://puffstorea420.shop/products/edibles/
+https://puffstorea420.shop/products/nicotine/
+https://puffstorea420.shop/products/pods-cartridges/
+https://puffstorea420.shop/products/psychedelics/
+https://puffstorea420.shop/products/tabac/
+
+========================================================================
+JOUR 2 — catégorie restante + hub marques + 8 marques
+========================================================================
+https://puffstorea420.shop/products/vaporizers/
+https://puffstorea420.shop/brands/
+https://puffstorea420.shop/brands/alibarbar/
+https://puffstorea420.shop/brands/aspire/
+https://puffstorea420.shop/brands/elfbar/
+https://puffstorea420.shop/brands/geekbar/
+https://puffstorea420.shop/brands/iget/
+https://puffstorea420.shop/brands/lostmary/
+https://puffstorea420.shop/brands/uwell/
+https://puffstorea420.shop/brands/vaporesso/
+
+========================================================================
+JOUR 3 — marque restante + guides E-E-A-T + institutionnelles
+========================================================================
+https://puffstorea420.shop/brands/voopoo/
+https://puffstorea420.shop/guides/
+https://puffstorea420.shop/guides/best-disposable-vape-flavours-for-2026/
+https://puffstorea420.shop/guides/how-many-puffs-is-a-disposable-vape/
+https://puffstorea420.shop/guides/how-to-charge-a-disposable-vape/
+https://puffstorea420.shop/guides/how-to-spot-a-fake-vape-in-australia/
+https://puffstorea420.shop/about/
+https://puffstorea420.shop/contact/
+https://puffstorea420.shop/delivery/
+https://puffstorea420.shop/returns/
+
+========================================================================
+JOUR 4 — page avis + 9 pages villes locales
+========================================================================
+https://puffstorea420.shop/reviews/
+https://puffstorea420.shop/vape-shop/adelaide/
+https://puffstorea420.shop/vape-shop/brisbane/
+https://puffstorea420.shop/vape-shop/canberra/
+https://puffstorea420.shop/vape-shop/darwin/
+https://puffstorea420.shop/vape-shop/gold-coast/
+https://puffstorea420.shop/vape-shop/hobart/
+https://puffstorea420.shop/vape-shop/melbourne/
+https://puffstorea420.shop/vape-shop/perth/
+https://puffstorea420.shop/vape-shop/sydney/
+
+========================================================================
+JOUR 5 — 10 produits populaires (chauds du catalogue, puffs/e-liquids)
+========================================================================
+https://puffstorea420.shop/product/geek-bar-pulse-x-platinum-disposable-vape-20ml-8126/
+https://puffstorea420.shop/product/iget-moon-k5000-watermelon-ice-13113/
+https://puffstorea420.shop/product/alibarbar-ingot-pineapple-coconut-2136/
+https://puffstorea420.shop/product/waka-blackcurrant-berries-sopro-10000-2150/
+https://puffstorea420.shop/product/waka-smash-6000-puffs-disposable-vape-fresh-mint-4288/
+https://puffstorea420.shop/product/relx-sparta-peach-strawberry-2261/
+https://puffstorea420.shop/product/gunnpod-evo-frost-cola-fizz-2303/
+https://puffstorea420.shop/product/gunnpod-president-2000-puffs-12691/
+https://puffstorea420.shop/product/veipus-blueberry-lemonade-2344/
+https://puffstorea420.shop/product/vigor-storm-golden-tobacco-prime-2422/
+
+========================================================================
+SUITE (après ces 50, selon la demande prouvée dans GSC à J+3) :
+  - autres produits trending (waka, hqd, etc.) : découper les ~2375
+    restants par vagues de 10/jour en ne prenant QUE les URL non indexées.
+  - 8 villes régionales (Townsville, Cairns, etc.) NE PAS soumettre :
+    pas de page dédiée tant que GSC ne montre pas de demande "vape <ville>".
+========================================================================
