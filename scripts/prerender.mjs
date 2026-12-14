@@ -793,6 +793,101 @@ for (const c of cityPages.cities ?? []) {
   nCity++;
 }
 
+// ── Génération : institutionnelles (T5) ─────────────────────────────────────
+// About / Delivery / Returns / Contact depuis public/data/institutional.json.
+// JSON-LD par type : AboutPage / ContactPage+ContactPoint / FAQPage.
+let nInst = 0;
+{
+  const inst = existsSync(join(PUBLIC_DATA, "institutional.json"))
+    ? JSON.parse(readFileSync(join(PUBLIC_DATA, "institutional.json"), "utf8"))
+    : { pages: [] };
+  for (const page of inst.pages ?? []) {
+    const slug = page.slug;
+    const url = `${SITE}/${encodeURIComponent(slug)}/`;
+
+    const sectionsHtml = (page.sections ?? [])
+      .map(
+        (s) => `
+    <h2>${esc(s.heading)}</h2>
+    <p>${esc(s.body)}</p>`,
+      )
+      .join("");
+    const faqHtml = page.faq?.length
+      ? `
+    <h2>Frequently asked questions</h2>
+    <ul>
+      ${page.faq
+        .map((f) => `<li><strong>${esc(f.q)}</strong><br />${esc(f.a)}</li>`)
+        .join("\n      ")}
+    </ul>`
+      : "";
+    const contactHtml = page.contact
+      ? `
+    <p><strong>Telegram:</strong> <a href="${esc(page.contact.telegram)}">${esc(page.contact.telegramHandle)}</a></p>`
+      : "";
+
+    const seoBlock = `
+  <section class="seo-block">
+    <h1>${esc(page.h1)}</h1>
+    <p>${esc(page.intro)}</p>
+    ${contactHtml}
+    ${sectionsHtml}
+    ${faqHtml}
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+
+    // JSON-LD par type de page
+    const ld = [];
+    if (slug === "contact") {
+      const contactPoint = {
+        "@type": "ContactPoint",
+        contactType: "customer support",
+        url: page.contact?.telegram,
+        availableLanguage: ["en-AU"],
+        areaServed: "AU",
+      };
+      ld.push({
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        name: "Contact Vapor Lane",
+        url,
+        mainEntity: { "@type": "Organization", name: "Vapor Lane", contactPoint },
+      });
+    } else if (slug === "about") {
+      ld.push({
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        name: "About Vapor Lane",
+        url,
+        description: page.intro,
+        mainEntity: {
+          "@type": "Organization",
+          name: "Vapor Lane",
+          description: page.intro,
+          areaServed: "AU",
+          availableLanguage: ["en-AU"],
+        },
+      });
+    }
+    ld.push(breadcrumbLd(["Home", page.label]));
+    if (page.faq?.length) ld.push(faqLd(page.faq));
+
+    writePage(
+      `${slug}/index.html`,
+      buildPage({
+        title: `${page.label} | Vapor Lane`,
+        desc: (page.intro || "").slice(0, 158),
+        canonical: url,
+        hreflangPath: `/${slug}/`,
+        jsonld: ld,
+        seoBlock,
+      }),
+    );
+    nInst++;
+  }
+}
+
 // ── Génération : produits ───────────────────────────────────────────────────
 let nProd = 0;
 for (const s of search) {
@@ -850,4 +945,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nInst} institutionnelles + ${nProd} produits (CRLF)`);

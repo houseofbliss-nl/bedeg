@@ -149,6 +149,30 @@ export interface CityPagesData {
   cities: CityData[];
 }
 
+export interface InstSection {
+  heading: string;
+  body: string;
+}
+
+export interface InstContact {
+  telegram: string;
+  telegramHandle: string;
+}
+
+export interface InstPage {
+  slug: string;
+  label: string;
+  h1: string;
+  intro: string;
+  sections?: InstSection[];
+  faq?: CityFaq[];
+  contact?: InstContact;
+}
+
+export interface InstitutionalData {
+  pages: InstPage[];
+}
+
 export interface ListItem {
   productId: string;
   quantity: number;

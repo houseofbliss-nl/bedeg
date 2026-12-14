@@ -146,20 +146,18 @@ export function Footer() {
         >
           <nav className="flex items-center gap-2 text-[12px] text-[#9CA3AF]">
             {[
-              "Terms and Conditions",
-              "Privacy Policy",
-              "Shipping Policy",
-              "Return Policy",
-            ].map((label) => (
-              <a
-                key={label}
-                href={tgLink(`Hi! I'd like to read the ${label} for Vapor Lane.`)}
-                target="_blank"
-                rel="noopener noreferrer"
+              { label: "About Us", to: "/about" },
+              { label: "Delivery", to: "/delivery" },
+              { label: "Returns", to: "/returns" },
+              { label: "Contact", to: "/contact" },
+            ].map((l) => (
+              <Link
+                key={l.label}
+                to={l.to}
                 className="hover:text-[#FFC72C] transition-colors"
               >
-                {label}
-              </a>
+                {l.label}
+              </Link>
             ))}
           </nav>
           <p className="text-[12px] text-[#71717A]">

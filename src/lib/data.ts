@@ -19,6 +19,7 @@ const leafPromises = new Map<string, Promise<LeafFile | null>>();
 let searchPromise: Promise<SearchEntry[]> | null = null;
 let brandProductsPromise: Promise<BrandProductsData> | null = null;
 let cityPagesPromise: Promise<CityPagesData> | null = null;
+let institutionalPromise: Promise<InstitutionalData> | null = null;
 
 async function safeFetchJson<T>(url: string, fallback: T): Promise<T> {
   try {
@@ -73,6 +74,15 @@ export async function loadSearchIndex(): Promise<SearchEntry[]> {
     searchPromise = safeFetchJson<SearchEntry[]>(`${BASE}/search.json`, []);
   }
   return searchPromise;
+}
+
+export async function loadInstitutional(): Promise<InstitutionalData> {
+  if (!institutionalPromise) {
+    institutionalPromise = safeFetchJson<InstitutionalData>(`${BASE}/institutional.json`, {
+      pages: [],
+    });
+  }
+  return institutionalPromise;
 }
 
 export async function loadCityPages(): Promise<CityPagesData> {

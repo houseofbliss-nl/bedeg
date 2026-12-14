@@ -10,7 +10,11 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TrackRouteImport } from './routes/track'
+import { Route as ReturnsRouteImport } from './routes/returns'
 import { Route as MyListRouteImport } from './routes/my-list'
+import { Route as DeliveryRouteImport } from './routes/delivery'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as BrandsIndexRouteImport } from './routes/brands.index'
@@ -24,9 +28,29 @@ const TrackRoute = TrackRouteImport.update({
   path: '/track',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ReturnsRoute = ReturnsRouteImport.update({
+  id: '/returns',
+  path: '/returns',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MyListRoute = MyListRouteImport.update({
   id: '/my-list',
   path: '/my-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeliveryRoute = DeliveryRouteImport.update({
+  id: '/delivery',
+  path: '/delivery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -67,7 +91,11 @@ const BrandsSlugRoute = BrandsSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
+  '/returns': typeof ReturnsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -78,7 +106,11 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
+  '/returns': typeof ReturnsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -90,7 +122,11 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
+  '/returns': typeof ReturnsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -103,7 +139,11 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about'
+    | '/contact'
+    | '/delivery'
     | '/my-list'
+    | '/returns'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -114,7 +154,11 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
+    | '/contact'
+    | '/delivery'
     | '/my-list'
+    | '/returns'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -125,7 +169,11 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/about'
+    | '/contact'
+    | '/delivery'
     | '/my-list'
+    | '/returns'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -137,7 +185,11 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  DeliveryRoute: typeof DeliveryRoute
   MyListRoute: typeof MyListRoute
+  ReturnsRoute: typeof ReturnsRoute
   TrackRoute: typeof TrackRoute
   BrandsSlugRoute: typeof BrandsSlugRoute
   ProductIdRoute: typeof ProductIdRoute
@@ -156,11 +208,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TrackRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/returns': {
+      id: '/returns'
+      path: '/returns'
+      fullPath: '/returns'
+      preLoaderRoute: typeof ReturnsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/my-list': {
       id: '/my-list'
       path: '/my-list'
       fullPath: '/my-list'
       preLoaderRoute: typeof MyListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delivery': {
+      id: '/delivery'
+      path: '/delivery'
+      fullPath: '/delivery'
+      preLoaderRoute: typeof DeliveryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -217,7 +297,11 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  DeliveryRoute: DeliveryRoute,
   MyListRoute: MyListRoute,
+  ReturnsRoute: ReturnsRoute,
   TrackRoute: TrackRoute,
   BrandsSlugRoute: BrandsSlugRoute,
   ProductIdRoute: ProductIdRoute,

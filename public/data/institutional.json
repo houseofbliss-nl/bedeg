@@ -1,0 +1,67 @@
+{
+  "pages": [
+    {
+      "slug": "about",
+      "label": "About Us",
+      "h1": "About Vapor Lane",
+      "intro": "Vapor Lane is an Australian vape retailer curating the disposables, pods, e-liquids and devices Australian vapers trust — IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more. We keep the catalogue focused and the service honest: fast courier delivery across Australia, transparent pricing and 24/7 support by live chat and Telegram.",
+      "sections": [
+        {
+          "heading": "Our focus",
+          "body": "We stock a curated range of vape products built around what Australian vapers actually buy — popular disposables with real puff counts, reliable pod systems and quality e-liquids. Every product on Vapor Lane is chosen for dependable flavour and consistent performance."
+        },
+        {
+          "heading": "How we deliver",
+          "body": "We deliver vapes, e-liquids and accessories across Australia via fast courier, with a minimum order of A$100. In metro areas courier delivery is fast and tracked; elsewhere Australia Post handles the rest."
+        },
+        {
+          "heading": "Our promise",
+          "body": "Honest product info, real pricing and support that actually replies. Pay by card, crypto (with 15% off) or PayID. Questions answered 24/7 via live chat on the site or Telegram @Storea420."
+        }
+      ]
+    },
+    {
+      "slug": "delivery",
+      "label": "Delivery",
+      "h1": "Delivery",
+      "intro": "Vapor Lane delivers across Australia with a minimum order of A$100. Fast courier in metro areas, Australia Post for the rest — all tracked.",
+      "faq": [
+        { "q": "How fast is delivery?", "a": "Courier delivery is typically 30 minutes to 2 hours in metro areas. Regional and remote orders go via Australia Post and take a bit longer." },
+        { "q": "Is there a minimum order?", "a": "Yes — orders start at A$100." },
+        { "q": "Do you deliver across Australia?", "a": "Yes — we deliver to all states and territories, including Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, the Gold Coast, Hobart and Darwin." },
+        { "q": "What payment methods do you accept?", "a": "Card, PayID, bank transfer and crypto (15% off with crypto)." }
+      ]
+    },
+    {
+      "slug": "returns",
+      "label": "Returns",
+      "h1": "Returns & Exchanges",
+      "intro": "We want you happy with your order. Here's our returns policy — contact us within 7 days and we'll sort it out.",
+      "faq": [
+        { "q": "Can I return a product?", "a": "Unused and unopened products can be returned within 7 days of delivery. Reach out via Telegram @Storea420 and we'll guide you through it." },
+        { "q": "What if my order arrives damaged or wrong?", "a": "Report any issue within 48 hours of delivery with a photo and we'll make it right — replacement or refund." },
+        { "q": "How do I contact support about a return?", "a": "Message us on Telegram @Storea420 or use the live chat on the site. We reply 24/7." }
+      ]
+    },
+    {
+      "slug": "contact",
+      "label": "Contact",
+      "h1": "Contact Vapor Lane",
+      "intro": "Need a hand with an order or a question about a product? We're here 24/7 via live chat on the site or Telegram.",
+      "contact": {
+        "telegram": "https://t.me/Storea420",
+        "telegramHandle": "@Storea420"
+      },
+      "sections": [
+        {
+          "heading": "Live chat",
+          "body": "Use the chat widget on the site — we reply 24/7."
+        },
+        {
+          "heading": "Telegram",
+          "body": "Message us at @Storea420 for the fastest response."
+        }
+      ]
+    }
+  ]
+}

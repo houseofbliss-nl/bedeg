@@ -73,6 +73,12 @@ for (const c of cityPages.cities ?? []) {
   if (c && c.slug) add(`/vape-shop/${c.slug}`);
 }
 
+// Institutionnelles — /about /delivery /returns /contact (T5)
+const institutional = readJson(join(PUBLIC_DATA, "institutional.json"));
+for (const p of institutional.pages ?? []) {
+  if (p && p.slug) add(`/${p.slug}`);
+}
+
 // ── Rendu sitemap.xml (CRLF) ────────────────────────────────────────────────
 const today = new Date().toISOString().slice(0, 10);
 const sorted = [...urls].sort();
