@@ -78,6 +78,43 @@ export interface SearchEntry {
   thumb: string;
 }
 
+export interface BrandSeries {
+  name: string;
+  count: number;
+  puffs: number | null;
+  price: number | null;
+  rechargeable: boolean;
+  per1000: number | null;
+}
+
+export interface BrandFaq {
+  q: string;
+  a: string;
+}
+
+export interface BrandProductLink {
+  id: string;
+  name: string;
+  price_aud: number | null;
+  thumb: string | null;
+  url: string;
+}
+
+export interface BrandData {
+  slug: string;
+  label: string;
+  count: number;
+  deviceCount: number;
+  intro: string;
+  series: BrandSeries[];
+  faq: BrandFaq[];
+  products: BrandProductLink[];
+}
+
+export interface BrandProductsData {
+  brands: BrandData[];
+}
+
 export interface ListItem {
   productId: string;
   quantity: number;

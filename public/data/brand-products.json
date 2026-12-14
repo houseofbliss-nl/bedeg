@@ -1,0 +1,1888 @@
+{
+  "brands": [
+    {
+      "slug": "alibarbar",
+      "label": "Alibarbar",
+      "count": 85,
+      "deviceCount": 73,
+      "intro": "Alibarbar is a heavy-hitter in Australian disposables, led by the rechargeable Ingot 9000. Vapor Lane stocks the Ingot 9000, the long-lasting Upload 25K and the compact Pandora 7000 — big puff counts with bold, reliable flavour.",
+      "series": [
+        {
+          "name": "Ingot 9000",
+          "count": 67,
+          "puffs": 9000,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": 6.11
+        },
+        {
+          "name": "Upload 25k",
+          "count": 4,
+          "puffs": 25000,
+          "price": 59.99,
+          "rechargeable": true,
+          "per1000": 2.4
+        },
+        {
+          "name": "Pandora 7000",
+          "count": 2,
+          "puffs": 7000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 7.14
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is the Alibarbar Ingot 9000 rechargeable?",
+          "a": "Yes. The Ingot 9000 is a rechargeable disposable, and it's the most popular Alibarbar model at Vapor Lane."
+        },
+        {
+          "q": "How long does an Alibarbar last?",
+          "a": "The Ingot 9000 delivers around 9,000 puffs, the Upload 25K up to 25,000 and the Pandora 7000 around 7,000."
+        },
+        {
+          "q": "Does Vapor Lane deliver Alibarbar across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "alibarbar-25k-mint-2122",
+          "name": "25k Mint",
+          "price_aud": 59.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-25k-mint-2122.webp",
+          "url": "/product/alibarbar-25k-mint-2122/"
+        },
+        {
+          "id": "alibarbar-25k-wtf-pod-only-2132",
+          "name": "25k WTF Pod Only",
+          "price_aud": 59.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-25k-wtf-pod-only-2132.webp",
+          "url": "/product/alibarbar-25k-wtf-pod-only-2132/"
+        },
+        {
+          "id": "alibarbar-25k-pink-lemon-2133",
+          "name": "25k Pink Lemon",
+          "price_aud": 59.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-25k-pink-lemon-2133.webp",
+          "url": "/product/alibarbar-25k-pink-lemon-2133/"
+        },
+        {
+          "id": "alibarbar-25k-kiwi-pineapple-2134",
+          "name": "25k Kiwi Pineapple",
+          "price_aud": 59.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-25k-kiwi-pineapple-2134.webp",
+          "url": "/product/alibarbar-25k-kiwi-pineapple-2134/"
+        },
+        {
+          "id": "alibarbar-ingot-9000-10-pack-2135",
+          "name": "Ingot 9000 10 Pack",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-9000-10-pack-2135.webp",
+          "url": "/product/alibarbar-ingot-9000-10-pack-2135/"
+        },
+        {
+          "id": "alibarbar-ingot-pineapple-coconut-2136",
+          "name": "Ingot Pineapple Coconut",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-pineapple-coconut-2136.webp",
+          "url": "/product/alibarbar-ingot-pineapple-coconut-2136/"
+        },
+        {
+          "id": "alibarbar-ingot-hubba-bubba-grape-2137",
+          "name": "Ingot Hubba Bubba Grape",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-hubba-bubba-grape-2137.webp",
+          "url": "/product/alibarbar-ingot-hubba-bubba-grape-2137/"
+        },
+        {
+          "id": "alibarbar-ingot-quadruple-berry-ice-9000-2138",
+          "name": "Ingot Quadruple Berry Ice 9000",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-quadruple-berry-ice-9000-2138.webp",
+          "url": "/product/alibarbar-ingot-quadruple-berry-ice-9000-2138/"
+        },
+        {
+          "id": "alibarbar-ingot-berry-bomb-9000-2139",
+          "name": "Ingot Berry Bomb 9000",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-berry-bomb-9000-2139.webp",
+          "url": "/product/alibarbar-ingot-berry-bomb-9000-2139/"
+        },
+        {
+          "id": "alibarbar-ingot-grapefruit-guava-lemon-ice-2140",
+          "name": "Ingot Grapefruit Guava Lemon Ice",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-grapefruit-guava-lemon-ice-2140.webp",
+          "url": "/product/alibarbar-ingot-grapefruit-guava-lemon-ice-2140/"
+        },
+        {
+          "id": "alibarbar-ingot-mango-magic-2141",
+          "name": "Ingot Mango Magic",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-mango-magic-2141.webp",
+          "url": "/product/alibarbar-ingot-mango-magic-2141/"
+        },
+        {
+          "id": "alibarbar-ingot-grape-ice-2142",
+          "name": "Ingot Grape Ice",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-grape-ice-2142.webp",
+          "url": "/product/alibarbar-ingot-grape-ice-2142/"
+        },
+        {
+          "id": "alibarbar-ingot-tobacco-2143",
+          "name": "Ingot Tobacco",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-tobacco-2143.webp",
+          "url": "/product/alibarbar-ingot-tobacco-2143/"
+        },
+        {
+          "id": "alibarbar-ingot-cool-mint-2144",
+          "name": "Ingot Cool Mint",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-cool-mint-2144.webp",
+          "url": "/product/alibarbar-ingot-cool-mint-2144/"
+        },
+        {
+          "id": "alibarbar-ingot-chupa-chups-strawberry-9000-puffs-11748",
+          "name": "INGOT CHUPA CHUPS STRAWBERRY 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-chupa-chups-strawberry-9000-puffs-11748.webp",
+          "url": "/product/alibarbar-ingot-chupa-chups-strawberry-9000-puffs-11748/"
+        },
+        {
+          "id": "alibarbar-ingot-passion-fruit-mango-lime-9000-puffs-11784",
+          "name": "INGOT PASSION FRUIT MANGO LIME 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-passion-fruit-mango-lime-9000-puffs-11784.webp",
+          "url": "/product/alibarbar-ingot-passion-fruit-mango-lime-9000-puffs-11784/"
+        },
+        {
+          "id": "alibarbar-ingot-double-apple-9000-puffs-11785",
+          "name": "INGOT DOUBLE APPLE 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-double-apple-9000-puffs-11785.webp",
+          "url": "/product/alibarbar-ingot-double-apple-9000-puffs-11785/"
+        },
+        {
+          "id": "alibarbar-ingot-california-sunset-9000-puffs-11786",
+          "name": "INGOT CALIFORNIA SUNSET 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-california-sunset-9000-puffs-11786.webp",
+          "url": "/product/alibarbar-ingot-california-sunset-9000-puffs-11786/"
+        },
+        {
+          "id": "alibarbar-ingot-banana-breez-9000-puffs-11787",
+          "name": "INGOT BANANA BREEZ 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-banana-breez-9000-puffs-11787.webp",
+          "url": "/product/alibarbar-ingot-banana-breez-9000-puffs-11787/"
+        },
+        {
+          "id": "alibarbar-ingot-watermelon-ice-9000-puffs-11788",
+          "name": "INGOT WATERMELON ICE 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-watermelon-ice-9000-puffs-11788.webp",
+          "url": "/product/alibarbar-ingot-watermelon-ice-9000-puffs-11788/"
+        },
+        {
+          "id": "alibarbar-ingot-blackberry-ice-9000-puffs-11789",
+          "name": "INGOT BLACKBERRY ICE 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-blackberry-ice-9000-puffs-11789.webp",
+          "url": "/product/alibarbar-ingot-blackberry-ice-9000-puffs-11789/"
+        },
+        {
+          "id": "alibarbar-ingot-cool-mint-9000-puffs-11790",
+          "name": "INGOT COOL MINT 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-cool-mint-9000-puffs-11790.webp",
+          "url": "/product/alibarbar-ingot-cool-mint-9000-puffs-11790/"
+        },
+        {
+          "id": "alibarbar-ingot-kiwi-pineapple-9000-puffs-11791",
+          "name": "INGOT KIWI PINEAPPLE 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-kiwi-pineapple-9000-puffs-11791.webp",
+          "url": "/product/alibarbar-ingot-kiwi-pineapple-9000-puffs-11791/"
+        },
+        {
+          "id": "alibarbar-ingot-grapefruit-wtf-9000-puffs-11792",
+          "name": "INGOT GRAPEFRUIT (WTF) 9000 PUFFS",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/alibarbar-ingot-grapefruit-wtf-9000-puffs-11792.webp",
+          "url": "/product/alibarbar-ingot-grapefruit-wtf-9000-puffs-11792/"
+        }
+      ]
+    },
+    {
+      "slug": "aspire",
+      "label": "Aspire",
+      "count": 64,
+      "deviceCount": 29,
+      "intro": "Aspire — a trusted brand in the Vapor Lane catalogue.",
+      "series": [
+        {
+          "name": "Flexus",
+          "count": 3,
+          "puffs": null,
+          "price": 74.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Gotek",
+          "count": 3,
+          "puffs": null,
+          "price": 89.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Puxos",
+          "count": 2,
+          "puffs": null,
+          "price": 109.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Feedlink Revvo",
+          "count": 2,
+          "puffs": null,
+          "price": 109.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Rover Plus",
+          "count": 2,
+          "puffs": null,
+          "price": 109.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Dynamo",
+          "count": 2,
+          "puffs": null,
+          "price": 163.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Huracan",
+          "count": 2,
+          "puffs": null,
+          "price": 154.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Favostix",
+          "count": 2,
+          "puffs": null,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Vilter",
+          "count": 2,
+          "puffs": null,
+          "price": 99.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Zelos 3",
+          "count": 1,
+          "puffs": null,
+          "price": 154.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Nautilus GT Kit",
+          "count": 1,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Revolto",
+          "count": 1,
+          "puffs": null,
+          "price": 170.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Pixo",
+          "count": 1,
+          "puffs": null,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Veynom",
+          "count": 1,
+          "puffs": null,
+          "price": 89.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Mulus",
+          "count": 1,
+          "puffs": null,
+          "price": 89.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Cyber",
+          "count": 1,
+          "puffs": null,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Minican",
+          "count": 1,
+          "puffs": null,
+          "price": 59.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "PockeX",
+          "count": 1,
+          "puffs": null,
+          "price": 64.99,
+          "rechargeable": true,
+          "per1000": null
+        }
+      ],
+      "faq": [],
+      "products": [
+        {
+          "id": "aspire-puxos-mod-4671",
+          "name": "PUXOS MOD",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-puxos-mod-4671.webp",
+          "url": "/product/aspire-puxos-mod-4671/"
+        },
+        {
+          "id": "aspire-puxos-80100w-tc-kit-with-cleito-pro-10663",
+          "name": "Puxos 80/100W TC Kit with Cleito Pro",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-puxos-80100w-tc-kit-with-cleito-pro-10663.webp",
+          "url": "/product/aspire-puxos-80100w-tc-kit-with-cleito-pro-10663/"
+        },
+        {
+          "id": "aspire-feedlink-mod-10664",
+          "name": "FEEDLINK MOD",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-mod-10664.webp",
+          "url": "/product/aspire-feedlink-mod-10664/"
+        },
+        {
+          "id": "aspire-feedlink-revvo-squonk-kit-10665",
+          "name": "Feedlink Revvo Squonk Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-feedlink-revvo-squonk-kit-10665.webp",
+          "url": "/product/aspire-feedlink-revvo-squonk-kit-10665/"
+        },
+        {
+          "id": "aspire-rover-plus-mod-11196",
+          "name": "ROVER PLUS MOD",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-mod-11196.webp",
+          "url": "/product/aspire-rover-plus-mod-11196/"
+        },
+        {
+          "id": "aspire-rover-plus-kit-11197",
+          "name": "ROVER PLUS KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-rover-plus-kit-11197.webp",
+          "url": "/product/aspire-rover-plus-kit-11197/"
+        },
+        {
+          "id": "aspire-dynamo-mod-10660",
+          "name": "DYNAMO MOD",
+          "price_aud": 163.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-dynamo-mod-10660.webp",
+          "url": "/product/aspire-dynamo-mod-10660/"
+        },
+        {
+          "id": "aspire-dynamo-220w-starter-kit-10661",
+          "name": "Dynamo 220W Starter Kit",
+          "price_aud": 129.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-dynamo-220w-starter-kit-10661.webp",
+          "url": "/product/aspire-dynamo-220w-starter-kit-10661/"
+        },
+        {
+          "id": "aspire-zelos-3-vape-kit-bundle-10956",
+          "name": "Zelos 3 Vape Kit Bundle",
+          "price_aud": 154.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-zelos-3-vape-kit-bundle-10956.webp",
+          "url": "/product/aspire-zelos-3-vape-kit-bundle-10956/"
+        },
+        {
+          "id": "aspire-huracan-ex-kit-11009",
+          "name": "HURACAN EX KIT",
+          "price_aud": 154.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-huracan-ex-kit-11009.webp",
+          "url": "/product/aspire-huracan-ex-kit-11009/"
+        },
+        {
+          "id": "aspire-huracan-lx-kit-11010",
+          "name": "HURACAN LX KIT",
+          "price_aud": 154.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-huracan-lx-kit-11010.webp",
+          "url": "/product/aspire-huracan-lx-kit-11010/"
+        },
+        {
+          "id": "aspire-nautilus-gt-kit-11158",
+          "name": "Nautilus GT Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-nautilus-gt-kit-11158.webp",
+          "url": "/product/aspire-nautilus-gt-kit-11158/"
+        },
+        {
+          "id": "aspire-revolto-kit-11159",
+          "name": "Revolto Kit",
+          "price_aud": 170.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-revolto-kit-11159.webp",
+          "url": "/product/aspire-revolto-kit-11159/"
+        },
+        {
+          "id": "aspire-pixo-neo-pod-compact-1300mah-avec-airflow-réglable-2026",
+          "name": "Pixo Neo – Pod Compact 1300mAh avec Airflow Réglable",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-pixo-neo-pod-compact-1300mah-avec-airflow-réglable-2026.webp",
+          "url": "/product/aspire-pixo-neo-pod-compact-1300mah-avec-airflow-r%C3%A9glable-2026/"
+        },
+        {
+          "id": "aspire-favostix-pod-kit-10505",
+          "name": "Favostix Pod Kit",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-favostix-pod-kit-10505.webp",
+          "url": "/product/aspire-favostix-pod-kit-10505/"
+        },
+        {
+          "id": "aspire-favostix-2-kit-10668",
+          "name": "Favostix 2 Kit",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-favostix-2-kit-10668.webp",
+          "url": "/product/aspire-favostix-2-kit-10668/"
+        },
+        {
+          "id": "aspire-veynom-air-pod-vape-kit-10657",
+          "name": "Veynom Air Pod Vape Kit",
+          "price_aud": 89.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-veynom-air-pod-vape-kit-10657.webp",
+          "url": "/product/aspire-veynom-air-pod-vape-kit-10657/"
+        },
+        {
+          "id": "aspire-flexus-aio-kit-10667",
+          "name": "FLEXUS AIO KIT",
+          "price_aud": 74.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-flexus-aio-kit-10667.webp",
+          "url": "/product/aspire-flexus-aio-kit-10667/"
+        },
+        {
+          "id": "aspire-flexus-blok-11292",
+          "name": "FLEXUS BLOK",
+          "price_aud": 74.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-flexus-blok-11292.webp",
+          "url": "/product/aspire-flexus-blok-11292/"
+        },
+        {
+          "id": "aspire-flexus-pro-kit-11293",
+          "name": "FLEXUS PRO KIT",
+          "price_aud": 74.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-flexus-pro-kit-11293.webp",
+          "url": "/product/aspire-flexus-pro-kit-11293/"
+        },
+        {
+          "id": "aspire-mulus-kit-10670",
+          "name": "Mulus Kit",
+          "price_aud": 89.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-mulus-kit-10670.webp",
+          "url": "/product/aspire-mulus-kit-10670/"
+        },
+        {
+          "id": "aspire-gotek-nano-kit-10671",
+          "name": "GOTEK NANO KIT",
+          "price_aud": 89.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-gotek-nano-kit-10671.webp",
+          "url": "/product/aspire-gotek-nano-kit-10671/"
+        },
+        {
+          "id": "aspire-gotek-pro-pod-vape-kit-10811",
+          "name": "Gotek Pro Pod Vape Kit",
+          "price_aud": 79.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-gotek-pro-pod-vape-kit-10811.webp",
+          "url": "/product/aspire-gotek-pro-pod-vape-kit-10811/"
+        },
+        {
+          "id": "aspire-gotek-x-bundle-11195",
+          "name": "Gotek X Bundle",
+          "price_aud": 79.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/aspire-gotek-x-bundle-11195.webp",
+          "url": "/product/aspire-gotek-x-bundle-11195/"
+        }
+      ]
+    },
+    {
+      "slug": "elfbar",
+      "label": "Elf Bar",
+      "count": 11,
+      "deviceCount": 1,
+      "intro": "Elf Bar is a global disposables pioneer. At Vapor Lane the ElfX disposable and the ElfLiq nic salt line bring smooth, consistent nicotine delivery and a wide flavour range.",
+      "series": [
+        {
+          "name": "ElfX",
+          "count": 1,
+          "puffs": null,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": null
+        }
+      ],
+      "faq": [
+        {
+          "q": "What Elf Bar models does Vapor Lane stock?",
+          "a": "The ElfX disposable and the ElfLiq nic salt range."
+        },
+        {
+          "q": "Does Vapor Lane deliver Elf Bar across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "elf-bar-elfx-pod-vape-kit-8074",
+          "name": "ElfX Pod Vape Kit",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-bar-elfx-pod-vape-kit-8074.webp",
+          "url": "/product/elf-bar-elfx-pod-vape-kit-8074/"
+        },
+        {
+          "id": "elfliq-20mg-nic-salt-e-liquids-1967",
+          "name": "20mg Nic Salt E-Liquids",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elfliq-20mg-nic-salt-e-liquids-1967.webp",
+          "url": "/product/elfliq-20mg-nic-salt-e-liquids-1967/"
+        },
+        {
+          "id": "elfliq-blue-razz-lemonade-nic-salt-e-liquid-8941",
+          "name": "Blue Razz Lemonade Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elfliq-blue-razz-lemonade-nic-salt-e-liquid-8941.webp",
+          "url": "/product/elfliq-blue-razz-lemonade-nic-salt-e-liquid-8941/"
+        },
+        {
+          "id": "elf-bar-pb-cloudd-nic-salt-e-liquid-8942",
+          "name": "P&B Cloudd Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-bar-pb-cloudd-nic-salt-e-liquid-8942.webp",
+          "url": "/product/elf-bar-pb-cloudd-nic-salt-e-liquid-8942/"
+        },
+        {
+          "id": "elfliq-strawberry-kiwi-nic-salt-e-liquid-8943",
+          "name": "Strawberry Kiwi Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elfliq-strawberry-kiwi-nic-salt-e-liquid-8943.webp",
+          "url": "/product/elfliq-strawberry-kiwi-nic-salt-e-liquid-8943/"
+        },
+        {
+          "id": "elf-bar-elfliq-apple-peach-nic-salt-e-liquid-8944",
+          "name": "Apple Peach Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-bar-elfliq-apple-peach-nic-salt-e-liquid-8944.webp",
+          "url": "/product/elf-bar-elfliq-apple-peach-nic-salt-e-liquid-8944/"
+        },
+        {
+          "id": "elf-bar-elfliq-elfbull-ice-nic-salt-e-liquid-8945",
+          "name": "Elfbull Ice Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-bar-elfliq-elfbull-ice-nic-salt-e-liquid-8945.webp",
+          "url": "/product/elf-bar-elfliq-elfbull-ice-nic-salt-e-liquid-8945/"
+        },
+        {
+          "id": "elf-bar-elfliq-spearmint-nic-salt-e-liquid-8946",
+          "name": "ELFLIQ Spearmint Nic Salt E-Liquid",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-bar-elfliq-spearmint-nic-salt-e-liquid-8946.webp",
+          "url": "/product/elf-bar-elfliq-spearmint-nic-salt-e-liquid-8946/"
+        },
+        {
+          "id": "elfliq-by-elf-bar-10ml-nic-salt-9401",
+          "name": "By Elf Bar 10ml Nic Salt",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elfliq-by-elf-bar-10ml-nic-salt-9401.webp",
+          "url": "/product/elfliq-by-elf-bar-10ml-nic-salt-9401/"
+        },
+        {
+          "id": "elfliq-nicotine-salt-e-liquid-9441",
+          "name": "NICOTINE SALT E-LIQUID",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elfliq-nicotine-salt-e-liquid-9441.webp",
+          "url": "/product/elfliq-nicotine-salt-e-liquid-9441/"
+        },
+        {
+          "id": "elf-nicotine-pouches-20-pouchesbox-4144",
+          "name": "Nicotine Pouches (20 pouches/box)",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/elf-nicotine-pouches-20-pouchesbox-4144.webp",
+          "url": "/product/elf-nicotine-pouches-20-pouchesbox-4144/"
+        }
+      ]
+    },
+    {
+      "slug": "geekbar",
+      "label": "Geek Bar",
+      "count": 6,
+      "deviceCount": 6,
+      "intro": "Geek Bar makes high-puff, rechargeable disposables that stay strong to the last puff. Vapor Lane carries the Pulse 9000, Pulse X 25K, Pulse X Platinum, Meloso MAX 9000 and Meloso 30K — long battery life with intense flavour.",
+      "series": [
+        {
+          "name": "Pulse X 25K",
+          "count": 2,
+          "puffs": 25000,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": 2.8
+        },
+        {
+          "name": "Pulse 9000",
+          "count": 1,
+          "puffs": 9000,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": 6.11
+        },
+        {
+          "name": "Pulse X Platinum",
+          "count": 1,
+          "puffs": 15000,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": 4.67
+        },
+        {
+          "name": "Meloso MAX 9000",
+          "count": 1,
+          "puffs": 9000,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": 6.11
+        },
+        {
+          "name": "Meloso 30K",
+          "count": 1,
+          "puffs": 30000,
+          "price": 74.99,
+          "rechargeable": true,
+          "per1000": 2.5
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the highest-puff Geek Bar at Vapor Lane?",
+          "a": "The Meloso 30K reaches up to 30,000 puffs. The Pulse X 25K delivers 25,000 and the Pulse 9000 / Meloso MAX 9000 around 9,000."
+        },
+        {
+          "q": "Are Geek Bar disposables rechargeable?",
+          "a": "Yes — the Pulse and Meloso ranges are rechargeable for consistent flavour to the last puff."
+        },
+        {
+          "q": "Does Vapor Lane deliver Geek Bar across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "geek-bar-pulse-x-25k-2041",
+          "name": "Pulse X 25K",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-x-25k-2041.webp",
+          "url": "/product/geek-bar-pulse-x-25k-2041/"
+        },
+        {
+          "id": "geek-bar-pulse-x-25k-puff-disposable-vape-20ml-8125",
+          "name": "Pulse X 25k Puff Disposable Vape 20ml",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-x-25k-puff-disposable-vape-20ml-8125.webp",
+          "url": "/product/geek-bar-pulse-x-25k-puff-disposable-vape-20ml-8125/"
+        },
+        {
+          "id": "geek-bar-pulse-9000-cherry-blast-ice-8124",
+          "name": "Pulse 9000 Cherry Blast Ice",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-9000-cherry-blast-ice-8124.webp",
+          "url": "/product/geek-bar-pulse-9000-cherry-blast-ice-8124/"
+        },
+        {
+          "id": "geek-bar-pulse-x-platinum-disposable-vape-20ml-8126",
+          "name": "Pulse X Platinum Disposable Vape 20mL",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-pulse-x-platinum-disposable-vape-20ml-8126.webp",
+          "url": "/product/geek-bar-pulse-x-platinum-disposable-vape-20ml-8126/"
+        },
+        {
+          "id": "geek-bar-meloso-max-9000-disposable-10137",
+          "name": "Meloso MAX 9000 Disposable",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/geek-bar-meloso-max-9000-disposable-10137.webp",
+          "url": "/product/geek-bar-meloso-max-9000-disposable-10137/"
+        },
+        {
+          "id": "meloso-30k-10138",
+          "name": "30K",
+          "price_aud": 74.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/meloso-30k-10138.webp",
+          "url": "/product/meloso-30k-10138/"
+        }
+      ]
+    },
+    {
+      "slug": "iget",
+      "label": "IGET",
+      "count": 193,
+      "deviceCount": 174,
+      "intro": "IGET is Australia's most popular disposable vape brand. The Vapor Lane catalogue covers the IGET BAR Plus, Moon K5000, Legend, Hot L5500, Star L7000 and the big-puff Bar Pro — from 3,500 to 12,000 puffs. Known for consistent flavour, draw-activated firing and honest rechargeable models like the Moon K5000 and Star L7000.",
+      "series": [
+        {
+          "name": "Bar 3500",
+          "count": 36,
+          "puffs": 3500,
+          "price": 44.99,
+          "rechargeable": false,
+          "per1000": 12.85
+        },
+        {
+          "name": "Legend",
+          "count": 31,
+          "puffs": 4000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 12.5
+        },
+        {
+          "name": "Hot L5500",
+          "count": 31,
+          "puffs": 5500,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 9.09
+        },
+        {
+          "name": "BAR Plus",
+          "count": 21,
+          "puffs": 6000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 8.33
+        },
+        {
+          "name": "Moon K5000",
+          "count": 20,
+          "puffs": 5000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 10
+        },
+        {
+          "name": "Star L7000",
+          "count": 13,
+          "puffs": 7000,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": 7.86
+        },
+        {
+          "name": "Bar Pro",
+          "count": 12,
+          "puffs": 10000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 5
+        },
+        {
+          "name": "ONE Chupa",
+          "count": 10,
+          "puffs": 12000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 4.17
+        }
+      ],
+      "faq": [
+        {
+          "q": "Which IGET disposable has the most puffs at Vapor Lane?",
+          "a": "The IGET Bar Pro and ONE Chupa reach up to 10,000–12,000 puffs. The Moon K5000 and Star L7000 are rechargeable models around 5,000–7,000 puffs."
+        },
+        {
+          "q": "Are IGET disposables rechargeable?",
+          "a": "Some are. The Moon K5000, Star L7000, BAR Plus and Bar Pro are rechargeable; classic models like the Bar 3500, Legend and Hot L5500 are single-use."
+        },
+        {
+          "q": "Does Vapor Lane deliver IGET across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "iget-bar-3500-banana-ice-2047",
+          "name": "Bar 3500 Banana Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-3500-banana-ice-2047.webp",
+          "url": "/product/iget-bar-3500-banana-ice-2047/"
+        },
+        {
+          "id": "iget-bar-3500-puffs-banana-pomegranate-cherry-ice-2050",
+          "name": "Bar 3500 Puffs Banana Pomegranate Cherry Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-3500-puffs-banana-pomegranate-cherry-ice-2050.webp",
+          "url": "/product/iget-bar-3500-puffs-banana-pomegranate-cherry-ice-2050/"
+        },
+        {
+          "id": "iget-bar-12750",
+          "name": "Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-12750.webp",
+          "url": "/product/iget-bar-12750/"
+        },
+        {
+          "id": "iget-bar-blueberry-raspberry-12751",
+          "name": "Bar Blueberry Raspberry",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-blueberry-raspberry-12751.webp",
+          "url": "/product/iget-bar-blueberry-raspberry-12751/"
+        },
+        {
+          "id": "iget-bar-cola-ice-12752",
+          "name": "Bar Cola Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-cola-ice-12752.webp",
+          "url": "/product/iget-bar-cola-ice-12752/"
+        },
+        {
+          "id": "iget-rock-bar-12756",
+          "name": "Rock Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-rock-bar-12756.webp",
+          "url": "/product/iget-rock-bar-12756/"
+        },
+        {
+          "id": "iget-bar-mango-ice-12758",
+          "name": "Bar Mango Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-mango-ice-12758.webp",
+          "url": "/product/iget-bar-mango-ice-12758/"
+        },
+        {
+          "id": "iget-bar-banana-ice-12759",
+          "name": "Bar Banana Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-banana-ice-12759.webp",
+          "url": "/product/iget-bar-banana-ice-12759/"
+        },
+        {
+          "id": "iget-bar-melon-ice-12786",
+          "name": "Bar Melon Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-melon-ice-12786.webp",
+          "url": "/product/iget-bar-melon-ice-12786/"
+        },
+        {
+          "id": "iget-bar-mixed-berry-12787",
+          "name": "Bar Mixed Berry",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-mixed-berry-12787.webp",
+          "url": "/product/iget-bar-mixed-berry-12787/"
+        },
+        {
+          "id": "iget-passion-fruit-mango-lime-bar-12788",
+          "name": "Passion Fruit Mango Lime - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-passion-fruit-mango-lime-bar-12788.webp",
+          "url": "/product/iget-passion-fruit-mango-lime-bar-12788/"
+        },
+        {
+          "id": "iget-strawberry-raspberry-bar-12789",
+          "name": "Strawberry Raspberry - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-strawberry-raspberry-bar-12789.webp",
+          "url": "/product/iget-strawberry-raspberry-bar-12789/"
+        },
+        {
+          "id": "iget-blackberry-raspberry-lemon-bar-12835",
+          "name": "Blackberry Raspberry Lemon – Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-blackberry-raspberry-lemon-bar-12835.webp",
+          "url": "/product/iget-blackberry-raspberry-lemon-bar-12835/"
+        },
+        {
+          "id": "iget-bar-cherry-blueberry-12837",
+          "name": "Bar Cherry Blueberry",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-cherry-blueberry-12837.webp",
+          "url": "/product/iget-bar-cherry-blueberry-12837/"
+        },
+        {
+          "id": "iget-bar-cherry-pomegranate-12838",
+          "name": "Bar Cherry Pomegranate",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-cherry-pomegranate-12838.webp",
+          "url": "/product/iget-bar-cherry-pomegranate-12838/"
+        },
+        {
+          "id": "iget-bar-double-apple-12839",
+          "name": "Bar Double Apple",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-double-apple-12839.webp",
+          "url": "/product/iget-bar-double-apple-12839/"
+        },
+        {
+          "id": "iget-bar-banana-pomegranate-cherry-ice-12878",
+          "name": "Bar Banana Pomegranate Cherry Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-banana-pomegranate-cherry-ice-12878.webp",
+          "url": "/product/iget-bar-banana-pomegranate-cherry-ice-12878/"
+        },
+        {
+          "id": "iget-pineapple-ice-bar-12879",
+          "name": "Pineapple Ice - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-pineapple-ice-bar-12879.webp",
+          "url": "/product/iget-pineapple-ice-bar-12879/"
+        },
+        {
+          "id": "iget-bar-strawberry-lemon-ice-12880",
+          "name": "Bar Strawberry Lemon Ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-bar-strawberry-lemon-ice-12880.webp",
+          "url": "/product/iget-bar-strawberry-lemon-ice-12880/"
+        },
+        {
+          "id": "iget-orange-mango-pineapple-ice-bar-12881",
+          "name": "Orange Mango Pineapple Ice - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-orange-mango-pineapple-ice-bar-12881.webp",
+          "url": "/product/iget-orange-mango-pineapple-ice-bar-12881/"
+        },
+        {
+          "id": "iget-blackberry-pomegranate-cherry-ice-bar-12888",
+          "name": "Blackberry Pomegranate Cherry Ice - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-blackberry-pomegranate-cherry-ice-bar-12888.webp",
+          "url": "/product/iget-blackberry-pomegranate-cherry-ice-bar-12888/"
+        },
+        {
+          "id": "iget-kiwi-pineapple-ice-12889",
+          "name": "Kiwi Pineapple ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-kiwi-pineapple-ice-12889.webp",
+          "url": "/product/iget-kiwi-pineapple-ice-12889/"
+        },
+        {
+          "id": "iget-raspberry-grape-bar-12890",
+          "name": "Raspberry Grape - Bar",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-raspberry-grape-bar-12890.webp",
+          "url": "/product/iget-raspberry-grape-bar-12890/"
+        },
+        {
+          "id": "iget-watermelon-mint-ice-12891",
+          "name": "Watermelon Mint ice",
+          "price_aud": 44.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-watermelon-mint-ice-12891.webp",
+          "url": "/product/iget-watermelon-mint-ice-12891/"
+        }
+      ]
+    },
+    {
+      "slug": "lostmary",
+      "label": "Lost Mary",
+      "count": 15,
+      "deviceCount": 14,
+      "intro": "Lost Mary builds compact, pocket-friendly disposables like the BM6000, MO5000 and MC25000. Sleek devices, satisfying nicotine delivery and a broad flavour range — a Vapor Lane customer favourite.",
+      "series": [
+        {
+          "name": "BM6000",
+          "count": 11,
+          "puffs": 6000,
+          "price": 54.99,
+          "rechargeable": true,
+          "per1000": 9.16
+        },
+        {
+          "name": "MO5000",
+          "count": 1,
+          "puffs": null,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "MC25000",
+          "count": 1,
+          "puffs": 25000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 2
+        },
+        {
+          "name": "OS5000",
+          "count": 1,
+          "puffs": null,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": null
+        }
+      ],
+      "faq": [
+        {
+          "q": "How many puffs does a Lost Mary BM6000 last?",
+          "a": "Around 6,000 puffs. The MO5000 and OS5000 are around 5,000, and the MC25000 up to 25,000."
+        },
+        {
+          "q": "Does Vapor Lane deliver Lost Mary across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "lost-mary-mo5000-disposable-11529",
+          "name": "MO5000 Disposable",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-mo5000-disposable-11529.webp",
+          "url": "/product/lost-mary-mo5000-disposable-11529/"
+        },
+        {
+          "id": "lost-mary-bm6000-strawberry-ice-disposable-vape-11451",
+          "name": "BM6000 Strawberry Ice Disposable Vape",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-strawberry-ice-disposable-vape-11451.webp",
+          "url": "/product/lost-mary-bm6000-strawberry-ice-disposable-vape-11451/"
+        },
+        {
+          "id": "lost-mary-bm6000-blackberry-ice-disposable-vape-20mg-11452",
+          "name": "BM6000 Blackberry Ice Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-blackberry-ice-disposable-vape-20mg-11452.webp",
+          "url": "/product/lost-mary-bm6000-blackberry-ice-disposable-vape-20mg-11452/"
+        },
+        {
+          "id": "lost-mary-bm6000-pineapple-ice-disposable-vape-11453",
+          "name": "BM6000 Pineapple Ice Disposable Vape",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-pineapple-ice-disposable-vape-11453.webp",
+          "url": "/product/lost-mary-bm6000-pineapple-ice-disposable-vape-11453/"
+        },
+        {
+          "id": "lost-mary-bm6000-pink-lemonade-disposable-vape-11454",
+          "name": "BM6000 Pink Lemonade Disposable Vape",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-pink-lemonade-disposable-vape-11454.webp",
+          "url": "/product/lost-mary-bm6000-pink-lemonade-disposable-vape-11454/"
+        },
+        {
+          "id": "lost-mary-bm6000-double-apple-disposable-vape-20mg-11455",
+          "name": "BM6000 Double Apple Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-double-apple-disposable-vape-20mg-11455.webp",
+          "url": "/product/lost-mary-bm6000-double-apple-disposable-vape-20mg-11455/"
+        },
+        {
+          "id": "lost-mary-bm6000-cola-disposable-vape-20mg-11456",
+          "name": "BM6000 Cola Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-cola-disposable-vape-20mg-11456.webp",
+          "url": "/product/lost-mary-bm6000-cola-disposable-vape-20mg-11456/"
+        },
+        {
+          "id": "lost-mary-bm6000-grape-disposable-vape-11457",
+          "name": "BM6000 Grape Disposable Vape",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-grape-disposable-vape-11457.webp",
+          "url": "/product/lost-mary-bm6000-grape-disposable-vape-11457/"
+        },
+        {
+          "id": "lost-mary-bm6000-watermelon-ice-disposable-vape-20mg-11458",
+          "name": "BM6000 Watermelon Ice Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-watermelon-ice-disposable-vape-20mg-11458.webp",
+          "url": "/product/lost-mary-bm6000-watermelon-ice-disposable-vape-20mg-11458/"
+        },
+        {
+          "id": "lost-mary-bm6000-triple-mango-disposable-vape-20mg-11490",
+          "name": "BM6000 Triple Mango Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-triple-mango-disposable-vape-20mg-11490.webp",
+          "url": "/product/lost-mary-bm6000-triple-mango-disposable-vape-20mg-11490/"
+        },
+        {
+          "id": "lost-mary-bm6000-lemon-lime-disposable-vape-20mg-11491",
+          "name": "BM6000 Lemon Lime Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-lemon-lime-disposable-vape-20mg-11491.webp",
+          "url": "/product/lost-mary-bm6000-lemon-lime-disposable-vape-20mg-11491/"
+        },
+        {
+          "id": "lost-mary-bm6000-acai-berry-blueberry-disposable-vape-20mg-11492",
+          "name": "BM6000 Acai Berry Blueberry Disposable Vape – 20mg",
+          "price_aud": 54.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-bm6000-acai-berry-blueberry-disposable-vape-20mg-11492.webp",
+          "url": "/product/lost-mary-bm6000-acai-berry-blueberry-disposable-vape-20mg-11492/"
+        },
+        {
+          "id": "lost-mary-losgal-mc25000-11494",
+          "name": "LOSGAL MC25000",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-losgal-mc25000-11494.webp",
+          "url": "/product/lost-mary-losgal-mc25000-11494/"
+        },
+        {
+          "id": "lost-mary-os5000-disposable-5000-puffs-11531",
+          "name": "OS5000 Disposable (5000 Puffs)",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/lost-mary-os5000-disposable-5000-puffs-11531.webp",
+          "url": "/product/lost-mary-os5000-disposable-5000-puffs-11531/"
+        },
+        {
+          "id": "urban-tale-lost-mary-nic-salts-e-juice-30ml-7786",
+          "name": "Lost Mary Nic Salts E-juice 30ml",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/urban-tale-lost-mary-nic-salts-e-juice-30ml-7786.webp",
+          "url": "/product/urban-tale-lost-mary-nic-salts-e-juice-30ml-7786/"
+        }
+      ]
+    },
+    {
+      "slug": "uwell",
+      "label": "Uwell",
+      "count": 40,
+      "deviceCount": 13,
+      "intro": "Uwell is trusted for refined pod and tank systems. The Caliburn pod line and Crown and Valyrian tanks use precise coil technology for a cleaner, more flavourful vape.",
+      "series": [
+        {
+          "name": "Caliburn",
+          "count": 8,
+          "puffs": null,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Valyrian ",
+          "count": 2,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Crown",
+          "count": 1,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Nunchaku",
+          "count": 1,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Sculptor",
+          "count": 1,
+          "puffs": null,
+          "price": 59.99,
+          "rechargeable": false,
+          "per1000": null
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Uwell best known for?",
+          "a": "The Caliburn pod system — a Vapor Lane favourite for clean, consistent flavour — plus the Crown and Valyrian tank lines."
+        },
+        {
+          "q": "Does Vapor Lane deliver Uwell across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "uwell-valyrian-iii-3-kit-w-valyrian-iii-tank-4550",
+          "name": "Valyrian III (3) Kit w/ Valyrian III Tank",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-kit-w-valyrian-iii-tank-4550.webp",
+          "url": "/product/uwell-valyrian-iii-3-kit-w-valyrian-iii-tank-4550/"
+        },
+        {
+          "id": "uwell-valyrian-3-kit-5534",
+          "name": "VALYRIAN 3 KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-3-kit-5534.webp",
+          "url": "/product/uwell-valyrian-3-kit-5534/"
+        },
+        {
+          "id": "uwell-crown-4-200w-tc-starter-kit-5877",
+          "name": "CROWN 4 200W TC STARTER KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-crown-4-200w-tc-starter-kit-5877.webp",
+          "url": "/product/uwell-crown-4-200w-tc-starter-kit-5877/"
+        },
+        {
+          "id": "uwell-nunchaku-2-100w-kit-6048",
+          "name": "Nunchaku 2 100W Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-nunchaku-2-100w-kit-6048.webp",
+          "url": "/product/uwell-nunchaku-2-100w-kit-6048/"
+        },
+        {
+          "id": "uwell-caliburn-g3-pro-pod-vape-kit-bundle-4349",
+          "name": "Caliburn G3 Pro Pod Vape Kit Bundle",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g3-pro-pod-vape-kit-bundle-4349.webp",
+          "url": "/product/uwell-caliburn-g3-pro-pod-vape-kit-bundle-4349/"
+        },
+        {
+          "id": "uwell-caliburn-tenet-4383",
+          "name": "Caliburn Tenet",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-tenet-4383.webp",
+          "url": "/product/uwell-caliburn-tenet-4383/"
+        },
+        {
+          "id": "uwell-caliburn-koko-prime-15w-pod-kit-4581",
+          "name": "Caliburn Koko Prime 15W Pod Kit",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-koko-prime-15w-pod-kit-4581.webp",
+          "url": "/product/uwell-caliburn-koko-prime-15w-pod-kit-4581/"
+        },
+        {
+          "id": "uwell-caliburn-gz2-kit-4704",
+          "name": "CALIBURN GZ2 KIT",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-gz2-kit-4704.webp",
+          "url": "/product/uwell-caliburn-gz2-kit-4704/"
+        },
+        {
+          "id": "uwell-caliburn-g3-lite-kit-4705",
+          "name": "CALIBURN G3 LITE KIT",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g3-lite-kit-4705.webp",
+          "url": "/product/uwell-caliburn-g3-lite-kit-4705/"
+        },
+        {
+          "id": "uwell-caliburn-g3-pro-pod-vape-kit-7120",
+          "name": "Caliburn G3 Pro Pod Vape Kit",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g3-pro-pod-vape-kit-7120.webp",
+          "url": "/product/uwell-caliburn-g3-pro-pod-vape-kit-7120/"
+        },
+        {
+          "id": "uwell-caliburn-g3-pro-koko-pod-vape-kit-7125",
+          "name": "Caliburn G3 Pro KoKo Pod Vape Kit",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g3-pro-koko-pod-vape-kit-7125.webp",
+          "url": "/product/uwell-caliburn-g3-pro-koko-pod-vape-kit-7125/"
+        },
+        {
+          "id": "uwell-caliburn-g3-kit-12023",
+          "name": "CALIBURN G3 KIT",
+          "price_aud": 69.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g3-kit-12023.webp",
+          "url": "/product/uwell-caliburn-g3-kit-12023/"
+        },
+        {
+          "id": "uwell-sculptor-pod-vape-kit-7090",
+          "name": "Sculptor Pod Vape Kit",
+          "price_aud": 59.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-sculptor-pod-vape-kit-7090.webp",
+          "url": "/product/uwell-sculptor-pod-vape-kit-7090/"
+        },
+        {
+          "id": "uwell-caliburn-g-coil-4344",
+          "name": "CALIBURN G Coil",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g-coil-4344.webp",
+          "url": "/product/uwell-caliburn-g-coil-4344/"
+        },
+        {
+          "id": "uwell-caliburn-g-un2-12-ohm-coil-4pcs-10547",
+          "name": "CALIBURN G UN2 (1.2 OHM COIL) 4PCS",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g-un2-12-ohm-coil-4pcs-10547.webp",
+          "url": "/product/uwell-caliburn-g-un2-12-ohm-coil-4pcs-10547/"
+        },
+        {
+          "id": "uwell-caliburn-g-coil-4pcs-10548",
+          "name": "CALIBURN G Coil 4PCS",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g-coil-4pcs-10548.webp",
+          "url": "/product/uwell-caliburn-g-coil-4pcs-10548/"
+        },
+        {
+          "id": "uwell-caliburn-g2-coils-12ohm-4-pack-11691",
+          "name": "Caliburn G2 Coils 1.2ohm – 4 Pack",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g2-coils-12ohm-4-pack-11691.webp",
+          "url": "/product/uwell-caliburn-g2-coils-12ohm-4-pack-11691/"
+        },
+        {
+          "id": "uwell-caliburn-g-un2-12ohm-coil-4pcs-11871",
+          "name": "CALIBURN G UN2 (1,2OHM COIL )4PCS",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g-un2-12ohm-coil-4pcs-11871.webp",
+          "url": "/product/uwell-caliburn-g-un2-12ohm-coil-4pcs-11871/"
+        },
+        {
+          "id": "uwell-caliburn-g-un2-08ohm-coil-4pcs-11873",
+          "name": "CALIBURN G UN2 0,8OHM COIL 4PCS",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-caliburn-g-un2-08ohm-coil-4pcs-11873.webp",
+          "url": "/product/uwell-caliburn-g-un2-08ohm-coil-4pcs-11873/"
+        },
+        {
+          "id": "uwell-valyrian-pod-coil-4-pack-5532",
+          "name": "VALYRIAN POD COIL 4 PACK",
+          "price_aud": 26.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-pod-coil-4-pack-5532.webp",
+          "url": "/product/uwell-valyrian-pod-coil-4-pack-5532/"
+        },
+        {
+          "id": "uwell-valyrian-iii-3-replacement-coils-10654",
+          "name": "Valyrian III (3) Replacement Coils",
+          "price_aud": 29.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-iii-3-replacement-coils-10654.webp",
+          "url": "/product/uwell-valyrian-iii-3-replacement-coils-10654/"
+        },
+        {
+          "id": "uwell-valyrian-2-un2-3-triple-meshed-016ohm-coils-2-pack-11657",
+          "name": "Valyrian 2 UN2-3 Triple Meshed 0.16ohm Coils – 2 Pack",
+          "price_aud": 19.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-2-un2-3-triple-meshed-016ohm-coils-2-pack-11657.webp",
+          "url": "/product/uwell-valyrian-2-un2-3-triple-meshed-016ohm-coils-2-pack-11657/"
+        },
+        {
+          "id": "uwell-valyrian-2-un2-single-meshed-032ohm-coils-2-pack-11658",
+          "name": "Valyrian 2 UN2 Single Meshed 0.32ohm Coils – 2 Pack",
+          "price_aud": 29.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-valyrian-2-un2-single-meshed-032ohm-coils-2-pack-11658.webp",
+          "url": "/product/uwell-valyrian-2-un2-single-meshed-032ohm-coils-2-pack-11658/"
+        },
+        {
+          "id": "uwell-crown-v-coil-020-ohm-4-pack-11659",
+          "name": "Crown V Coil 0.20 Ohm – 4 Pack",
+          "price_aud": 29.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/uwell-crown-v-coil-020-ohm-4-pack-11659.webp",
+          "url": "/product/uwell-crown-v-coil-020-ohm-4-pack-11659/"
+        }
+      ]
+    },
+    {
+      "slug": "vaporesso",
+      "label": "Vaporesso",
+      "count": 56,
+      "deviceCount": 29,
+      "intro": "Vaporesso balances reliable power with impressive coil options. Vapor Lane stocks the Gen, Luxe and Armour mod lines plus the XROS pod range — from everyday pods to high-wattage devices.",
+      "series": [
+        {
+          "name": "Gen",
+          "count": 11,
+          "puffs": null,
+          "price": 109.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Luxe",
+          "count": 5,
+          "puffs": null,
+          "price": 134.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Armour",
+          "count": 5,
+          "puffs": null,
+          "price": 134.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "LUXE",
+          "count": 4,
+          "puffs": null,
+          "price": 89.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "GTX",
+          "count": 1,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "ECO Nano",
+          "count": 1,
+          "puffs": null,
+          "price": 64.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "Xros Cube",
+          "count": 1,
+          "puffs": null,
+          "price": 59.99,
+          "rechargeable": false,
+          "per1000": null
+        },
+        {
+          "name": "XROS ",
+          "count": 1,
+          "puffs": null,
+          "price": 59.99,
+          "rechargeable": false,
+          "per1000": null
+        }
+      ],
+      "faq": [
+        {
+          "q": "What Vaporesso devices does Vapor Lane stock?",
+          "a": "The Gen, Luxe and Armour mod lines plus the XROS pod range — from everyday pods to high-wattage mods."
+        },
+        {
+          "q": "Does Vapor Lane deliver Vaporesso across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "vaporesso-gtx-one-kit-4145",
+          "name": "GTX One Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gtx-one-kit-4145.webp",
+          "url": "/product/vaporesso-gtx-one-kit-4145/"
+        },
+        {
+          "id": "vaporesso-gen-s-220w-box-mod-4775",
+          "name": "GEN S 220W Box Mod",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-s-220w-box-mod-4775.webp",
+          "url": "/product/vaporesso-gen-s-220w-box-mod-4775/"
+        },
+        {
+          "id": "vaporesso-gen-220w-mod-4776",
+          "name": "GEN 220W – MOD",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-220w-mod-4776.webp",
+          "url": "/product/vaporesso-gen-220w-mod-4776/"
+        },
+        {
+          "id": "vaporesso-gen-s-220w-starter-kit-4777",
+          "name": "GEN S 220W starter kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-s-220w-starter-kit-4777.webp",
+          "url": "/product/vaporesso-gen-s-220w-starter-kit-4777/"
+        },
+        {
+          "id": "vaporesso-gen-se-mod-5830",
+          "name": "GEN SE MOD",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-se-mod-5830.webp",
+          "url": "/product/vaporesso-gen-se-mod-5830/"
+        },
+        {
+          "id": "vaporesso-gen-se-kit-5831",
+          "name": "GEN SE KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-se-kit-5831.webp",
+          "url": "/product/vaporesso-gen-se-kit-5831/"
+        },
+        {
+          "id": "vaporesso-gen-max-mod-5832",
+          "name": "GEN MAX MOD",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-max-mod-5832.webp",
+          "url": "/product/vaporesso-gen-max-mod-5832/"
+        },
+        {
+          "id": "vaporesso-gen-max-vape-kit-5836",
+          "name": "GEN MAX Vape Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-max-vape-kit-5836.webp",
+          "url": "/product/vaporesso-gen-max-vape-kit-5836/"
+        },
+        {
+          "id": "vaporesso-gen-200-kit-6049",
+          "name": "Gen 200 Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-200-kit-6049.webp",
+          "url": "/product/vaporesso-gen-200-kit-6049/"
+        },
+        {
+          "id": "vaporesso-gen-80-s-vape-kit-itank-2-version-7028",
+          "name": "Gen 80 S Vape Kit iTank 2 Version",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-80-s-vape-kit-itank-2-version-7028.webp",
+          "url": "/product/vaporesso-gen-80-s-vape-kit-itank-2-version-7028/"
+        },
+        {
+          "id": "vaporesso-gen-se-itank-t-kit-11580",
+          "name": "Gen SE (iTank T) Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-se-itank-t-kit-11580.webp",
+          "url": "/product/vaporesso-gen-se-itank-t-kit-11580/"
+        },
+        {
+          "id": "vaporesso-gen-max-itank-t-kit-11581",
+          "name": "Gen Max (iTank T) Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-gen-max-itank-t-kit-11581.webp",
+          "url": "/product/vaporesso-gen-max-itank-t-kit-11581/"
+        },
+        {
+          "id": "vaporesso-luxe-ii-mod-220w-8ml-4807",
+          "name": "Luxe II Mod | 220W | 8ml",
+          "price_aud": 134.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-ii-mod-220w-8ml-4807.webp",
+          "url": "/product/vaporesso-luxe-ii-mod-220w-8ml-4807/"
+        },
+        {
+          "id": "vaporesso-luxe-ii-vape-kit-4808",
+          "name": "LUXE II Vape Kit",
+          "price_aud": 149.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-ii-vape-kit-4808.webp",
+          "url": "/product/vaporesso-luxe-ii-vape-kit-4808/"
+        },
+        {
+          "id": "vaporesso-luxe-2-kit-with-nrg-s-tank-5323",
+          "name": "LUXE 2 Kit with NRG-S Tank",
+          "price_aud": 134.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-2-kit-with-nrg-s-tank-5323.webp",
+          "url": "/product/vaporesso-luxe-2-kit-with-nrg-s-tank-5323/"
+        },
+        {
+          "id": "vaporesso-luxe-s-220w-with-skrr-tank-starter-kit-12029",
+          "name": "Luxe S 220W with SKRR Tank starter kit",
+          "price_aud": 149.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-s-220w-with-skrr-tank-starter-kit-12029.webp",
+          "url": "/product/vaporesso-luxe-s-220w-with-skrr-tank-starter-kit-12029/"
+        },
+        {
+          "id": "vaporesso-luxe-ii-mod-12030",
+          "name": "Luxe II Mod",
+          "price_aud": 134.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-ii-mod-12030.webp",
+          "url": "/product/vaporesso-luxe-ii-mod-12030/"
+        },
+        {
+          "id": "vaporesso-armour-s-kit-5839",
+          "name": "Armour S Kit",
+          "price_aud": 134.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-s-kit-5839.webp",
+          "url": "/product/vaporesso-armour-s-kit-5839/"
+        },
+        {
+          "id": "vaporesso-armour-max-kit-itank-t-5840",
+          "name": "Armour Max Kit (iTank T)",
+          "price_aud": 149.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-max-kit-itank-t-5840.webp",
+          "url": "/product/vaporesso-armour-max-kit-itank-t-5840/"
+        },
+        {
+          "id": "vaporesso-luxe-xr-max-kit-4586",
+          "name": "LUXE XR MAX KIT",
+          "price_aud": 89.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-xr-max-kit-4586.webp",
+          "url": "/product/vaporesso-luxe-xr-max-kit-4586/"
+        },
+        {
+          "id": "vaporesso-luxe-x-pro-kit-4588",
+          "name": "LUXE X PRO KIT",
+          "price_aud": 79.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-x-pro-kit-4588.webp",
+          "url": "/product/vaporesso-luxe-x-pro-kit-4588/"
+        },
+        {
+          "id": "vaporesso-luxe-xr-max-vape-kit-bundle-5329",
+          "name": "Luxe XR Max Vape Kit Bundle",
+          "price_aud": 109.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-xr-max-vape-kit-bundle-5329.webp",
+          "url": "/product/vaporesso-luxe-xr-max-vape-kit-bundle-5329/"
+        },
+        {
+          "id": "vaporesso-luxe-q2-se-pod-vape-kit-7059",
+          "name": "Luxe Q2 SE Pod Vape Kit",
+          "price_aud": 79.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-luxe-q2-se-pod-vape-kit-7059.webp",
+          "url": "/product/vaporesso-luxe-q2-se-pod-vape-kit-7059/"
+        },
+        {
+          "id": "vaporesso-armour-g-vape-kit-5871",
+          "name": "Armour G Vape Kit",
+          "price_aud": 134.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/vaporesso-armour-g-vape-kit-5871.webp",
+          "url": "/product/vaporesso-armour-g-vape-kit-5871/"
+        }
+      ]
+    },
+    {
+      "slug": "voopoo",
+      "label": "VooPoo",
+      "count": 54,
+      "deviceCount": 40,
+      "intro": "VooPoo pairs bold design with consistent performance. The Drag, Argus and Vinci ranges — plus the rechargeable Argus Bar Pro Max disposable — cover pod, mod and disposable users alike.",
+      "series": [
+        {
+          "name": "Drag",
+          "count": 15,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Argus",
+          "count": 12,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Doric",
+          "count": 6,
+          "puffs": null,
+          "price": 69.99,
+          "rechargeable": true,
+          "per1000": null
+        },
+        {
+          "name": "Argus Bar Pro Max",
+          "count": 4,
+          "puffs": 6000,
+          "price": 49.99,
+          "rechargeable": true,
+          "per1000": 8.33
+        },
+        {
+          "name": "Vinci",
+          "count": 3,
+          "puffs": null,
+          "price": 119.99,
+          "rechargeable": true,
+          "per1000": null
+        }
+      ],
+      "faq": [
+        {
+          "q": "What VooPoo devices does Vapor Lane stock?",
+          "a": "The Drag, Argus and Vinci ranges plus the rechargeable Argus Bar Pro Max disposable."
+        },
+        {
+          "q": "Is the VooPoo Argus Bar Pro Max rechargeable?",
+          "a": "Yes — it's a rechargeable disposable with around 6,000 puffs."
+        },
+        {
+          "q": "Does Vapor Lane deliver VooPoo across Australia?",
+          "a": "Yes — fast courier delivery across Australia, with a minimum order of A$100."
+        }
+      ],
+      "products": [
+        {
+          "id": "argus-bar-pro-max-watermelon-ice-disposable-vape-20mg-4816",
+          "name": "Pro Max Watermelon Ice Disposable Vape – 20mg",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/argus-bar-pro-max-watermelon-ice-disposable-vape-20mg-4816.webp",
+          "url": "/product/argus-bar-pro-max-watermelon-ice-disposable-vape-20mg-4816/"
+        },
+        {
+          "id": "iget-argus-bar-pro-max-4817",
+          "name": "Argus Bar Pro Max",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/iget-argus-bar-pro-max-4817.webp",
+          "url": "/product/iget-argus-bar-pro-max-4817/"
+        },
+        {
+          "id": "voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859",
+          "name": "Argus Bar Pro Max Spearmint Disposable Vape – 20mg",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859.webp",
+          "url": "/product/voopoo-argus-bar-pro-max-spearmint-disposable-vape-20mg-4859/"
+        },
+        {
+          "id": "argusbar-pro-max-10745",
+          "name": "Pro Max",
+          "price_aud": 49.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/argusbar-pro-max-10745.webp",
+          "url": "/product/argusbar-pro-max-10745/"
+        },
+        {
+          "id": "voopoo-drag-e60-pod-vape-kit-4382",
+          "name": "Drag E60 Pod Vape Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-e60-pod-vape-kit-4382.webp",
+          "url": "/product/voopoo-drag-e60-pod-vape-kit-4382/"
+        },
+        {
+          "id": "voopoo-drag-x2-with-7030-shortfill-e-liquid-vape-pack-4515",
+          "name": "Drag X2 with 70/30 Shortfill E-Liquid Vape Pack",
+          "price_aud": 139.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-x2-with-7030-shortfill-e-liquid-vape-pack-4515.webp",
+          "url": "/product/voopoo-drag-x2-with-7030-shortfill-e-liquid-vape-pack-4515/"
+        },
+        {
+          "id": "voopoo-drag-2-177w-tc-box-mod-4582",
+          "name": "DRAG 2 177W TC Box Mod",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-2-177w-tc-box-mod-4582.webp",
+          "url": "/product/voopoo-drag-2-177w-tc-box-mod-4582/"
+        },
+        {
+          "id": "voopoo-drag-2-refresh-edition-kit-177w-with-pnp-pod-tank-4583",
+          "name": "Drag 2 Refresh Edition Kit 177W with PNP Pod Tank",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-2-refresh-edition-kit-177w-with-pnp-pod-tank-4583.webp",
+          "url": "/product/voopoo-drag-2-refresh-edition-kit-177w-with-pnp-pod-tank-4583/"
+        },
+        {
+          "id": "voopoo-drag-mini-117w-tc-box-mod-4584",
+          "name": "DRAG Mini 117W TC Box Mod",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-mini-117w-tc-box-mod-4584.webp",
+          "url": "/product/voopoo-drag-mini-117w-tc-box-mod-4584/"
+        },
+        {
+          "id": "voopoo-drag-mini-117w-tc-starter-kit-4585",
+          "name": "DRAG Mini 117W TC Starter Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-mini-117w-tc-starter-kit-4585.webp",
+          "url": "/product/voopoo-drag-mini-117w-tc-starter-kit-4585/"
+        },
+        {
+          "id": "voopoo-drag-5-vape-kit-bundle-5331",
+          "name": "Drag 5 Vape Kit Bundle",
+          "price_aud": 139.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-vape-kit-bundle-5331.webp",
+          "url": "/product/voopoo-drag-5-vape-kit-bundle-5331/"
+        },
+        {
+          "id": "voopoo-drag-4-kit-5496",
+          "name": "DRAG 4 KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-kit-5496.webp",
+          "url": "/product/voopoo-drag-4-kit-5496/"
+        },
+        {
+          "id": "voopoo-drag-4-mod-6691",
+          "name": "DRAG 4 MOD",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-mod-6691.webp",
+          "url": "/product/voopoo-drag-4-mod-6691/"
+        },
+        {
+          "id": "voopoo-drag-5-kit-6694",
+          "name": "DRAG 5 KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-kit-6694.webp",
+          "url": "/product/voopoo-drag-5-kit-6694/"
+        },
+        {
+          "id": "voopoo-drag-m100s-kit-6696",
+          "name": "DRAG M100S KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-kit-6696.webp",
+          "url": "/product/voopoo-drag-m100s-kit-6696/"
+        },
+        {
+          "id": "voopoo-drag-5-uforce-x-tank-kit-11583",
+          "name": "Drag 5 (Uforce-X Tank) Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-uforce-x-tank-kit-11583.webp",
+          "url": "/product/voopoo-drag-5-uforce-x-tank-kit-11583/"
+        },
+        {
+          "id": "voopoo-drag-4-vape-kit-2-batteries-included-11742",
+          "name": "DRAG 4 Vape Kit (2 Batteries Included)",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-4-vape-kit-2-batteries-included-11742.webp",
+          "url": "/product/voopoo-drag-4-vape-kit-2-batteries-included-11742/"
+        },
+        {
+          "id": "voopoo-drag-5-mod-12578",
+          "name": "DRAG 5 MOD",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-5-mod-12578.webp",
+          "url": "/product/voopoo-drag-5-mod-12578/"
+        },
+        {
+          "id": "voopoo-drag-m100s-mod-12579",
+          "name": "DRAG M100S MOD",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-drag-m100s-mod-12579.webp",
+          "url": "/product/voopoo-drag-m100s-mod-12579/"
+        },
+        {
+          "id": "voopoo-vinci-spark-100-vape-kit-5876",
+          "name": "Vinci Spark 100 Vape Kit",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-vinci-spark-100-vape-kit-5876.webp",
+          "url": "/product/voopoo-vinci-spark-100-vape-kit-5876/"
+        },
+        {
+          "id": "voopoo-argus-mt-kit-6698",
+          "name": "ARGUS MT KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-kit-6698.webp",
+          "url": "/product/voopoo-argus-mt-kit-6698/"
+        },
+        {
+          "id": "voopoo-argus-mt-uforce-l-kit-6723",
+          "name": "ARGUS MT UFORCE-L KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-mt-uforce-l-kit-6723.webp",
+          "url": "/product/voopoo-argus-mt-uforce-l-kit-6723/"
+        },
+        {
+          "id": "voopoo-argus-gt2-uforce-l-kit-6725",
+          "name": "ARGUS GT2 UFORCE L KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-gt2-uforce-l-kit-6725.webp",
+          "url": "/product/voopoo-argus-gt2-uforce-l-kit-6725/"
+        },
+        {
+          "id": "voopoo-argus-xt-kit-6785",
+          "name": "ARGUS XT KIT",
+          "price_aud": 119.99,
+          "thumb": "https://res.cloudinary.com/dn3ulhnfe/image/upload/c_fill,w_100,h_100,f_webp,q_auto:good/vapespot-v9/voopoo-argus-xt-kit-6785.webp",
+          "url": "/product/voopoo-argus-xt-kit-6785/"
+        }
+      ]
+    }
+  ]
+}

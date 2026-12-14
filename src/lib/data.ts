@@ -17,6 +17,7 @@ const FALLBACK_IMAGE = "/placeholder.svg";
 let metaPromise: Promise<CatalogueMeta> | null = null;
 const leafPromises = new Map<string, Promise<LeafFile | null>>();
 let searchPromise: Promise<SearchEntry[]> | null = null;
+let brandProductsPromise: Promise<BrandProductsData> | null = null;
 
 async function safeFetchJson<T>(url: string, fallback: T): Promise<T> {
   try {
@@ -55,6 +56,15 @@ export async function loadLeafFile(file: string): Promise<LeafFile | null> {
     );
   }
   return leafPromises.get(file)!;
+}
+
+export async function loadBrandProducts(): Promise<BrandProductsData> {
+  if (!brandProductsPromise) {
+    brandProductsPromise = safeFetchJson<BrandProductsData>(`${BASE}/brand-products.json`, {
+      brands: [],
+    });
+  }
+  return brandProductsPromise;
 }
 
 export async function loadSearchIndex(): Promise<SearchEntry[]> {

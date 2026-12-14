@@ -60,7 +60,8 @@ for (const cat of meta.categories ?? []) {
   add(`/products/${cat.slug}`);
 }
 
-// Marques
+// Marques — hub + 9 pages
+add("/brands");
 const brands = readJson(join(PUBLIC_DATA, "brands.json"));
 for (const b of brands) {
   if (b && b.slug) add(`/brands/${b.slug}`);

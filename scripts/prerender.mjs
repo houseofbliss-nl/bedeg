@@ -499,6 +499,163 @@ for (const cat of meta.categories ?? []) {
   nCat++;
 }
 
+// ── Génération : marques (T3) ───────────────────────────────────────────────
+// Lit public/data/brand-products.json (généré par generate-brand-data.mjs,
+// source unique de la PARITÉ SPA/statique). Pour chaque marque : page
+// dist/brands/<slug>/index.html + un hub dist/brands/index.html.
+function fmtPer1000(v) {
+  if (v == null) return null;
+  return `A$${Number(v).toFixed(2)} / 1000 puffs`;
+}
+
+function brandSeriesTableHtml(series) {
+  const rows = series
+    .map((s) => {
+      const price = fmtPrice(s.price);
+      const puffs = s.puffs != null ? `${s.puffs.toLocaleString("en-AU")} puffs` : "—";
+      const per1000 = s.per1000 != null ? fmtPer1000(s.per1000) : "—";
+      const recharg = s.rechargeable ? "Yes" : "No";
+      return `      <tr>
+        <td>${esc(s.name)}</td>
+        <td>${esc(puffs)}</td>
+        <td>${price ? esc(price) : "—"}</td>
+        <td>${esc(per1000)}</td>
+        <td>${esc(recharg)}</td>
+      </tr>`;
+    })
+    .join("\n");
+  return `
+  <table>
+    <thead>
+      <tr>
+        <th>Series</th>
+        <th>Puffs</th>
+        <th>Price</th>
+        <th>Value</th>
+        <th>Rechargeable</th>
+      </tr>
+    </thead>
+    <tbody>
+${rows}
+    </tbody>
+  </table>`;
+}
+
+function faqLd(faq) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+const brandProducts = existsSync(join(PUBLIC_DATA, "brand-products.json"))
+  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "brand-products.json"), "utf8"))
+  : { brands: [] };
+
+let nBrand = 0;
+
+// Hub /brands/ (index des marques)
+{
+  const hubSeo = `
+  <section class="seo-block">
+    <h1>Vape Brands Australia — IGET, Alibarbar, Geek Bar &amp; More</h1>
+    <p>Explore the vape brands stocked at Vapor Lane — the disposables and devices Australian vapers trust. Fast courier delivery across Australia.</p>
+    <ul>
+      ${brandProducts.brands
+        .map(
+          (b) =>
+            `<li><a href="${SITE}/brands/${esc(b.slug)}/">${esc(b.label)} — ${b.count} products</a></li>`,
+        )
+        .join("\n      ")}
+    </ul>
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+  const hubItems = brandProducts.brands.map((b, i) => ({
+    name: b.label,
+    url: `${SITE}/brands/${encodeURIComponent(b.slug)}/`,
+  }));
+  writePage(
+    "brands/index.html",
+    buildPage({
+      title: "Vape Brands Australia — IGET, Alibarbar, Geek Bar & More",
+      desc: "Explore the vape brands stocked at Vapor Lane — the disposables and devices Australian vapers trust. Fast courier delivery across Australia.",
+      canonical: SITE + "/brands/",
+      hreflangPath: "/brands/",
+      jsonld: [itemListLd(hubItems), breadcrumbLd(["Home", "Brands"])],
+      seoBlock: hubSeo,
+    }),
+  );
+  nBrand++;
+}
+
+// Pages par marque
+for (const b of brandProducts.brands) {
+  const label = b.label;
+  const slug = b.slug;
+  const url = `${SITE}/brands/${encodeURIComponent(slug)}/`;
+
+  const seriesHtml = b.series.length ? brandSeriesTableHtml(b.series) : "";
+  const gridHtml = b.products.length
+    ? `
+    <h2>${esc(label)} products at Vapor Lane</h2>
+    <ul>
+      ${b.products
+        .map((p) => {
+          const price = fmtPrice(p.price_aud);
+          return `<li><a href="${SITE}${p.url}">${esc(p.name)}</a>${price ? ` — ${esc(price)}` : ""}</li>`;
+        })
+        .join("\n      ")}
+    </ul>`
+    : "";
+  const faqHtml = b.faq.length
+    ? `
+    <h2>Frequently asked questions</h2>
+    <ul>
+      ${b.faq
+        .map((f) => `<li><strong>${esc(f.q)}</strong><br />${esc(f.a)}</li>`)
+        .join("\n      ")}
+    </ul>`
+    : "";
+
+  const seoBlock = `
+  <section class="seo-block">
+    <h1>${esc(label)} — Vape Products at Vapor Lane</h1>
+    <p>${esc(b.intro)}</p>
+    ${seriesHtml ? `<h2>${esc(label)} device range</h2>\n${seriesHtml}` : ""}
+    ${gridHtml}
+    ${faqHtml}
+    <p><a href="${SITE}/brands/">All vape brands at Vapor Lane</a></p>
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+
+  const desc = `Shop ${label} vapes at Vapor Lane — ${b.deviceCount} ${b.deviceCount === 1 ? "device" : "devices"} in stock. ${b.series.length ? b.series[0]?.name + " and more. " : ""}Fast courier delivery across Australia.`;
+  const title = `${label} | Vapor Lane Australia`;
+
+  writePage(
+    `brands/${slug}/index.html`,
+    buildPage({
+      title,
+      desc: desc.slice(0, 158),
+      canonical: url,
+      hreflangPath: `/brands/${slug}/`,
+      jsonld: [
+        itemListLd(b.products.map((p, i) => ({ name: p.name, url: SITE + p.url }))),
+        breadcrumbLd(["Home", "Brands", label]),
+        ...(b.faq.length ? [faqLd(b.faq)] : []),
+      ],
+      seoBlock,
+    }),
+  );
+  nBrand++;
+}
+
 // ── Génération : produits ───────────────────────────────────────────────────
 let nProd = 0;
 for (const s of search) {
@@ -556,4 +713,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nCat} categories + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nProd} produits (CRLF)`);
