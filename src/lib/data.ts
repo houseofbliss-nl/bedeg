@@ -2,6 +2,12 @@ import type {
   BrandEntry,
   CatalogueMeta,
   CategoryMeta,
+  Guide,
+  GuideFaq,
+  GuideLink,
+  GuideProductLink,
+  GuideSection,
+  GuidesData,
   LeafFile,
   Product,
   ReviewItem,
@@ -23,6 +29,7 @@ let brandProductsPromise: Promise<BrandProductsData> | null = null;
 let cityPagesPromise: Promise<CityPagesData> | null = null;
 let institutionalPromise: Promise<InstitutionalData> | null = null;
 let reviewsPromise: Promise<ReviewItem[]> | null = null;
+let guidesPromise: Promise<GuidesData> | null = null;
 
 async function safeFetchJson<T>(url: string, fallback: T): Promise<T> {
   try {
@@ -95,6 +102,15 @@ export async function loadReviews(): Promise<ReviewItem[]> {
     }).then((d) => d.reviews ?? []);
   }
   return reviewsPromise;
+}
+
+export async function loadGuides(): Promise<GuidesData> {
+  if (!guidesPromise) {
+    guidesPromise = safeFetchJson<GuidesData>(`${BASE}/guides.json`, {
+      guides: [],
+    });
+  }
+  return guidesPromise;
 }
 
 export async function loadCityPages(): Promise<CityPagesData> {

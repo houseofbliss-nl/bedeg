@@ -82,6 +82,13 @@ for (const p of institutional.pages ?? []) {
 // Avis — /reviews (T6)
 add("/reviews");
 
+// Guides — /guides + articles (T7)
+const guidesData = readJson(join(PUBLIC_DATA, "guides.json"));
+add("/guides");
+for (const g of guidesData.guides ?? []) {
+  if (g && g.slug) add(`/guides/${g.slug}`);
+}
+
 // ── Rendu sitemap.xml (CRLF) ────────────────────────────────────────────────
 const today = new Date().toISOString().slice(0, 10);
 const sorted = [...urls].sort();

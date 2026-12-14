@@ -13,15 +13,18 @@ import { Route as TrackRouteImport } from './routes/track'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ReturnsRouteImport } from './routes/returns'
 import { Route as MyListRouteImport } from './routes/my-list'
+import { Route as GuidesRouteImport } from './routes/guides'
 import { Route as DeliveryRouteImport } from './routes/delivery'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
+import { Route as GuidesIndexRouteImport } from './routes/guides.index'
 import { Route as BrandsIndexRouteImport } from './routes/brands.index'
 import { Route as VapeShopSlugRouteImport } from './routes/vape-shop.$slug'
 import { Route as ProductsCategoryRouteImport } from './routes/products.$category'
 import { Route as ProductIdRouteImport } from './routes/product.$id'
+import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as BrandsSlugRouteImport } from './routes/brands.$slug'
 
 const TrackRoute = TrackRouteImport.update({
@@ -42,6 +45,11 @@ const ReturnsRoute = ReturnsRouteImport.update({
 const MyListRoute = MyListRouteImport.update({
   id: '/my-list',
   path: '/my-list',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesRoute = GuidesRouteImport.update({
+  id: '/guides',
+  path: '/guides',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DeliveryRoute = DeliveryRouteImport.update({
@@ -69,6 +77,11 @@ const ProductsIndexRoute = ProductsIndexRouteImport.update({
   path: '/products/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuidesIndexRoute = GuidesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => GuidesRoute,
+} as any)
 const BrandsIndexRoute = BrandsIndexRouteImport.update({
   id: '/brands/',
   path: '/brands/',
@@ -89,6 +102,11 @@ const ProductIdRoute = ProductIdRouteImport.update({
   path: '/product/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuidesSlugRoute = GuidesSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => GuidesRoute,
+} as any)
 const BrandsSlugRoute = BrandsSlugRouteImport.update({
   id: '/brands/$slug',
   path: '/brands/$slug',
@@ -100,15 +118,18 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/delivery': typeof DeliveryRoute
+  '/guides': typeof GuidesRouteWithChildren
   '/my-list': typeof MyListRoute
   '/returns': typeof ReturnsRoute
   '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands/': typeof BrandsIndexRoute
+  '/guides/': typeof GuidesIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -121,10 +142,12 @@ export interface FileRoutesByTo {
   '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands': typeof BrandsIndexRoute
+  '/guides': typeof GuidesIndexRoute
   '/products': typeof ProductsIndexRoute
 }
 export interface FileRoutesById {
@@ -133,15 +156,18 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/delivery': typeof DeliveryRoute
+  '/guides': typeof GuidesRouteWithChildren
   '/my-list': typeof MyListRoute
   '/returns': typeof ReturnsRoute
   '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
   '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands/': typeof BrandsIndexRoute
+  '/guides/': typeof GuidesIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
 export interface FileRouteTypes {
@@ -151,15 +177,18 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/delivery'
+    | '/guides'
     | '/my-list'
     | '/returns'
     | '/reviews'
     | '/track'
     | '/brands/$slug'
+    | '/guides/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/vape-shop/$slug'
     | '/brands/'
+    | '/guides/'
     | '/products/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -172,10 +201,12 @@ export interface FileRouteTypes {
     | '/reviews'
     | '/track'
     | '/brands/$slug'
+    | '/guides/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/vape-shop/$slug'
     | '/brands'
+    | '/guides'
     | '/products'
   id:
     | '__root__'
@@ -183,15 +214,18 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/delivery'
+    | '/guides'
     | '/my-list'
     | '/returns'
     | '/reviews'
     | '/track'
     | '/brands/$slug'
+    | '/guides/$slug'
     | '/product/$id'
     | '/products/$category'
     | '/vape-shop/$slug'
     | '/brands/'
+    | '/guides/'
     | '/products/'
   fileRoutesById: FileRoutesById
 }
@@ -200,6 +234,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   DeliveryRoute: typeof DeliveryRoute
+  GuidesRoute: typeof GuidesRouteWithChildren
   MyListRoute: typeof MyListRoute
   ReturnsRoute: typeof ReturnsRoute
   ReviewsRoute: typeof ReviewsRoute
@@ -242,6 +277,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MyListRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides': {
+      id: '/guides'
+      path: '/guides'
+      fullPath: '/guides'
+      preLoaderRoute: typeof GuidesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/delivery': {
       id: '/delivery'
       path: '/delivery'
@@ -277,6 +319,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides/': {
+      id: '/guides/'
+      path: '/'
+      fullPath: '/guides/'
+      preLoaderRoute: typeof GuidesIndexRouteImport
+      parentRoute: typeof GuidesRoute
+    }
     '/brands/': {
       id: '/brands/'
       path: '/brands'
@@ -305,6 +354,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides/$slug': {
+      id: '/guides/$slug'
+      path: '/$slug'
+      fullPath: '/guides/$slug'
+      preLoaderRoute: typeof GuidesSlugRouteImport
+      parentRoute: typeof GuidesRoute
+    }
     '/brands/$slug': {
       id: '/brands/$slug'
       path: '/brands/$slug'
@@ -315,11 +371,25 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface GuidesRouteChildren {
+  GuidesSlugRoute: typeof GuidesSlugRoute
+  GuidesIndexRoute: typeof GuidesIndexRoute
+}
+
+const GuidesRouteChildren: GuidesRouteChildren = {
+  GuidesSlugRoute: GuidesSlugRoute,
+  GuidesIndexRoute: GuidesIndexRoute,
+}
+
+const GuidesRouteWithChildren =
+  GuidesRoute._addFileChildren(GuidesRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   DeliveryRoute: DeliveryRoute,
+  GuidesRoute: GuidesRouteWithChildren,
   MyListRoute: MyListRoute,
   ReturnsRoute: ReturnsRoute,
   ReviewsRoute: ReviewsRoute,

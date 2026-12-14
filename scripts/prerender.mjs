@@ -932,6 +932,110 @@ let nInst = 0;
   }
 }
 
+// ── Génération : guides (T7) ────────────────────────────────────────────────
+// /guides/ (liste) + /guides/<slug>/ (articles). JSON-LD Article+FAQPage
+// + Breadcrumb, geo/hreflang, seo-block texte (Google) — pas de schema étoile.
+let nGuide = 0;
+{
+  const guidesData = existsSync(join(PUBLIC_DATA, "guides.json"))
+    ? JSON.parse(readFileSync(join(PUBLIC_DATA, "guides.json"), "utf8"))
+    : { guides: [] };
+  const guides = guidesData.guides ?? [];
+
+  // Liste /guides/
+  if (guides.length) {
+    const listItems = guides
+      .map(
+        (g) =>
+          `<li><a href="${SITE}/guides/${esc(g.slug)}/">${esc(g.title)}</a></li>`,
+      )
+      .join("\n      ");
+    const guideIndexSeo = `
+  <section class="seo-block">
+    <h1>Vape Guides</h1>
+    <p>Practical answers to the questions Australian vapers ask most — puff counts, charging, spotting fakes and picking the right flavour. Written by the Vapor Lane team from real experience selling vapes across Australia.</p>
+    <h2>All guides</h2>
+    <ul>
+      ${listItems}
+    </ul>
+    <p><a href="${SITE}/">Vapor Lane</a> · <a href="${SITE}/brands/">Vape brands</a></p>
+  </section>
+`;
+    writePage(
+      "guides/index.html",
+      buildPage({
+        title: "Vape Guides | Vapor Lane",
+        desc: "Practical answers to the questions Australian vapers ask most — puff counts, charging, spotting fakes and choosing the right flavour.",
+        canonical: SITE + "/guides/",
+        hreflangPath: "/guides/",
+        jsonld: [
+          itemListLd(guides.map((g) => ({ name: g.title, url: SITE + "/guides/" + g.slug + "/" }))),
+          breadcrumbLd(["Home", "Vape Guides"]),
+        ],
+        seoBlock: guideIndexSeo,
+      }),
+    );
+  }
+
+  // Articles /guides/<slug>/
+  for (const g of guides) {
+    const url = `${SITE}/guides/${encodeURIComponent(g.slug)}/`;
+    const sectionsHtml = (g.sections ?? [])
+      .map((s) => `\n    <h2>${esc(s.heading)}</h2>\n    <p>${esc(s.body)}</p>`)
+      .join("");
+    const relatedHtml = (g.relatedProducts ?? []).length
+      ? `\n    <h2>Related products</h2>\n    <ul>\n      ${g.relatedProducts
+          .map((p) => `<li><a href="${SITE}/product/${encodeURIComponent(p.id)}/">${esc(p.name)}</a></li>`)
+          .join("\n      ")}\n    </ul>`
+      : "";
+    const faqHtml = g.faq?.length
+      ? `\n    <h2>Frequently asked questions</h2>\n    <ul>\n      ${g.faq
+          .map((f) => `<li><strong>${esc(f.q)}</strong><br />${esc(f.a)}</li>`)
+          .join("\n      ")}\n    </ul>`
+      : "";
+
+    const seoBlock = `
+  <section class="seo-block">
+    <h1>${esc(g.title)}</h1>
+    <p>${esc(g.intro)}</p>
+    ${sectionsHtml}
+    ${relatedHtml}
+    ${faqHtml}
+    <p><a href="${SITE}/guides/">All vape guides</a> · <a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+
+    const ld = [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        headline: g.title,
+        description: g.metaDescription || g.intro,
+        datePublished: g.date,
+        author: { "@type": "Organization", name: "Vapor Lane" },
+        publisher: { "@type": "Organization", name: "Vapor Lane" },
+        mainEntityOfPage: url,
+        inLanguage: "en-AU",
+      },
+      breadcrumbLd(["Home", "Vape Guides", g.title]),
+    ];
+    if (g.faq?.length) ld.push(faqLd(g.faq));
+
+    writePage(
+      `guides/${g.slug}/index.html`,
+      buildPage({
+        title: `${g.title} | Vapor Lane`,
+        desc: (g.metaDescription || g.intro).slice(0, 158),
+        canonical: url,
+        hreflangPath: `/guides/${g.slug}/`,
+        jsonld: ld,
+        seoBlock,
+      }),
+    );
+    nGuide++;
+  }
+}
+
 // ── Génération : produits ───────────────────────────────────────────────────
 let nProd = 0;
 for (const s of search) {
@@ -989,4 +1093,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nInst} institutionnelles + ${reviews.length} avis + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nInst} institutionnelles + ${reviews.length} avis + ${nGuide} guides + ${nProd} produits (CRLF)`);

@@ -185,6 +185,43 @@ export interface ReviewsData {
   reviews: ReviewItem[];
 }
 
+export interface GuideSection {
+  heading: string;
+  body: string;
+}
+
+export interface GuideFaq {
+  q: string;
+  a: string;
+}
+
+export interface GuideProductLink {
+  id: string;
+  name: string;
+}
+
+export interface GuideLink {
+  to: string;
+  label: string;
+}
+
+export interface Guide {
+  slug: string;
+  title: string;
+  metaDescription: string;
+  category: string;
+  date: string;
+  intro: string;
+  sections: GuideSection[];
+  faq?: GuideFaq[];
+  relatedProducts?: GuideProductLink[];
+  links?: GuideLink[];
+}
+
+export interface GuidesData {
+  guides: Guide[];
+}
+
 export interface ListItem {
   productId: string;
   quantity: number;

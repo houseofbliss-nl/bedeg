@@ -61,6 +61,14 @@ export function Footer() {
                   Vape brands
                 </Link>
               </li>
+              <li>
+                <Link
+                  to="/guides"
+                  className="hover:text-[#FFC72C] transition-colors"
+                >
+                  Vape guides
+                </Link>
+              </li>
               <li>Courier delivery 30 min–2 hrs, or Australia Post.</li>
             </ul>
             <p className="text-[12px] text-[#9CA3AF] pt-3">Delivery locations:</p>
