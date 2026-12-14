@@ -344,6 +344,29 @@ function productTitle(p) {
   return `${core} — Vapor Lane`;
 }
 
+// ── Produits trending (pour le maillage home / villes / catégories) ─────────
+const trendingRaw = existsSync(join(PUBLIC_DATA, "trending.json"))
+  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "trending.json"), "utf8"))
+  : null;
+const trendingProducts = Array.isArray(trendingRaw)
+  ? trendingRaw
+  : (trendingRaw?.products ?? []);
+
+function trendingLinksHtml(max, heading) {
+  const list = trendingProducts.slice(0, max);
+  if (!list.length) return "";
+  return `
+    <h2>${esc(heading)}</h2>
+    <ul>
+      ${list
+        .map((p) => {
+          const price = fmtPrice(p.price_aud);
+          return `<li><a href="${SITE}/product/${encodeURIComponent(p.id)}/">${esc(p.name)}</a>${price ? ` — ${esc(price)}` : ""}</li>`;
+        })
+        .join("\n      ")}
+    </ul>`;
+}
+
 // ── Génération : home ───────────────────────────────────────────────────────
 const homeSeoBlock = `
   <section class="seo-block">
@@ -367,6 +390,7 @@ const homeSeoBlock = `
         )
         .join("\n      ")}
     </ul>
+    ${trendingLinksHtml(10, "Popular products")}
     <p>Vapor Lane delivers vape products, e-liquids and accessories across Australia via courier.</p>
   </section>
 `;
@@ -440,6 +464,7 @@ for (const cat of meta.categories ?? []) {
         .join("\n      ")}
     </ul>
     ${products.length > 50 ? `<p><a href="${catUrl}">View all ${products.length} ${esc(label)} products</a></p>` : ""}
+    ${trendingLinksHtml(6, "Popular products right now")}
     <p><a href="${SITE}/">Vapor Lane</a></p>
   </section>
 `;
@@ -480,6 +505,7 @@ for (const cat of meta.categories ?? []) {
         )
         .join("\n      ")}
     </ul>
+    ${trendingLinksHtml(6, "Popular products right now")}
     <p><a href="${SITE}/">Vapor Lane</a></p>
   </section>
 `;
@@ -692,13 +718,6 @@ function localBusinessLd(c) {
   }
   return ld;
 }
-
-const trendingRaw = existsSync(join(PUBLIC_DATA, "trending.json"))
-  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "trending.json"), "utf8"))
-  : null;
-const trendingProducts = Array.isArray(trendingRaw)
-  ? trendingRaw
-  : (trendingRaw?.products ?? []);
 
 const cityPages = existsSync(join(PUBLIC_DATA, "city-pages.json"))
   ? JSON.parse(readFileSync(join(PUBLIC_DATA, "city-pages.json"), "utf8"))
