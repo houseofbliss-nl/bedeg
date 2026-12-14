@@ -367,6 +367,22 @@ function trendingLinksHtml(max, heading) {
     </ul>`;
 }
 
+// ── Avis clients (T6) — contenu texte seul, jamais de schema étoile ─────────
+const reviewsRaw = existsSync(join(PUBLIC_DATA, "reviews.json"))
+  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "reviews.json"), "utf8"))
+  : { reviews: [] };
+const reviews = Array.isArray(reviewsRaw) ? reviewsRaw : (reviewsRaw.reviews ?? []);
+
+function reviewsSeoHtml(list) {
+  if (!list.length) return "";
+  return list
+    .map(
+      (r) =>
+        `<div class="review"><p><strong>${esc(r.name)}</strong> — ${r.rating} out of 5, ${esc(r.time)}</p><p>${esc(r.text)}</p></div>`,
+    )
+    .join("\n    ");
+}
+
 // ── Génération : home ───────────────────────────────────────────────────────
 const homeSeoBlock = `
   <section class="seo-block">
@@ -392,6 +408,9 @@ const homeSeoBlock = `
     </ul>
     ${trendingLinksHtml(10, "Popular products")}
     <p>Vapor Lane delivers vape products, e-liquids and accessories across Australia via courier.</p>
+    <h2>What others say about us</h2>
+    ${reviewsSeoHtml(reviews.slice(0, 3))}
+    <p><a href="${SITE}/reviews/">Read all customer reviews</a></p>
   </section>
 `;
 
@@ -406,6 +425,31 @@ writePage(
     seoBlock: homeSeoBlock,
   }),
 );
+
+// ── Génération : avis (T6) — /reviews/ ──────────────────────────────────────
+// Contenu TEXTE SEUL (règle durable : jamais de Review/aggregateRating schema).
+if (reviews.length) {
+  const reviewsSeo = `
+  <section class="seo-block">
+    <h1>What Others Say About Us</h1>
+    <p>Honest feedback from customers who ordered vapes and e-liquids through Vapor Lane — fast courier delivery, genuine products and 24/7 support.</p>
+    ${reviewsSeoHtml(reviews)}
+    <p>Order in under two minutes on the site. Pay by card, PayID, bank transfer or crypto (15% off with crypto). Minimum order A$100.</p>
+    <p><a href="${SITE}/">Vapor Lane</a> · <a href="${SITE}/brands/">Vape brands</a></p>
+  </section>
+`;
+  writePage(
+    "reviews/index.html",
+    buildPage({
+      title: "Customer Reviews | Vapor Lane",
+      desc: "Read what customers say about ordering vapes and e-liquids from Vapor Lane — fast courier delivery, authentic products and 24/7 support.",
+      canonical: SITE + "/reviews/",
+      hreflangPath: "/reviews/",
+      jsonld: [breadcrumbLd(["Home", "Customer Reviews"])],
+      seoBlock: reviewsSeo,
+    }),
+  );
+}
 
 // ── Génération : catégories (T2) ─────────────────────────────────────────────
 // Seulement les 10 catégories de niveau racine `/products/<slug>/` (voir note
@@ -945,4 +989,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nInst} institutionnelles + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nInst} institutionnelles + ${reviews.length} avis + ${nProd} produits (CRLF)`);

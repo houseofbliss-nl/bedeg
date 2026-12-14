@@ -7,6 +7,7 @@ import { PromoBanner } from "@/components/PromoBanner";
 import { TrendingProducts } from "@/components/TrendingProducts";
 import { ScrollingTicker } from "@/components/ScrollingTicker";
 import { Reassurance } from "@/components/Reassurance";
+import { ReviewsSection } from "@/components/ReviewsSection";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,6 +30,7 @@ function Home() {
         <PromoBanner />
         <TrendingProducts />
       </div>
+      <ReviewsSection />
       <ScrollingTicker />
       <Reassurance />
     </div>

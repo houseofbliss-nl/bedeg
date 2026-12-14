@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TrackRouteImport } from './routes/track'
+import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ReturnsRouteImport } from './routes/returns'
 import { Route as MyListRouteImport } from './routes/my-list'
 import { Route as DeliveryRouteImport } from './routes/delivery'
@@ -26,6 +27,11 @@ import { Route as BrandsSlugRouteImport } from './routes/brands.$slug'
 const TrackRoute = TrackRouteImport.update({
   id: '/track',
   path: '/track',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReviewsRoute = ReviewsRouteImport.update({
+  id: '/reviews',
+  path: '/reviews',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ReturnsRoute = ReturnsRouteImport.update({
@@ -96,6 +102,7 @@ export interface FileRoutesByFullPath {
   '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
   '/returns': typeof ReturnsRoute
+  '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -111,6 +118,7 @@ export interface FileRoutesByTo {
   '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
   '/returns': typeof ReturnsRoute
+  '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -127,6 +135,7 @@ export interface FileRoutesById {
   '/delivery': typeof DeliveryRoute
   '/my-list': typeof MyListRoute
   '/returns': typeof ReturnsRoute
+  '/reviews': typeof ReviewsRoute
   '/track': typeof TrackRoute
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
@@ -144,6 +153,7 @@ export interface FileRouteTypes {
     | '/delivery'
     | '/my-list'
     | '/returns'
+    | '/reviews'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -159,6 +169,7 @@ export interface FileRouteTypes {
     | '/delivery'
     | '/my-list'
     | '/returns'
+    | '/reviews'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -174,6 +185,7 @@ export interface FileRouteTypes {
     | '/delivery'
     | '/my-list'
     | '/returns'
+    | '/reviews'
     | '/track'
     | '/brands/$slug'
     | '/product/$id'
@@ -190,6 +202,7 @@ export interface RootRouteChildren {
   DeliveryRoute: typeof DeliveryRoute
   MyListRoute: typeof MyListRoute
   ReturnsRoute: typeof ReturnsRoute
+  ReviewsRoute: typeof ReviewsRoute
   TrackRoute: typeof TrackRoute
   BrandsSlugRoute: typeof BrandsSlugRoute
   ProductIdRoute: typeof ProductIdRoute
@@ -206,6 +219,13 @@ declare module '@tanstack/react-router' {
       path: '/track'
       fullPath: '/track'
       preLoaderRoute: typeof TrackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reviews': {
+      id: '/reviews'
+      path: '/reviews'
+      fullPath: '/reviews'
+      preLoaderRoute: typeof ReviewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/returns': {
@@ -302,6 +322,7 @@ const rootRouteChildren: RootRouteChildren = {
   DeliveryRoute: DeliveryRoute,
   MyListRoute: MyListRoute,
   ReturnsRoute: ReturnsRoute,
+  ReviewsRoute: ReviewsRoute,
   TrackRoute: TrackRoute,
   BrandsSlugRoute: BrandsSlugRoute,
   ProductIdRoute: ProductIdRoute,

@@ -1,0 +1,354 @@
+{
+  "reviews": [
+    {
+      "name": "Liam",
+      "initials": "L",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Ordered on the site and it arrived by courier in under an hour. Genuine IGET, no surprises. Easily the fastest vape delivery I've used."
+    },
+    {
+      "name": "Sarah",
+      "initials": "S",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "The crypto discount is real — saved 15% on a big order. Support replied within minutes and kept me updated the whole way."
+    },
+    {
+      "name": "Marcus",
+      "initials": "M",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Thought a lot of vape shops were dodgy but these guys are legit. Authentic Alibarbar pods and the pricing is fair. Will reorder."
+    },
+    {
+      "name": "Priya",
+      "initials": "P",
+      "rating": 4,
+      "time": "a month ago",
+      "text": "Good range and an easy checkout. Delivery to Melbourne took a couple of days via Australia Post but tracking worked well."
+    },
+    {
+      "name": "Tom",
+      "initials": "T",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Support sorted a small issue with my order in minutes and even sent a replacement. You don't get service like that on most vape sites."
+    },
+    {
+      "name": "Jade",
+      "initials": "J",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Ordered my usual pods for less than I was paying locally. Everything was sealed and authentic. Fast and painless."
+    },
+    {
+      "name": "Olivia",
+      "initials": "O",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Ordered some Elf Bar pods on the site and they came by courier the same afternoon. Packed well and everything was sealed."
+    },
+    {
+      "name": "Ethan",
+      "initials": "E",
+      "rating": 5,
+      "time": "a week ago",
+      "text": "Switched from my old shop and honestly the range is better and prices are fair. Got a reply to my question straight away."
+    },
+    {
+      "name": "Chloe",
+      "initials": "C",
+      "rating": 5,
+      "time": "2 weeks ago",
+      "text": "The 15% crypto discount made this the cheapest option around. Easy to pay and the order arrived fast."
+    },
+    {
+      "name": "Noah",
+      "initials": "N",
+      "rating": 4,
+      "time": "2 weeks ago",
+      "text": "Good experience overall. Took a couple of days to my suburb but tracking worked and the pods were genuine."
+    },
+    {
+      "name": "Mia",
+      "initials": "M",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Been ordering here for a while now. Always authentic, always on time. The support is a big plus."
+    },
+    {
+      "name": "Lucas",
+      "initials": "L",
+      "rating": 5,
+      "time": "3 weeks ago",
+      "text": "Replacement sent quickly when one pack was damaged in transit. Great service, will keep ordering."
+    },
+    {
+      "name": "Amelia",
+      "initials": "A",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Bought an Alibarbar and it's exactly as described. Sealed, authentic and cheaper than my local store."
+    },
+    {
+      "name": "Benjamin",
+      "initials": "B",
+      "rating": 4,
+      "time": "a month ago",
+      "text": "Solid shop. The whole ordering process was smooth. Delivery to Adelaide took a few days."
+    },
+    {
+      "name": "Isabella",
+      "initials": "I",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Very happy. Got a great deal with the crypto discount and the courier came quicker than expected."
+    },
+    {
+      "name": "Henry",
+      "initials": "H",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Legit site. Ordered online, paid by PayID, and the pods arrived the same day. No complaints."
+    },
+    {
+      "name": "Ava",
+      "initials": "A",
+      "rating": 5,
+      "time": "a month ago",
+      "text": "Support helped me pick the right flavour. Order arrived fast and tastes great."
+    },
+    {
+      "name": "Jack",
+      "initials": "J",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Ordered a few different brands and all were authentic and well packaged. Fast courier delivery too."
+    },
+    {
+      "name": "Grace",
+      "initials": "G",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Really impressed. Genuine products, fair prices and support that actually answers. Recommended."
+    },
+    {
+      "name": "William",
+      "initials": "W",
+      "rating": 4,
+      "time": "2 months ago",
+      "text": "Good range and honest pricing. Delivery to Perth took a bit longer but tracking was clear the whole way."
+    },
+    {
+      "name": "Sophie",
+      "initials": "S",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Ordered online and it was super easy. Arrived sealed and genuine."
+    },
+    {
+      "name": "James",
+      "initials": "J",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "The courier came within the hour of ordering. Can't ask for much more than that. Genuine IGET."
+    },
+    {
+      "name": "Emma",
+      "initials": "E",
+      "rating": 5,
+      "time": "2 months ago",
+      "text": "Love this shop. Fair prices, real products and lovely support. Will be back."
+    },
+    {
+      "name": "Oliver",
+      "initials": "O",
+      "rating": 4,
+      "time": "2 months ago",
+      "text": "Decent shop with good selection. Paid with crypto and saved 15%. Delivery was a few days via Australia Post."
+    },
+    {
+      "name": "Charlotte",
+      "initials": "C",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Everything I ordered was authentic and well packed. Ordering online was really quick."
+    },
+    {
+      "name": "George",
+      "initials": "G",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Fast, easy and genuine. Ordered pods online and they were delivered by courier the same day."
+    },
+    {
+      "name": "Amelia",
+      "initials": "A",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Great prices on the brands I use. Support sorted my questions fast. Smooth experience."
+    },
+    {
+      "name": "Zoe",
+      "initials": "Z",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Got my usual Gunnpod and it's the real thing. Fast delivery and easy checkout. Very happy."
+    },
+    {
+      "name": "Daniel",
+      "initials": "D",
+      "rating": 4,
+      "time": "3 months ago",
+      "text": "Good experience. Order came well packaged and authentic. Took a little longer to my area but all good."
+    },
+    {
+      "name": "Lily",
+      "initials": "L",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Support were fantastic and answered all my questions. Pods arrived fast and genuine."
+    },
+    {
+      "name": "Ryan",
+      "initials": "R",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Best prices I found and the crypto discount sealed it. Courier was quick and everything was sealed."
+    },
+    {
+      "name": "Harper",
+      "initials": "H",
+      "rating": 5,
+      "time": "3 months ago",
+      "text": "Ordered on the site — took two minutes. Arrived sealed and authentic. No issues at all."
+    },
+    {
+      "name": "Max",
+      "initials": "M",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Reliable shop. Every order so far has been authentic and on time. Support replies quickly."
+    },
+    {
+      "name": "Ella",
+      "initials": "E",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Super happy with my order. Genuine products, good price and the delivery was fast."
+    },
+    {
+      "name": "Samuel",
+      "initials": "S",
+      "rating": 4,
+      "time": "4 months ago",
+      "text": "Good selection and fair pricing. Delivery to Canberra took a few days but everything arrived in good shape."
+    },
+    {
+      "name": "Ruby",
+      "initials": "R",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Easy ordering online and the courier came quickly. Products were exactly as advertised."
+    },
+    {
+      "name": "Thomas",
+      "initials": "T",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Switched over and haven't looked back. Authentic pods, fast delivery and the support is genuinely helpful."
+    },
+    {
+      "name": "Mila",
+      "initials": "M",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Very good service. Saved 15% paying with crypto and my order arrived the same day. Recommend."
+    },
+    {
+      "name": "Leo",
+      "initials": "L",
+      "rating": 5,
+      "time": "4 months ago",
+      "text": "Fast courier, genuine products and easy payment. The whole process was painless."
+    },
+    {
+      "name": "Hannah",
+      "initials": "H",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Ordered a Geek Bar and it was authentic and fresh. Delivered quickly and well packed."
+    },
+    {
+      "name": "Oscar",
+      "initials": "O",
+      "rating": 4,
+      "time": "5 months ago",
+      "text": "Good shop overall. Products were genuine. Delivery took a couple of days."
+    },
+    {
+      "name": "Natalie",
+      "initials": "N",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Really happy with my order. Fair price, genuine product and quick delivery. Support were great."
+    },
+    {
+      "name": "Michael",
+      "initials": "M",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Support helped me get the right order. Arrived fast and authentic. Great experience."
+    },
+    {
+      "name": "Emily",
+      "initials": "E",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "Everything was sealed and genuine. Ordering online was quick and delivery was fast."
+    },
+    {
+      "name": "Alexander",
+      "initials": "A",
+      "rating": 4,
+      "time": "5 months ago",
+      "text": "Solid experience. Good range and honest pricing. Took a few days to reach me but all good."
+    },
+    {
+      "name": "Isla",
+      "initials": "I",
+      "rating": 5,
+      "time": "5 months ago",
+      "text": "The crypto discount is a nice touch. Order arrived quickly and the product was exactly right."
+    },
+    {
+      "name": "Jacob",
+      "initials": "J",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Been ordering for months now. Always authentic and always on time. The support is excellent."
+    },
+    {
+      "name": "Evelyn",
+      "initials": "E",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Great shop. Genuine products, fair prices and fast courier. Highly recommend to friends."
+    },
+    {
+      "name": "Adam",
+      "initials": "A",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Ordered online and it was delivered by courier the same day. Sealed and authentic. Top service."
+    },
+    {
+      "name": "Victoria",
+      "initials": "V",
+      "rating": 5,
+      "time": "6 months ago",
+      "text": "Very happy with the whole experience. Easy ordering, real products and the delivery was fast."
+    }
+  ]
+}

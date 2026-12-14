@@ -4,6 +4,8 @@ import type {
   CategoryMeta,
   LeafFile,
   Product,
+  ReviewItem,
+  ReviewsData,
   SearchEntry,
   SubCategoryMeta,
   SubSubCategoryMeta,
@@ -20,6 +22,7 @@ let searchPromise: Promise<SearchEntry[]> | null = null;
 let brandProductsPromise: Promise<BrandProductsData> | null = null;
 let cityPagesPromise: Promise<CityPagesData> | null = null;
 let institutionalPromise: Promise<InstitutionalData> | null = null;
+let reviewsPromise: Promise<ReviewItem[]> | null = null;
 
 async function safeFetchJson<T>(url: string, fallback: T): Promise<T> {
   try {
@@ -83,6 +86,15 @@ export async function loadInstitutional(): Promise<InstitutionalData> {
     });
   }
   return institutionalPromise;
+}
+
+export async function loadReviews(): Promise<ReviewItem[]> {
+  if (!reviewsPromise) {
+    reviewsPromise = safeFetchJson<ReviewsData>(`${BASE}/reviews.json`, {
+      reviews: [],
+    }).then((d) => d.reviews ?? []);
+  }
+  return reviewsPromise;
 }
 
 export async function loadCityPages(): Promise<CityPagesData> {

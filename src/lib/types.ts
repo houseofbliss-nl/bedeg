@@ -173,6 +173,18 @@ export interface InstitutionalData {
   pages: InstPage[];
 }
 
+export interface ReviewItem {
+  name: string;
+  initials: string;
+  rating: number;
+  time: string;
+  text: string;
+}
+
+export interface ReviewsData {
+  reviews: ReviewItem[];
+}
+
 export interface ListItem {
   productId: string;
   quantity: number;

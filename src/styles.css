@@ -387,6 +387,16 @@
 .vl-carousel-scroll::-webkit-scrollbar {
   display: none;
 }
+/* Carrousel défilement auto : scrollbar masquée, PAS de scroll-snap (sinon le
+   rAF auto-scroll et le snap se battent et ça saccade). */
+.vl-reviews-scroll {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.vl-reviews-scroll::-webkit-scrollbar {
+  display: none;
+}
 .vl-carousel-scroll > * {
   scroll-snap-align: start;
 }

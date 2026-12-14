@@ -79,6 +79,9 @@ for (const p of institutional.pages ?? []) {
   if (p && p.slug) add(`/${p.slug}`);
 }
 
+// Avis — /reviews (T6)
+add("/reviews");
+
 // ── Rendu sitemap.xml (CRLF) ────────────────────────────────────────────────
 const today = new Date().toISOString().slice(0, 10);
 const sorted = [...urls].sort();
