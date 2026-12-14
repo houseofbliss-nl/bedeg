@@ -63,6 +63,30 @@ export function Footer() {
               </li>
               <li>Courier delivery 30 min–2 hrs, or Australia Post.</li>
             </ul>
+            <p className="text-[12px] text-[#9CA3AF] pt-3">Delivery locations:</p>
+            <ul className="space-y-1 text-[12px] text-[#9CA3AF] pt-1 leading-relaxed">
+              {[
+                ["Sydney", "sydney"],
+                ["Melbourne", "melbourne"],
+                ["Brisbane", "brisbane"],
+                ["Perth", "perth"],
+                ["Adelaide", "adelaide"],
+                ["Canberra", "canberra"],
+                ["Gold Coast", "gold-coast"],
+                ["Hobart", "hobart"],
+                ["Darwin", "darwin"],
+              ].map(([label, slug]) => (
+                <li key={slug}>
+                  <Link
+                    to="/vape-shop/$slug"
+                    params={{ slug }}
+                    className="hover:text-[#FFC72C] transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* 2. Sign up and save — newsletter (champ email + bouton mail) */}

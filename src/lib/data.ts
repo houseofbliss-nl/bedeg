@@ -18,6 +18,7 @@ let metaPromise: Promise<CatalogueMeta> | null = null;
 const leafPromises = new Map<string, Promise<LeafFile | null>>();
 let searchPromise: Promise<SearchEntry[]> | null = null;
 let brandProductsPromise: Promise<BrandProductsData> | null = null;
+let cityPagesPromise: Promise<CityPagesData> | null = null;
 
 async function safeFetchJson<T>(url: string, fallback: T): Promise<T> {
   try {
@@ -72,6 +73,15 @@ export async function loadSearchIndex(): Promise<SearchEntry[]> {
     searchPromise = safeFetchJson<SearchEntry[]>(`${BASE}/search.json`, []);
   }
   return searchPromise;
+}
+
+export async function loadCityPages(): Promise<CityPagesData> {
+  if (!cityPagesPromise) {
+    cityPagesPromise = safeFetchJson<CityPagesData>(`${BASE}/city-pages.json`, {
+      cities: [],
+    });
+  }
+  return cityPagesPromise;
 }
 
 export async function searchProducts(query: string, limit = 20): Promise<SearchEntry[]> {

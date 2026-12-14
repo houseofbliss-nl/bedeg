@@ -115,6 +115,40 @@ export interface BrandProductsData {
   brands: BrandData[];
 }
 
+export interface CityHub {
+  id: string;
+  address: string;
+}
+
+export interface CityNearby {
+  city: string;
+  state: string;
+  slug: string;
+}
+
+export interface CityFaq {
+  q: string;
+  a: string;
+}
+
+export interface CityData {
+  slug: string;
+  city: string;
+  state: string;
+  address: string | null;
+  lat: number | null;
+  lng: number | null;
+  hubCount: number;
+  hubs: CityHub[];
+  nearby: CityNearby[];
+  intro: string;
+  faq: CityFaq[];
+}
+
+export interface CityPagesData {
+  cities: CityData[];
+}
+
 export interface ListItem {
   productId: string;
   quantity: number;

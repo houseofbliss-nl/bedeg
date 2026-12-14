@@ -77,6 +77,7 @@ function headMeta({
   hreflangPath,
   jsonld,
   noindex = false,
+  placename = "Australia",
 }) {
   const href = SITE + hreflangPath;
   const parts = [
@@ -87,7 +88,7 @@ function headMeta({
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(desc)}" />`,
     '<meta name="author" content="Vapor Lane" />',
-    '<meta name="geo.placename" content="Australia" />',
+    `<meta name="geo.placename" content="${esc(placename)}" />`,
     '<meta property="og:title" content="' + esc(title) + '" />',
     '<meta property="og:description" content="' + esc(desc) + '" />',
     '<meta property="og:type" content="website" />',
@@ -113,13 +114,13 @@ function headMeta({
   return parts.join("\n    ");
 }
 
-function buildPage({ title, desc, canonical, hreflangPath, jsonld, seoBlock, noindex }) {
+function buildPage({ title, desc, canonical, hreflangPath, jsonld, seoBlock, noindex, placename }) {
   const html = [
     "<!DOCTYPE html>",
     '<html lang="en-AU">',
     "  <head>",
     "    <script>document.documentElement.classList.add(\"js\")</script>",
-    "    " + headMeta({ title, desc, canonical, hreflangPath, jsonld, noindex }),
+    "    " + headMeta({ title, desc, canonical, hreflangPath, jsonld, noindex, placename }),
     "  </head>",
     "  <body>",
     '    <div id="root"></div>',
@@ -656,6 +657,123 @@ for (const b of brandProducts.brands) {
   nBrand++;
 }
 
+// ── Génération : villes (T3bis) ─────────────────────────────────────────────
+// Lit public/data/city-pages.json (généré par generate-city-data.mjs) + les
+// produits trending pour le bloc populaire. URLs /vape-shop/<ville>/.
+// LocalBusiness = Vape Shop avec les coordonnées/adresse RÉELLES du hub.
+function postalOf(address) {
+  const m = String(address || "").match(/(\d{4})\s*,?\s*Australia$/i);
+  return m ? m[1] : null;
+}
+function localBusinessLd(c) {
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": `${SITE}/vape-shop/${encodeURIComponent(c.slug)}/#localbusiness`,
+    name: "Vapor Lane",
+    url: `${SITE}/vape-shop/${encodeURIComponent(c.slug)}/`,
+    description: `Vape shop delivery in ${c.city}, ${c.state}. Vapes, e-liquids and accessories with fast courier delivery across Australia.`,
+    priceRange: "A$",
+    areaServed: "Australia",
+  };
+  if (c.address) {
+    ld.address = {
+      "@type": "PostalAddress",
+      streetAddress: c.address,
+      addressLocality: c.city,
+      addressRegion: c.state,
+      addressCountry: "AU",
+    };
+    const pc = postalOf(c.address);
+    if (pc) ld.address.postalCode = pc;
+  }
+  if (c.lat != null && c.lng != null) {
+    ld.geo = { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng };
+  }
+  return ld;
+}
+
+const trendingRaw = existsSync(join(PUBLIC_DATA, "trending.json"))
+  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "trending.json"), "utf8"))
+  : null;
+const trendingProducts = Array.isArray(trendingRaw)
+  ? trendingRaw
+  : (trendingRaw?.products ?? []);
+
+const cityPages = existsSync(join(PUBLIC_DATA, "city-pages.json"))
+  ? JSON.parse(readFileSync(join(PUBLIC_DATA, "city-pages.json"), "utf8"))
+  : { cities: [] };
+
+const POPULAR_COUNT = 8;
+let nCity = 0;
+for (const c of cityPages.cities ?? []) {
+  const cityUrl = `${SITE}/vape-shop/${encodeURIComponent(c.slug)}/`;
+  const popular = trendingProducts.slice(0, POPULAR_COUNT);
+
+  const nearbyHtml = c.nearby.length
+    ? `
+    <h2>Vape delivery nearby</h2>
+    <ul>
+      ${c.nearby
+        .map((n) => `<li><a href="${SITE}/vape-shop/${encodeURIComponent(n.slug)}/">Vape shop ${esc(n.city)}</a></li>`)
+        .join("\n      ")}
+    </ul>`
+    : "";
+  const popularHtml = popular.length
+    ? `
+    <h2>Popular products in ${esc(c.city)}</h2>
+    <ul>
+      ${popular
+        .map((p) => {
+          const price = fmtPrice(p.price_aud);
+          return `<li><a href="${SITE}/product/${encodeURIComponent(p.id)}/">${esc(p.name)}</a>${price ? ` — ${esc(price)}` : ""}</li>`;
+        })
+        .join("\n      ")}
+    </ul>`
+    : "";
+  const faqHtml = c.faq.length
+    ? `
+    <h2>Frequently asked questions</h2>
+    <ul>
+      ${c.faq
+        .map((f) => `<li><strong>${esc(f.q)}</strong><br />${esc(f.a)}</li>`)
+        .join("\n      ")}
+    </ul>`
+    : "";
+
+  const seoBlock = `
+  <section class="seo-block">
+    <h1>Vape Shop in ${esc(c.city)}, ${esc(c.state)} — Vapor Lane</h1>
+    <p>${esc(c.intro)}</p>
+    ${c.address ? `<p><strong>Local hub:</strong> ${esc(c.address)}</p>` : ""}
+    ${popularHtml}
+    ${nearbyHtml}
+    ${faqHtml}
+    <p><a href="${SITE}/brands/">Vape brands in Australia</a></p>
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+
+  const desc = `Vape shop in ${c.city}, ${c.state}. Vapes, e-liquids and accessories delivered fast by courier across Australia. ${c.intro.split(". ").slice(0, 1)}`;
+  writePage(
+    `vape-shop/${c.slug}/index.html`,
+    buildPage({
+      title: `Vape Shop in ${c.city}, ${c.state} | Vapor Lane`,
+      desc: desc.slice(0, 158),
+      canonical: cityUrl,
+      hreflangPath: `/vape-shop/${c.slug}/`,
+      placename: c.city,
+      jsonld: [
+        localBusinessLd(c),
+        breadcrumbLd(["Home", `Vape Shop ${c.city}`]),
+        ...(c.faq.length ? [faqLd(c.faq)] : []),
+      ],
+      seoBlock,
+    }),
+  );
+  nCity++;
+}
+
 // ── Génération : produits ───────────────────────────────────────────────────
 let nProd = 0;
 for (const s of search) {
@@ -713,4 +831,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nBrand} marques + ${nCity} villes + ${nProd} produits (CRLF)`);

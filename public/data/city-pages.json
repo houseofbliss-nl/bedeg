@@ -1,0 +1,669 @@
+{
+  "cities": [
+    {
+      "slug": "sydney",
+      "city": "Sydney",
+      "state": "NSW",
+      "address": "117 Clarence St, Sydney NSW 2000, Australia",
+      "lat": -33.8670946,
+      "lng": 151.2048423,
+      "hubCount": 25,
+      "hubs": [
+        {
+          "id": "vaporlane-sydney-cbd",
+          "address": "117 Clarence St, Sydney NSW 2000, Australia"
+        },
+        {
+          "id": "vaporlane-parramatta",
+          "address": "159 Church St, Parramatta NSW 2150, Australia"
+        },
+        {
+          "id": "vaporlane-blacktown",
+          "address": "6 Alpha St, Blacktown NSW 2148, Australia"
+        },
+        {
+          "id": "vaporlane-liverpool",
+          "address": "146 Macquarie St, Liverpool NSW 2170"
+        },
+        {
+          "id": "vaporlane-chatswood",
+          "address": "Freechoice Shop 33 Chatswood Interchange, 436 Victoria Ave, Chatswood NSW 2067, Australia"
+        },
+        {
+          "id": "vaporlane-bondi-junction",
+          "address": "9/157 Oxford St, Bondi Junction NSW 2022, Australia"
+        },
+        {
+          "id": "vaporlane-surry-hills",
+          "address": "74 Devonshire St, Surry Hills NSW 2010, Australia"
+        },
+        {
+          "id": "vaporlane-newtown",
+          "address": "215 King St, Newtown NSW 2042, Australia"
+        },
+        {
+          "id": "vaporlane-penrith",
+          "address": "133 Henry St, Penrith NSW 2750, Australia"
+        },
+        {
+          "id": "vaporlane-campbelltown",
+          "address": "42 Queen St, Campbelltown NSW 2560, Australia"
+        },
+        {
+          "id": "vaporlane-hornsby",
+          "address": "1/16 Hunter St, Hornsby NSW 2077, Australia"
+        },
+        {
+          "id": "vaporlane-miranda",
+          "address": "Westfield Miranda, Level 4/600 Kingsway, Miranda NSW 2228"
+        },
+        {
+          "id": "vaporlane-bondi-beach",
+          "address": "49 Francis St, Bondi Beach NSW 2026, Australia"
+        },
+        {
+          "id": "vaporlane-manly",
+          "address": "N Steyne, Manly NSW 2095, Australia"
+        },
+        {
+          "id": "vaporlane-cronulla",
+          "address": "1/57 Cronulla St, Cronulla NSW 2230, Australia"
+        },
+        {
+          "id": "vaporlane-neutral-bay",
+          "address": "116 Military Rd, Neutral Bay NSW 2089"
+        },
+        {
+          "id": "vaporlane-beverly-hills",
+          "address": "56 Kingsway, Beverly Hills NSW 2209, Australia"
+        },
+        {
+          "id": "vaporlane-cabramatta",
+          "address": "8 Dutton Ln, Cabramatta NSW 2166"
+        },
+        {
+          "id": "vaporlane-burwood",
+          "address": "234 Burwood Rd, Burwood NSW 2134, Australia"
+        },
+        {
+          "id": "vaporlane-hurstville",
+          "address": "Australia St, Hurstville NSW 2220, Australia"
+        },
+        {
+          "id": "vaporlane-strathfield",
+          "address": "Suite1/26A The Boulevarde, Strathfield NSW 2135, Australia"
+        },
+        {
+          "id": "vaporlane-epping",
+          "address": "28 Langston Pl, Epping NSW 2121"
+        },
+        {
+          "id": "vaporlane-castle-hill",
+          "address": "26B Old Northern Rd, Baulkham Hills NSW 2153, Australia"
+        },
+        {
+          "id": "vaporlane-mosman",
+          "address": "T9/3 Brady St, Mosman NSW 2088"
+        },
+        {
+          "id": "vaporlane-redfern",
+          "address": "158 Redfern St, Redfern NSW 2016, Australia"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Canberra",
+          "state": "ACT",
+          "slug": "canberra"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Sydney, NSW with fast courier delivery. Order the brands Australian vapers trust — IGET, Alibarbar, Geek Bar and more — with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Sydney?",
+          "a": "Yes — fast courier delivery across Sydney and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Sydney?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "melbourne",
+      "city": "Melbourne",
+      "state": "VIC",
+      "address": "1 Bank St, South Melbourne VIC 3205, Australia",
+      "lat": -37.8318754,
+      "lng": 144.9695071,
+      "hubCount": 25,
+      "hubs": [
+        {
+          "id": "vaporlane-melbourne-cbd",
+          "address": "1 Bank St, South Melbourne VIC 3205, Australia"
+        },
+        {
+          "id": "vaporlane-st-kilda",
+          "address": "117 Acland St, St Kilda VIC 3182"
+        },
+        {
+          "id": "vaporlane-richmond",
+          "address": "620 Victoria St, Richmond VIC 3121"
+        },
+        {
+          "id": "vaporlane-brunswick",
+          "address": "Sparta Pl, Brunswick VIC 3056"
+        },
+        {
+          "id": "vaporlane-fitzroy",
+          "address": "75 Rose St, Fitzroy VIC 3065"
+        },
+        {
+          "id": "vaporlane-south-yarra",
+          "address": "Toorak Rd, South Yarra VIC 3141"
+        },
+        {
+          "id": "vaporlane-carlton",
+          "address": "194 Elgin St, Carlton VIC 3053"
+        },
+        {
+          "id": "vaporlane-collingwood",
+          "address": "428 Smith St, Collingwood VIC 3066"
+        },
+        {
+          "id": "vaporlane-footscray",
+          "address": "18 Albert St, Footscray VIC 3011"
+        },
+        {
+          "id": "vaporlane-prahran",
+          "address": "28 Regent St, Prahran VIC 3181"
+        },
+        {
+          "id": "vaporlane-dandenong",
+          "address": "McCrae St, Dandenong VIC 3175"
+        },
+        {
+          "id": "vaporlane-frankston",
+          "address": "330 Cranbourne Rd, Frankston VIC 3199"
+        },
+        {
+          "id": "vaporlane-box-hill",
+          "address": "1 Main St, Box Hill VIC 3128"
+        },
+        {
+          "id": "vaporlane-glen-waverley",
+          "address": "Ground Floor of Novotel, 285 Springvale Rd, Glen Waverley VIC 3150"
+        },
+        {
+          "id": "vaporlane-werribee",
+          "address": "143/145 Watton St, Werribee VIC 3030"
+        },
+        {
+          "id": "vaporlane-doncaster",
+          "address": "690 Doncaster Rd, Doncaster VIC 3108"
+        },
+        {
+          "id": "vaporlane-preston",
+          "address": "High St, Preston VIC 3072"
+        },
+        {
+          "id": "vaporlane-bundoora",
+          "address": "Bundoora Square, Bundoora VIC 3083"
+        },
+        {
+          "id": "vaporlane-cheltenham",
+          "address": "1239 Nepean Hwy, Cheltenham VIC 3192"
+        },
+        {
+          "id": "vaporlane-fountain-gate",
+          "address": "Shop 2107/352 Princes Hwy, Narre Warren VIC 3805"
+        },
+        {
+          "id": "vaporlane-moonee-ponds",
+          "address": "Central, Homer St &, Eddy St, Moonee Ponds VIC 3039"
+        },
+        {
+          "id": "vaporlane-hawthorn",
+          "address": "742 Toorak Rd, Hawthorn East VIC 3123"
+        },
+        {
+          "id": "vaporlane-kew",
+          "address": "Cotham Rd &, High St, Kew VIC 3101"
+        },
+        {
+          "id": "vaporlane-balaclava",
+          "address": "208-218 Carlisle St, Balaclava VIC 3183"
+        },
+        {
+          "id": "vaporlane-port-melbourne",
+          "address": "Melbourne Pl, Port Melbourne VIC 3004, Australia"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Adelaide",
+          "state": "SA",
+          "slug": "adelaide"
+        },
+        {
+          "city": "Hobart",
+          "state": "TAS",
+          "slug": "hobart"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Melbourne, VIC with fast courier delivery. From disposables to pods and e-liquids, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Melbourne?",
+          "a": "Yes — fast courier delivery across Melbourne and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Melbourne?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "brisbane",
+      "city": "Brisbane",
+      "state": "QLD",
+      "address": "102 Adelaide St, Brisbane City QLD 4000, Australia",
+      "lat": -27.4682203,
+      "lng": 153.0247892,
+      "hubCount": 15,
+      "hubs": [
+        {
+          "id": "vaporlane-brisbane-cbd",
+          "address": "102 Adelaide St, Brisbane City QLD 4000, Australia"
+        },
+        {
+          "id": "vaporlane-fortitude-valley",
+          "address": "159 Wickham St, Fortitude Valley QLD 4006, Australia"
+        },
+        {
+          "id": "vaporlane-south-brisbane",
+          "address": "Melbourne St, South Brisbane QLD 4101, Australia"
+        },
+        {
+          "id": "vaporlane-chermside",
+          "address": "Gympie Rd, Chermside QLD 4032"
+        },
+        {
+          "id": "vaporlane-indooroopilly",
+          "address": "322 Moggill Rd, Indooroopilly QLD 4068"
+        },
+        {
+          "id": "vaporlane-carindale",
+          "address": "Unit 2/61 Scrub Rd, Carindale QLD 4152"
+        },
+        {
+          "id": "vaporlane-mount-gravatt",
+          "address": "55 Creek Rd, Mount Gravatt QLD 4122"
+        },
+        {
+          "id": "vaporlane-toowong",
+          "address": "9 Sherwood Road GA39 TOOWONG VILLAGE, Toowong QLD 4066"
+        },
+        {
+          "id": "vaporlane-newstead",
+          "address": "1/142 Breakfast Creek Rd, Newstead QLD 4006"
+        },
+        {
+          "id": "vaporlane-kangaroo-point",
+          "address": "411 Main St, Kangaroo Point QLD 4169"
+        },
+        {
+          "id": "vaporlane-woolloongabba",
+          "address": "264 Ipswich Rd, Woolloongabba QLD 4102"
+        },
+        {
+          "id": "vaporlane-hamilton",
+          "address": "39 Hercules St, Hamilton QLD 4007"
+        },
+        {
+          "id": "vaporlane-west-end",
+          "address": "8 Vulture St, West End QLD 4101, Australia"
+        },
+        {
+          "id": "vaporlane-coorparoo",
+          "address": "300 Old Cleveland Rd, Coorparoo QLD 4151"
+        },
+        {
+          "id": "vaporlane-upper-mount-gravatt",
+          "address": "Logan Rd, Upper Mount Gravatt QLD 4122"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Gold Coast",
+          "state": "QLD",
+          "slug": "gold-coast"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Brisbane, QLD with fast courier delivery. Stock the brands Australian vapers trust, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Brisbane?",
+          "a": "Yes — fast courier delivery across Brisbane and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Brisbane?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "perth",
+      "city": "Perth",
+      "state": "WA",
+      "address": "111 St Georges Terrace, Perth WA 6000, Australia",
+      "lat": -31.9548083,
+      "lng": 115.8559284,
+      "hubCount": 12,
+      "hubs": [
+        {
+          "id": "vaporlane-perth-cbd",
+          "address": "111 St Georges Terrace, Perth WA 6000, Australia"
+        },
+        {
+          "id": "vaporlane-fremantle",
+          "address": "7/195 Hampton Rd, South Fremantle WA 6162"
+        },
+        {
+          "id": "vaporlane-scarborough",
+          "address": "Luna Maxi Mart Shopping Centre, 6 Scarborough Beach Rd, Scarborough WA 6019"
+        },
+        {
+          "id": "vaporlane-northbridge",
+          "address": "163 James St, Northbridge WA 6003"
+        },
+        {
+          "id": "vaporlane-joondalup",
+          "address": "3 Sundew Rise, Joondalup WA 6027"
+        },
+        {
+          "id": "vaporlane-midland",
+          "address": "307 Great Eastern Hwy, Midland WA 6056"
+        },
+        {
+          "id": "vaporlane-rockingham",
+          "address": "1 Council Ave, Rockingham WA 6168"
+        },
+        {
+          "id": "vaporlane-subiaco",
+          "address": "531 Hay St, Subiaco WA 6008"
+        },
+        {
+          "id": "vaporlane-cannington",
+          "address": "100 George Way, Cannington WA 6107, Australia"
+        },
+        {
+          "id": "vaporlane-mirrabooka",
+          "address": "43 Yirrigan Dr, Mirrabooka WA 6061"
+        },
+        {
+          "id": "vaporlane-morley",
+          "address": "243-253 Walter Rd W, Morley WA 6062"
+        },
+        {
+          "id": "vaporlane-mandurah",
+          "address": "4 Zephyr Mews, Mandurah WA 6210"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Adelaide",
+          "state": "SA",
+          "slug": "adelaide"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Perth, WA with fast courier delivery. Disposables, pods, e-liquids and more, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Perth?",
+          "a": "Yes — fast courier delivery across Perth and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Perth?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "adelaide",
+      "city": "Adelaide",
+      "state": "SA",
+      "address": "122 Gouger St, Adelaide SA 5000, Australia",
+      "lat": -34.9305671,
+      "lng": 138.5912769,
+      "hubCount": 10,
+      "hubs": [
+        {
+          "id": "vaporlane-adelaide-cbd",
+          "address": "122 Gouger St, Adelaide SA 5000, Australia"
+        },
+        {
+          "id": "vaporlane-glenelg",
+          "address": "Partridge Street &, Bath St, Glenelg South SA 5045"
+        },
+        {
+          "id": "vaporlane-norwood",
+          "address": "177-197 The Parade, Norwood SA 5067"
+        },
+        {
+          "id": "vaporlane-port-adelaide",
+          "address": "178 St Vincent St, Port Adelaide SA 5015"
+        },
+        {
+          "id": "vaporlane-marion",
+          "address": "750 Marion Rd, Marion SA 5043"
+        },
+        {
+          "id": "vaporlane-tea-tree-gully",
+          "address": "1362 North East Road, Tea Tree Gully SA 5091"
+        },
+        {
+          "id": "vaporlane-elizabeth",
+          "address": "1 Philip Hwy, Elizabeth SA 5112"
+        },
+        {
+          "id": "vaporlane-morphett-vale",
+          "address": "Cnr Bains & Panalatinga Rds, Morphett Vale SA 5162"
+        },
+        {
+          "id": "vaporlane-salisbury",
+          "address": "Corner Saints Road &, Main N Rd, Salisbury Plain SA 5109"
+        },
+        {
+          "id": "vaporlane-unley",
+          "address": "204 Unley Rd, Unley SA 5061"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Melbourne",
+          "state": "VIC",
+          "slug": "melbourne"
+        },
+        {
+          "city": "Perth",
+          "state": "WA",
+          "slug": "perth"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Adelaide, SA with fast courier delivery. Stock the brands Australian vapers trust, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Adelaide?",
+          "a": "Yes — fast courier delivery across Adelaide and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Adelaide?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "canberra",
+      "city": "Canberra",
+      "state": "ACT",
+      "address": "148 Bunda St, Canberra ACT 2601, Australia",
+      "lat": -35.2796477,
+      "lng": 149.1355312,
+      "hubCount": 5,
+      "hubs": [
+        {
+          "id": "vaporlane-canberra-cbd",
+          "address": "148 Bunda St, Canberra ACT 2601, Australia"
+        },
+        {
+          "id": "vaporlane-belconnen",
+          "address": "Abode Belconnen, 3 Grazier La, Belconnen ACT 2617"
+        },
+        {
+          "id": "vaporlane-woden",
+          "address": "98 Corinna St, Phillip ACT 2606"
+        },
+        {
+          "id": "vaporlane-tuggeranong",
+          "address": "5 Kingscote Cres, Bonython ACT 2905"
+        },
+        {
+          "id": "vaporlane-gungahlin",
+          "address": "Gungahlin Pl, Gungahlin ACT 2912"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Sydney",
+          "state": "NSW",
+          "slug": "sydney"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Canberra, ACT with fast courier delivery. From disposables to pods and e-liquids, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Canberra?",
+          "a": "Yes — fast courier delivery across Canberra and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Canberra?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "gold-coast",
+      "city": "Gold Coast",
+      "state": "QLD",
+      "address": "3/3290 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia",
+      "lat": -28.0084524,
+      "lng": 153.4294084,
+      "hubCount": 5,
+      "hubs": [
+        {
+          "id": "vaporlane-surfers-paradise",
+          "address": "3/3290 Surfers Paradise Blvd, Surfers Paradise QLD 4217, Australia"
+        },
+        {
+          "id": "vaporlane-southport",
+          "address": "515 Olsen Ave, Southport QLD 4215, Australia"
+        },
+        {
+          "id": "vaporlane-broadbeach",
+          "address": "Broadbeach Blvd, Broadbeach QLD 4218, Australia"
+        },
+        {
+          "id": "vaporlane-burleigh-heads",
+          "address": "25 The Esplanade, Burleigh Heads QLD 4218, Australia"
+        },
+        {
+          "id": "vaporlane-coolangatta",
+          "address": "Shop 14/52/58 Marine Parade, Coolangatta QLD 4225"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Brisbane",
+          "state": "QLD",
+          "slug": "brisbane"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across the Gold Coast, QLD with fast courier delivery. Stock the brands Australian vapers trust, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes on the Gold Coast?",
+          "a": "Yes — fast courier delivery across the Gold Coast and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock on the Gold Coast?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "hobart",
+      "city": "Hobart",
+      "state": "TAS",
+      "address": "111 Macquarie St, Hobart TAS 7000, Australia",
+      "lat": -42.8830657,
+      "lng": 147.3290297,
+      "hubCount": 2,
+      "hubs": [
+        {
+          "id": "vaporlane-hobart-cbd",
+          "address": "111 Macquarie St, Hobart TAS 7000, Australia"
+        },
+        {
+          "id": "vaporlane-sandy-bay",
+          "address": "Corner of TT Flynn Street and, 2 Churchill Ave, Sandy Bay TAS 7005"
+        }
+      ],
+      "nearby": [
+        {
+          "city": "Melbourne",
+          "state": "VIC",
+          "slug": "melbourne"
+        }
+      ],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Hobart, TAS with fast courier delivery. Disposables, pods, e-liquids and more, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Hobart?",
+          "a": "Yes — fast courier delivery across Hobart and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Hobart?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    },
+    {
+      "slug": "darwin",
+      "city": "Darwin",
+      "state": "NT",
+      "address": "Westlane Arcade, 3/27 The Mall, Darwin City NT 0800, Australia",
+      "lat": -12.4643224,
+      "lng": 130.8427836,
+      "hubCount": 1,
+      "hubs": [
+        {
+          "id": "vaporlane-darwin-city",
+          "address": "Westlane Arcade, 3/27 The Mall, Darwin City NT 0800, Australia"
+        }
+      ],
+      "nearby": [],
+      "intro": "Vapor Lane delivers vapes, e-liquids and accessories across Darwin, NT with fast courier delivery. Stock the brands Australian vapers trust, with a minimum order of A$100.",
+      "faq": [
+        {
+          "q": "Does Vapor Lane deliver vapes in Darwin?",
+          "a": "Yes — fast courier delivery across Darwin and all of Australia, with a minimum order of A$100."
+        },
+        {
+          "q": "Which brands does Vapor Lane stock in Darwin?",
+          "a": "IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more — plus pods, mods and e-liquids."
+        }
+      ]
+    }
+  ]
+}

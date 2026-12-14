@@ -67,6 +67,12 @@ for (const b of brands) {
   if (b && b.slug) add(`/brands/${b.slug}`);
 }
 
+// Villes dédiées — /vape-shop/<slug>/ (T3bis, Option B, 9 capitales/CBD)
+const cityPages = readJson(join(PUBLIC_DATA, "city-pages.json"));
+for (const c of cityPages.cities ?? []) {
+  if (c && c.slug) add(`/vape-shop/${c.slug}`);
+}
+
 // ── Rendu sitemap.xml (CRLF) ────────────────────────────────────────────────
 const today = new Date().toISOString().slice(0, 10);
 const sorted = [...urls].sort();

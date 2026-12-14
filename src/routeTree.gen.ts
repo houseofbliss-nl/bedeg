@@ -14,6 +14,7 @@ import { Route as MyListRouteImport } from './routes/my-list'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ProductsIndexRouteImport } from './routes/products.index'
 import { Route as BrandsIndexRouteImport } from './routes/brands.index'
+import { Route as VapeShopSlugRouteImport } from './routes/vape-shop.$slug'
 import { Route as ProductsCategoryRouteImport } from './routes/products.$category'
 import { Route as ProductIdRouteImport } from './routes/product.$id'
 import { Route as BrandsSlugRouteImport } from './routes/brands.$slug'
@@ -43,6 +44,11 @@ const BrandsIndexRoute = BrandsIndexRouteImport.update({
   path: '/brands/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VapeShopSlugRoute = VapeShopSlugRouteImport.update({
+  id: '/vape-shop/$slug',
+  path: '/vape-shop/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProductsCategoryRoute = ProductsCategoryRouteImport.update({
   id: '/products/$category',
   path: '/products/$category',
@@ -66,6 +72,7 @@ export interface FileRoutesByFullPath {
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
+  '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands/': typeof BrandsIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
@@ -76,6 +83,7 @@ export interface FileRoutesByTo {
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
+  '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands': typeof BrandsIndexRoute
   '/products': typeof ProductsIndexRoute
 }
@@ -87,6 +95,7 @@ export interface FileRoutesById {
   '/brands/$slug': typeof BrandsSlugRoute
   '/product/$id': typeof ProductIdRoute
   '/products/$category': typeof ProductsCategoryRoute
+  '/vape-shop/$slug': typeof VapeShopSlugRoute
   '/brands/': typeof BrandsIndexRoute
   '/products/': typeof ProductsIndexRoute
 }
@@ -99,6 +108,7 @@ export interface FileRouteTypes {
     | '/brands/$slug'
     | '/product/$id'
     | '/products/$category'
+    | '/vape-shop/$slug'
     | '/brands/'
     | '/products/'
   fileRoutesByTo: FileRoutesByTo
@@ -109,6 +119,7 @@ export interface FileRouteTypes {
     | '/brands/$slug'
     | '/product/$id'
     | '/products/$category'
+    | '/vape-shop/$slug'
     | '/brands'
     | '/products'
   id:
@@ -119,6 +130,7 @@ export interface FileRouteTypes {
     | '/brands/$slug'
     | '/product/$id'
     | '/products/$category'
+    | '/vape-shop/$slug'
     | '/brands/'
     | '/products/'
   fileRoutesById: FileRoutesById
@@ -130,6 +142,7 @@ export interface RootRouteChildren {
   BrandsSlugRoute: typeof BrandsSlugRoute
   ProductIdRoute: typeof ProductIdRoute
   ProductsCategoryRoute: typeof ProductsCategoryRoute
+  VapeShopSlugRoute: typeof VapeShopSlugRoute
   BrandsIndexRoute: typeof BrandsIndexRoute
   ProductsIndexRoute: typeof ProductsIndexRoute
 }
@@ -171,6 +184,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BrandsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/vape-shop/$slug': {
+      id: '/vape-shop/$slug'
+      path: '/vape-shop/$slug'
+      fullPath: '/vape-shop/$slug'
+      preLoaderRoute: typeof VapeShopSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/products/$category': {
       id: '/products/$category'
       path: '/products/$category'
@@ -202,6 +222,7 @@ const rootRouteChildren: RootRouteChildren = {
   BrandsSlugRoute: BrandsSlugRoute,
   ProductIdRoute: ProductIdRoute,
   ProductsCategoryRoute: ProductsCategoryRoute,
+  VapeShopSlugRoute: VapeShopSlugRoute,
   BrandsIndexRoute: BrandsIndexRoute,
   ProductsIndexRoute: ProductsIndexRoute,
 }
