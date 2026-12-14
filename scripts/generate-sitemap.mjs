@@ -49,17 +49,15 @@ for (const p of search) {
   if (p && p.id) add(`/product/${p.id}`);
 }
 
-// Catégories / sous-catégories — meta.json
+// Catégories — meta.json.
+// ⚠️ SEULEMENT les 10 catégories de niveau racine `/products/<slug>/` :
+// les sous-catégories sont routées en query string (`?sub=`), et un fichier
+// statique ne peut pas servir de contenu distinct selon le query string (CF
+// ignore le query string pour la résolution de fichier → duplicate content).
+// Elles restent accessibles via la SPA et via les liens de la page picker.
 const meta = readJson(join(PUBLIC_DATA, "meta.json"));
 for (const cat of meta.categories ?? []) {
   add(`/products/${cat.slug}`);
-  for (const sub of cat.subcategories ?? []) {
-    // sous-catégorie (avec file propre ou leaf) → path ?sub=
-    add(`/products/${cat.slug}?sub=${encodeURIComponent(sub.slug)}`);
-    for (const ss of sub.sub_subcategories ?? []) {
-      add(`/products/${cat.slug}?sub=${encodeURIComponent(sub.slug)}&subsub=${encodeURIComponent(ss.slug)}`);
-    }
-  }
 }
 
 // Marques

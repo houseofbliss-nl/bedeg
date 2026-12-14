@@ -382,6 +382,123 @@ writePage(
   }),
 );
 
+// ── Génération : catégories (T2) ─────────────────────────────────────────────
+// Seulement les 10 catégories de niveau racine `/products/<slug>/` (voir note
+// generate-sitemap : les sous-catégories ?sub= ne peuvent pas être servies
+// distinctement en statique).
+//  - leaf (cat.file) → ItemList produits + cartes
+//  - picker (pas de file) → ItemList de sous-catégories (liens ?sub=/?subsub=)
+function itemListLd(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.name,
+      url: it.url,
+    })),
+  };
+}
+
+function loadLeafProducts(file) {
+  if (!file) return [];
+  try {
+    const leaf = readJson(join(PUBLIC_DATA, file));
+    return leaf.products ?? [];
+  } catch {
+    return [];
+  }
+}
+
+let nCat = 0;
+for (const cat of meta.categories ?? []) {
+  const slug = cat.slug;
+  const label = cat.label || slug;
+  const catUrl = `${SITE}/products/${encodeURIComponent(slug)}/`;
+
+  // ── Leaf : ItemList produits (jusqu'à 50 comme la SPA) ──
+  if (cat.file) {
+    const products = loadLeafProducts(cat.file);
+    const items = products.slice(0, 50).map((p) => ({
+      name: p.name,
+      url: `${SITE}/product/${encodeURIComponent(p.id)}/`,
+    }));
+    const priceHint = products[0]?.price_aud != null ? fmtPrice(products[0].price_aud) : null;
+    const seoBlock = `
+  <section class="seo-block">
+    <h1>${esc(label)} | Vapor Lane Australia</h1>
+    <p>Shop ${products.length} ${esc(label)} products at Vapor Lane. ${priceHint ? `From ${esc(priceHint)}. ` : ""}Fast courier delivery across Australia.</p>
+    <ul>
+      ${products
+        .slice(0, 50)
+        .map(
+          (p) =>
+            `<li><a href="${SITE}/product/${encodeURIComponent(p.id)}/">${esc(p.name)}</a></li>`,
+        )
+        .join("\n      ")}
+    </ul>
+    ${products.length > 50 ? `<p><a href="${catUrl}">View all ${products.length} ${esc(label)} products</a></p>` : ""}
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+    writePage(
+      `products/${slug}/index.html`,
+      buildPage({
+        title: `${label} | Vapor Lane Australia`,
+        desc: `Shop ${products.length} ${label.toLowerCase()} products at Vapor Lane. Fast courier delivery across Australia.`,
+        canonical: catUrl,
+        hreflangPath: `/products/${slug}/`,
+        jsonld: [
+          itemListLd(items),
+          breadcrumbLd(["Home", label]),
+        ],
+        seoBlock,
+      }),
+    );
+    nCat++;
+    continue;
+  }
+
+  // ── Picker : ItemList de sous-catégories (liens ?sub=) ──
+  const subs = (cat.subcategories ?? []).map((s) => ({
+    name: s.label || s.slug,
+    url: `${catUrl}?sub=${encodeURIComponent(s.slug)}`,
+    count: s.count ?? 0,
+  }));
+  const seoBlock = `
+  <section class="seo-block">
+    <h1>${esc(label)} | Vapor Lane Australia</h1>
+    <p>Browse ${cat.count ?? 0} ${esc(label.toLowerCase())} products at Vapor Lane, fast courier delivery across Australia.</p>
+    <h2>Categories</h2>
+    <ul>
+      ${subs
+        .map(
+          (s) =>
+            `<li><a href="${esc(s.url)}">${esc(s.name)} (${s.count})</a></li>`,
+        )
+        .join("\n      ")}
+    </ul>
+    <p><a href="${SITE}/">Vapor Lane</a></p>
+  </section>
+`;
+  writePage(
+    `products/${slug}/index.html`,
+    buildPage({
+      title: `${label} | Vapor Lane Australia`,
+      desc: `Browse ${cat.count ?? 0} ${label.toLowerCase()} products at Vapor Lane. Fast courier delivery across Australia.`,
+      canonical: catUrl,
+      hreflangPath: `/products/${slug}/`,
+      jsonld: [
+        itemListLd(subs.map((s) => ({ name: s.name, url: s.url }))),
+        breadcrumbLd(["Home", label]),
+      ],
+      seoBlock,
+    }),
+  );
+  nCat++;
+}
+
 // ── Génération : produits ───────────────────────────────────────────────────
 let nProd = 0;
 for (const s of search) {
@@ -439,4 +556,4 @@ for (const s of search) {
   nProd++;
 }
 
-console.log(`prerender : home + ${nProd} produits (CRLF)`);
+console.log(`prerender : home + ${nCat} categories + ${nProd} produits (CRLF)`);
