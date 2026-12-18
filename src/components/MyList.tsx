@@ -15,8 +15,8 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 export function MyList() {
   const { items, setQuantity, remove } = useMyList();
   const [products, setProducts] = useState<Product[]>([]);
-  // Adresse + email saisis sur le panier : persistés et inclus dans le
-  // message Telegram envoyé directement au clic sur Checkout (plus de page
+  // Adresse + email saisis sur le panier : persistés et inclus dans la
+  // commande envoyée au clic sur Checkout (plus de page
   // /order-summary intermédiaire).
   const [deliveryAddress, setDeliveryAddress] = useState(() => {
     try {
@@ -545,7 +545,7 @@ export function MyList() {
                 />
               </div>
 
-              {/* ── Delivery method (choix conservé, l'envoi va DIRECTEMENT sur Telegram) ── */}
+              {/* ── Delivery method (choix conservé, envoyé avec la commande) ── */}
               <div className="mt-4 bg-[#1C1C24] rounded-[14px] px-4 py-4 space-y-2">
                 <p className="text-[13px] font-extrabold text-[#F4F4F5]">Choose delivery method</p>
                 <div className="grid grid-cols-2 gap-2">

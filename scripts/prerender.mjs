@@ -866,9 +866,9 @@ let nInst = 0;
         .join("\n      ")}
     </ul>`
       : "";
-    const contactHtml = page.contact
+    const contactHtml = slug === "contact"
       ? `
-    <p><strong>Telegram:</strong> <a href="${esc(page.contact.telegram)}">${esc(page.contact.telegramHandle)}</a></p>`
+    <p><strong>Live chat:</strong> available 24/7 on the site.</p>`
       : "";
 
     const seoBlock = `
@@ -888,7 +888,7 @@ let nInst = 0;
       const contactPoint = {
         "@type": "ContactPoint",
         contactType: "customer support",
-        url: page.contact?.telegram,
+        url: SITE + "/contact",
         availableLanguage: ["en-AU"],
         areaServed: "AU",
       };

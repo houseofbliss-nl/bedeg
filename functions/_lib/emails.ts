@@ -16,7 +16,6 @@ import type { Order } from "./types";
 import { INSURANCE_AUD } from "./types";
 
 export const TRACK_URL = "https://puffstorea420.shop/track";
-export const SHOP_TG = "@Storea420";
 
 /**
  * Bloc récapitulatif des produits + totaux (base commune aux 5 emails).
@@ -63,7 +62,7 @@ function shell(o: Order, body: string): string {
     `</div>` +
     `<div style="padding:26px 30px">${body}</div>` +
     `<div style="padding:20px 30px;background:#f6f7f9;border-top:1px solid #e5e7eb">` +
-    `<p style="color:#555;font-size:13px;margin:0">Questions? Reply to this email — a real person at Vapor Lane will get back to you, or message ${tg(SHOP_TG)}.</p>` +
+    `<p style="color:#555;font-size:13px;margin:0">Questions? Reply to this email — a real person at Vapor Lane will get back to you.</p>` +
     `</div></div>` +
     `</body></html>`
   );
@@ -133,16 +132,13 @@ const oskoNote = () =>
   `Description: Osko<br>` +
   `Reference: OSKO</p>`;
 
-/** Lien cliquable vers le chat Telegram du shop — utilisé dans TOUS les emails. */
-const tg = (label: string) =>
-  `<a href="https://t.me/Storea420" target="_blank" rel="noopener" style="color:#2d1f8f;text-decoration:underline">${label}</a>`;
 
 /**
  * ② Instructions de paiement — envoyée MANUELLEMENT par l'admin (comptes rotatifs).
  * Libellé VALIDÉ (20/11) : sections SÉPARÉES ① PayID · ② Bank Transfer ·
  * ③ Crypto (bloc à part "save 15%", ⚠️ réseaux BTC/USDT), ⏰ délai 30 min
  * justifié par la disponibilité du stock, ✅ capture d'écran + nom du compte
- * émetteur, contact t.me/Storea420, "paiement confirmé = dispatch immédiat".
+ * émetteur, contact par réponse au message, "paiement confirmé = dispatch immédiat".
  * JAMAIS de $300. C'est LE PREMIER message reçu par le client (l'email auto ①
  * a été supprimé) : seule l'admin peut déclencher cet envoi depuis sa page.
  */
@@ -426,7 +422,7 @@ export function emailDeparture(
         `Crypto payments are handled in two separate networks. Send on the correct network only — funds sent on the wrong network can be lost.\n\n`
       : "") +
     `The courier carries the A$${INSURANCE_AUD.toFixed(2)} refund with them at delivery.\n\n` +
-    `Questions? Reply to this message — a real person at Vapor Lane will get back to you, or message ${SHOP_TG}: https://t.me/Storea420`;
+    `Questions? Reply to this message — a real person at Vapor Lane will get back to you.`;
   return {
     subject: `${o.id} is out for delivery — courier deposit A$${INSURANCE_AUD}`,
     html: shell(o, body),
@@ -467,7 +463,7 @@ export function emailCancelled(o: Order): { subject: string; html: string; text:
       ? `<p style="color:#666;font-size:14px;margin:0 0 8px">No payment is needed — if you already sent one, it will be returned.</p>`
       : `<p style="color:#666;font-size:14px;margin:0 0 8px">No payment was made, so there's nothing to refund.</p>`) +
     refundLine +
-    `<p style="color:#666;font-size:14px;margin:0">If anything looks wrong, reply to this email or message ${tg("t.me/Storea420")} — a real person will sort it out.</p>`;
+    `<p style="color:#666;font-size:14px;margin:0">If anything looks wrong, reply to this email — a real person will sort it out.</p>`;
   const text =
     `Your order ${o.id} was cancelled\n\n` +
     `Hi${o.customerName ? " " + o.customerName.split(" ")[0] : ""}, your order ${o.id} has been cancelled.\n` +
@@ -475,7 +471,7 @@ export function emailCancelled(o: Order): { subject: string; html: string; text:
       ? `No payment is needed — if you already sent one, it will be returned.\n`
       : `No payment was made, so there's nothing to refund.\n`) +
     (paid ? `We'll arrange a refund of ${fmtAud(o.totalAud)} back to the account you paid from.\n\n` : `\n`) +
-    `If anything looks wrong, reply to this message or message ${SHOP_TG} at https://t.me/Storea420 — a real person will sort it out.`;
+    `If anything looks wrong, reply to this message — a real person will sort it out.`;
   return {
     subject: `Your order ${o.id} was cancelled — Vapor Lane`,
     html: shell(o, body),

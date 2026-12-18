@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ChevronDown, Minus, Send, X } from "lucide-react";
+import { ChevronDown, Minus, MessageCircle, X } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { useMyList } from "@/lib/storage";
-import { TELEGRAM_HANDLE, buildTelegramUrl, buildTelegramMessage } from "@/lib/telegram";
+import { openChat } from "@/lib/chat";
 import {
   MORE_NAV,
   VAPE_STORE_NAV,
@@ -18,7 +18,7 @@ import {
  * titres gras uppercase, icône chevron (↓ fermé / − ouvert), aucun visuel.
  * Structure = MÊME source que le header (shopNav.ts) : groupe VAPE STORE
  * (types d'appareils) puis MORE PRODUCTS (rayons dérivés), jamais le libellé
- * racine en double. Tête = logo + fermeture, pied = contact Telegram.
+ * racine en double. Tête = logo + fermeture, pied = contact Live chat.
  */
 
 const navBranch = (item: NavItem): item is NavBranch =>
@@ -189,23 +189,22 @@ export function Sidebar({
           </ul>
         </nav>
 
-        {/* Pied : contact Telegram */}
+        {/* Pied : contact Live chat */}
         <div className="border-t border-[#26262E] px-4 py-4">
-          <a
-            href={buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 p-4 bg-[#1C1C24]"
+          <button
+            type="button"
+            onClick={openChat}
+            className="flex items-center gap-3 p-4 bg-[#1C1C24] w-full"
           >
             <div className="h-10 w-10 rounded-full bg-[#FFC72C] flex items-center justify-center text-[#0B0B0F] shrink-0">
-              <Send className="h-5 w-5" strokeWidth={1.75} />
+              <MessageCircle className="h-5 w-5" strokeWidth={1.75} />
             </div>
             <div className="min-w-0">
               <p className="text-[11px] text-[#9CA3AF]">Contact us on</p>
-              <p className="text-sm font-bold leading-tight text-[#F4F4F5]">Telegram</p>
+              <p className="text-sm font-bold leading-tight text-[#F4F4F5]">Live chat</p>
               <p className="text-[11px] text-[#9CA3AF]">We reply fast 24/7</p>
             </div>
-          </a>
+          </button>
         </div>
       </SheetContent>
     </Sheet>

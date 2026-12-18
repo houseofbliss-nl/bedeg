@@ -1,6 +1,6 @@
-import { Mail } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import { buildTelegramUrl, TELEGRAM_HANDLE } from "@/lib/telegram";
+import { openChat } from "@/lib/chat";
 
 /*
  * Footer façon auvaper — transposé de la source (06/12, homepage, <footer
@@ -10,12 +10,9 @@ import { buildTelegramUrl, TELEGRAM_HANDLE } from "@/lib/telegram";
  *    Contact US / Sign up and save (texte + champ email + bouton mail) / WARNING.
  *  - ligne légale (`footer__content-bottom`) : Terms | Privacy | Shipping | Return.
  *  - copyright © <année> MARQUE.
- * Contenu 100 % véridique (canal réel = Telegram @Storea420, pas de numéros
+ * Contenu 100 % véridique (canal réel = live chat du site, pas de numéros
  * inventés) ; orange auvaper → or #FFC72C.
  */
-
-/** Ouvrir Telegram avec un message pré-rempli (canal réel de commande/support). */
-const tgLink = (text: string) => buildTelegramUrl(text, TELEGRAM_HANDLE);
 
 export function Footer() {
   return (
@@ -35,16 +32,15 @@ export function Footer() {
             </h3>
             <ul className="space-y-1.5 text-[13px] text-[#9CA3AF] leading-relaxed">
               <li>
-                <a
-                  href={tgLink("Hi! I have a question about Vapor Lane.")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#FFC72C] transition-colors"
+                <button
+                  type="button"
+                  onClick={openChat}
+                  className="inline-flex items-center gap-1.5 hover:text-[#FFC72C] transition-colors"
                 >
-                  Telegram: @{TELEGRAM_HANDLE}
-                </a>
+                  <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
+                  Live chat — we reply 24/7.
+                </button>
               </li>
-              <li>Live chat — we reply 24/7.</li>
               <li>
                 <Link
                   to="/track"
@@ -121,16 +117,15 @@ export function Footer() {
                   className="w-full flex-1 px-2 text-[13px] text-[#F4F4F5] bg-transparent outline-none"
                 />
               </div>
-              <a
-                href={tgLink("Hi! I'd like to sign up for the Vapor Lane newsletter and get exclusive offers.")}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={openChat}
                 aria-label="Subscribe"
                 className="shrink-0 inline-flex h-11 items-center justify-center gap-2 bg-[#FFC72C] text-[#0B0B0F] px-4 text-[13px] font-semibold hover:opacity-90 transition-opacity"
               >
                 <Mail className="h-4 w-4" strokeWidth={2} />
                 Subscribe
-              </a>
+              </button>
             </div>
           </div>
 

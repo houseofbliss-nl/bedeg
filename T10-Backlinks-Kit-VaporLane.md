@@ -2,17 +2,17 @@
 
 > C'est VOUS qui soumettez sur chaque plateforme. Je prépare ici tout le matériel prêt à copier-coller.
 > Règle absolue : **aucun de ces textes ne doit être recopié du site** (pas de duplicate content — leçon VapeSpot).
-> Chaque article/bio repart d'un angle différent, toujours à l'image de Vapor Lane (noir + or #FFC72C, @Storea420, coursier partout en AU, min A$100, crypto −15 %).
+> Chaque article/bio repart d'un angle différent, toujours à l'image de Vapor Lane (noir + or #FFC72C, coursier partout en AU, min A$100, crypto −15 %).
 
 ---
 
 ## 1. BIO VAPOR LANE (2 tailles, prêtes à coller)
 
 **Bio courte (profil social / auteur — une phrase)**
-> Alex from Vapor Lane. Australian vape store shipping across Australia with every major brand — IGET, Geek Bar, Alibarbar and more. Fast courier delivery, crypto accepted (−15%), AU$100 minimum order. Telegram @Storea420.
+> Alex from Vapor Lane. Australian vape store shipping across Australia with every major brand — IGET, Geek Bar, Alibarbar and more. Fast courier delivery, crypto accepted (−15%), AU$100 minimum order.
 
 **Bio complète (footnote article / page auteur — 2-3 lignes)**
-> Written by Alex from Vapor Lane, an Australian online vape store where the whole catalogue ships by courier to every postcode across the country (min. order AU$100, crypto pays −15%, chat with us anytime on Telegram @Storea420). Honest reviews, real brands, zero fake stock.
+> Written by Alex from Vapor Lane, an Australian online vape store where the whole catalogue ships by courier to every postcode across the country (min. order AU$100, crypto pays −15%). Honest reviews, real brands, zero fake stock.
 
 ⚠️ Si une plateforme exige d'écrire à la 3ᵉ personne, remplacer « me by » → « by Alex at Vapor Lane ».
 
@@ -98,7 +98,7 @@ That's the list. Buy smart, check the seals, know your puff math, and if a deal 
 
 - [ ] L'article n'est pas un copier-coller d'une page du site (angle différent, nouveau texte).
 - [ ] Les 2-3 liens pointent vers des pages RÉELLES (testées sur `puffstorea420.shop`).
-- [ ] Bio + foot : mêmes coordonnées véridiques (coursier AU, min A$100, crypto −15 %, Telegram @Storea420). Aucun téléphone inventé.
+- [ ] Bio + foot : mêmes coordonnées véridiques (coursier AU, min A$100, crypto −15 %). Aucun téléphone inventé, aucun canal de contact inventé.
 - [ ] Lien Blogger = vrai `<a href>` dans une phrase, jamais une URL brute seule.
 - [ ] Pinterest : le lien porte sur l'épingle (→ fiche produit réelle), pas sur le profil.
 - [ ] Choix des plateformes N2 sans profil vape+casino toxique.

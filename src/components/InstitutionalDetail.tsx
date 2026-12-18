@@ -1,9 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { useMemo } from "react";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, MessageCircle } from "lucide-react";
 import { loadInstitutional } from "@/lib/data";
 import { useQuery } from "@tanstack/react-query";
 import type { InstPage } from "@/lib/types";
+import { openChat } from "@/lib/chat";
 
 /** Rendu d'une page institutionnelle (About/Delivery/Returns/Contact). */
 export function useInstitutionalPage(slug: string) {
@@ -34,15 +35,15 @@ export function InstitutionalDetail({ page }: { page: InstPage }) {
         <p className="text-sm md:text-base text-[#9CA3AF] leading-relaxed">
           {page.intro}
         </p>
-        {page.contact && (
-          <a
-            href={page.contact.telegram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-sm text-[#FFC72C] underline"
+        {page.slug === "contact" && (
+          <button
+            type="button"
+            onClick={openChat}
+            className="inline-flex items-center gap-2 text-sm text-[#FFC72C] font-semibold hover:opacity-80 transition-opacity"
           >
-            Telegram: {page.contact.telegramHandle}
-          </a>
+            <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
+            Start live chat
+          </button>
         )}
       </header>
 

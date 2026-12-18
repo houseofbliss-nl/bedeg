@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Vapor Lane — Premium Vape Catalogue" },
-      { name: "description", content: "Browse our curated catalogue and order via Telegram." },
+      { name: "description", content: "Browse our curated catalogue and order via our live chat." },
     ],
   }),
   component: Home,

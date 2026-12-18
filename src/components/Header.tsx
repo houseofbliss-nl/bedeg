@@ -1,10 +1,10 @@
 import { Link } from "@tanstack/react-router";
-import { Search, ShoppingCart, Send, Menu } from "lucide-react";
+import { Search, ShoppingCart, MessageCircle, Menu } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useMyList } from "@/lib/storage";
 import { Sidebar } from "./Sidebar";
 import { SearchDialog } from "./SearchDialog";
-import { TELEGRAM_HANDLE, buildTelegramUrl, buildTelegramMessage } from "@/lib/telegram";
+import { openChat } from "@/lib/chat";
 import {
   BRAND_SPACES,
   MORE_NAV,
@@ -51,8 +51,6 @@ export function Header() {
     );
     return () => clearInterval(t);
   }, []);
-
-  const telegramHref = buildTelegramUrl(buildTelegramMessage([]), TELEGRAM_HANDLE);
 
   return (
     <>
@@ -119,16 +117,15 @@ export function Header() {
               )}
             </Link>
 
-            {/* Telegram (desktop) */}
-            <a
-              href={telegramHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Telegram"
+            {/* Chat (desktop) */}
+            <button
+              type="button"
+              onClick={openChat}
+              aria-label="Live chat"
               className="hidden md:flex p-2 items-center justify-center text-[#0B0B0F] hover:opacity-70 transition-opacity"
             >
-              <Send className="h-5 w-5" strokeWidth={1.75} />
-            </a>
+              <MessageCircle className="h-5 w-5" strokeWidth={1.75} />
+            </button>
 
             {/* Burger (mobile) */}
             <button
@@ -301,15 +298,14 @@ export function Header() {
               </li>
 
               <li className="menu-item relative">
-                <a
-                  href={telegramHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={openChat}
                   className="menu-link flex items-center gap-1.5 px-4 py-2.5 text-[13px] font-bold uppercase tracking-[0.12em]"
                 >
-                  <Send className="h-4 w-4" strokeWidth={1.75} />
+                  <MessageCircle className="h-4 w-4" strokeWidth={1.75} />
                   Contact
-                </a>
+                </button>
               </li>
             </ul>
           </nav>

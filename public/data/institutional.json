@@ -4,7 +4,7 @@
       "slug": "about",
       "label": "About Us",
       "h1": "About Vapor Lane",
-      "intro": "Vapor Lane is an Australian vape retailer curating the disposables, pods, e-liquids and devices Australian vapers trust — IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more. We keep the catalogue focused and the service honest: fast courier delivery across Australia, transparent pricing and 24/7 support by live chat and Telegram.",
+      "intro": "Vapor Lane is an Australian vape retailer curating the disposables, pods, e-liquids and devices Australian vapers trust — IGET, Alibarbar, Geek Bar, Elf Bar, Lost Mary and more. We keep the catalogue focused and the service honest: fast courier delivery across Australia, transparent pricing and 24/7 support by live chat on the site.",
       "sections": [
         {
           "heading": "Our focus",
@@ -16,7 +16,7 @@
         },
         {
           "heading": "Our promise",
-          "body": "Honest product info, real pricing and support that actually replies. Pay by card, crypto (with 15% off) or PayID. Questions answered 24/7 via live chat on the site or Telegram @Storea420."
+          "body": "Honest product info, real pricing and support that actually replies. Pay by card, crypto (with 15% off) or PayID. Questions answered 24/7 via live chat on the site."
         }
       ]
     },
@@ -38,28 +38,20 @@
       "h1": "Returns & Exchanges",
       "intro": "We want you happy with your order. Here's our returns policy — contact us within 7 days and we'll sort it out.",
       "faq": [
-        { "q": "Can I return a product?", "a": "Unused and unopened products can be returned within 7 days of delivery. Reach out via Telegram @Storea420 and we'll guide you through it." },
+        { "q": "Can I return a product?", "a": "Unused and unopened products can be returned within 7 days of delivery. Reach out via the live chat on the site and we'll guide you through it." },
         { "q": "What if my order arrives damaged or wrong?", "a": "Report any issue within 48 hours of delivery with a photo and we'll make it right — replacement or refund." },
-        { "q": "How do I contact support about a return?", "a": "Message us on Telegram @Storea420 or use the live chat on the site. We reply 24/7." }
+        { "q": "How do I contact support about a return?", "a": "Message us via the live chat on the site. We reply 24/7." }
       ]
     },
     {
       "slug": "contact",
       "label": "Contact",
       "h1": "Contact Vapor Lane",
-      "intro": "Need a hand with an order or a question about a product? We're here 24/7 via live chat on the site or Telegram.",
-      "contact": {
-        "telegram": "https://t.me/Storea420",
-        "telegramHandle": "@Storea420"
-      },
+      "intro": "Need a hand with an order or a question about a product? We're here 24/7 via live chat on the site.",
       "sections": [
         {
           "heading": "Live chat",
           "body": "Use the chat widget on the site — we reply 24/7."
-        },
-        {
-          "heading": "Telegram",
-          "body": "Message us at @Storea420 for the fastest response."
         }
       ]
     }
