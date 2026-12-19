@@ -667,32 +667,41 @@ function chatClientJs(): string {
 }
 
 // Liste TOUTES les conversations (page admin « 💬 Conversations »), y compris les
-// visiteurs qui écrivent SANS avoir passé commande. On lit l'index `chat-index:`
+// visiteurs qui écrivent SANS avoir passé commande. On lit l'index `chat-r:`
 // que le ChatRoom DO écrit au fil de l'eau (voir do-worker/src/index.ts),
-// trié de la plus récente à la plus ancienne. Durable Objects ne s'énumèrent
-// pas globalement → c'est ce KV qui fait office de registre.
+// trié de la plus récente à la plus ancienne (reverseEpoch décroissant).
+// Durable Objects ne s'énumèrent pas globalement → c'est ce KV qui fait office
+// de registre. (chat-index: reste écrit pour les badges/le comptage.)
 async function listConversations(env: any): Promise<any[]> {
-  // ⚠️ KV.list trie par ordre ALPHABÉTIQUE des clés (clientId), pas par récence.
-  // Plafonner le nombre de clés (ex. 240) n'affiche que les vieilles sessions
-  // (préfixes c00…/c1o…), jamais les récentes (cwc0…/vltest…) → on énumère ici
-  // TOUTES les clés, puis on descend les valeurs en parallèle borné.
+  // Le ChatRoom DO écrit à chaque activité une clé `chat-r:<reverseEpoch>:<clientId>`
+  // (TTL 30 j). reverseEpoch = MAX_SAFE - Date.now(), donc KV.list({prefix:"chat-r:"})
+  // trie par ordre byte = récence DÉCROISSANTE : les conversations les plus actives
+  // sortent en premier, sans énumérer les milliers de `chat-index:` (la liste des
+  // 5382 clés + leurs get dépassait la limite de sous-requêtes → erreur 1101).
+  const MAX_THREADS = 120;
   const names: string[] = [];
   let cursor: string | undefined;
-  const MAX_THREADS = 120;
+  let pageCount = 0;
   for (;;) {
-    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 1000 });
+    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-r:", cursor, limit: 200 });
     for (const k of page.keys) names.push(k.name);
-    if (page.list_complete) break;
+    pageCount++;
+    if (page.list_complete || names.length >= MAX_THREADS + 60 || pageCount >= 5) break;
     cursor = page.cursor;
     if (!cursor) break;
   }
-  // GET toutes les valeurs en fenêtre parallèle bornée (~200 en vol). Sans
-  // parallélisme, des milliers de sessions feraient dépasser le timeout CF.
+  // Un même clientId actif a plusieurs clés `chat-r:` (une par touch) → on ne garde
+  // que la première occurrence (la plus récente), puis GET en parallèle borné.
+  const seen = new Set<string>();
   const out: any[] = [];
-  for (let i = 0; i < names.length; i += 200) {
-    const chunk = names.slice(i, i + 200);
+  for (let i = 0; i < names.length; i += 40) {
+    const chunk = names.slice(i, i + 40);
     const rows = await Promise.all(chunk.map((n) => env.VAPORLANE_ORDERS.get(n, "json")));
-    for (const raw of rows) if (raw) out.push(raw);
+    for (const raw of rows) {
+      if (!raw || typeof raw.clientId !== "string" || seen.has(raw.clientId)) continue;
+      seen.add(raw.clientId);
+      out.push(raw);
+    }
   }
   out.sort((a: any, b: any) =>
     String(b.updatedAt ?? "").localeCompare(String(a.updatedAt ?? ""))
