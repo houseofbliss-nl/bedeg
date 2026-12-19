@@ -672,31 +672,31 @@ function chatClientJs(): string {
 // trié de la plus récente à la plus ancienne. Durable Objects ne s'énumèrent
 // pas globalement → c'est ce KV qui fait office de registre.
 async function listConversations(env: any): Promise<any[]> {
+  // ⚠️ KV.list trie par ordre ALPHABÉTIQUE des clés (clientId), pas par récence.
+  // Plafonner le nombre de clés (ex. 240) n'affiche que les vieilles sessions
+  // (préfixes c00…/c1o…), jamais les récentes (cwc0…/vltest…) → on énumère ici
+  // TOUTES les clés, puis on descend les valeurs en parallèle borné.
   const names: string[] = [];
   let cursor: string | undefined;
-  // Borne les CLÉS lues aussi : fetch de 2 897+ valeurs (même en parallèle) ≈15 s →
-  // trop lent. On ne descend que les MAX_THREADS sessions les plus récentes.
   const MAX_THREADS = 120;
   for (;;) {
-    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: Math.min(300, MAX_THREADS) });
+    const page = await env.VAPORLANE_ORDERS.list({ prefix: "chat-index:", cursor, limit: 1000 });
     for (const k of page.keys) names.push(k.name);
-    if (page.list_complete || names.length >= MAX_THREADS * 2) break;
+    if (page.list_complete) break;
     cursor = page.cursor;
     if (!cursor) break;
   }
-  // GET tous les fils en fenêtre parallèle bornée (~20 en vol) — indispensable :
-  // avec des milliers de sessions le `get` séquentiel fait dépasser le timeout CF.
+  // GET toutes les valeurs en fenêtre parallèle bornée (~200 en vol). Sans
+  // parallélisme, des milliers de sessions feraient dépasser le timeout CF.
   const out: any[] = [];
-  for (let i = 0; i < names.length; i += 20) {
-    const chunk = names.slice(i, i + 20);
+  for (let i = 0; i < names.length; i += 200) {
+    const chunk = names.slice(i, i + 200);
     const rows = await Promise.all(chunk.map((n) => env.VAPORLANE_ORDERS.get(n, "json")));
     for (const raw of rows) if (raw) out.push(raw);
   }
   out.sort((a: any, b: any) =>
     String(b.updatedAt ?? "").localeCompare(String(a.updatedAt ?? ""))
   );
-  // CLÉS listées par ordre alphabétique (clientId), pas par récence : on garde la
-  // fenêtre la plus récente lue. Rendre TOUTES les sessions side-server → erreur 1101.
   return out.slice(0, MAX_THREADS);
 }
 
