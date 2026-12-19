@@ -10,7 +10,18 @@
 //   • retour à la boutique après une commande (règle 28/11)
 // Le tout relié au Durable Object ChatRoom + WebSocket (chat maison Vapor Lane).
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Check, CheckCheck, MessageCircle, Paperclip, Send, X } from "lucide-react";
+import {
+  Check,
+  CheckCheck,
+  Bitcoin,
+  Gift,
+  Landmark,
+  MessageCircle,
+  Paperclip,
+  Send,
+  Wallet,
+  X,
+} from "lucide-react";
 import { useNavigate } from "@tanstack/react-router";
 import {
   getClientId,
@@ -37,7 +48,39 @@ type ServerFrame =
   | { type: "message"; message: ChatMsg }
   | { type: "typing"; active: boolean }
   | { type: "read"; upto: number }
-  | { type: "delete"; seq: number };
+  | { type: "delete"; seq: number }
+  // Parcours post-commande : le DO diffuse l'étape active + les réponses possibles
+  // (chips). step:"done" = quiz terminé normalement ; step:"cart" = le client a
+  // demandé à retourner au panier (on navigue).
+  | {
+      type: "survey";
+      step: string;
+      options?: { key: string; label: string; value?: string }[];
+      address?: string;
+    };
+
+// Réponse possible à une étape (miroir des options du DO).
+type SurveyOption = { key: string; label: string; value?: string };
+
+// Icônes des moyens de paiement (Wallet=PayID, Landmark=Bank, Bitcoin=Crypto,
+// Gift=Gift card) — pastille ronde or #FFC72C/#0B0B0F, identité Vapor Lane.
+// La Step B du quiz les réutilise au lieu des emoji (💠🏦🪙🎁) que le DO plaçait
+// dans les labels.
+const METHOD_ICONS: Record<string, { Icon: typeof Wallet; label: string }> = {
+  payid: { Icon: Wallet, label: "PayID" },
+  bank: { Icon: Landmark, label: "Bank Transfer" },
+  crypto: { Icon: Bitcoin, label: "Crypto −15%" },
+  gift: { Icon: Gift, label: "Gift Card" },
+};
+
+// État local du parcours : l'étape active + ses chips + l'adresse connue (pour
+// pré-remplir le formulaire). `since` = timestamp (ms) de début de l'étape.
+type SurveyState = {
+  step: string;
+  options: SurveyOption[];
+  address: string;
+  since: number;
+};
 
 type Status = "idle" | "connecting" | "open" | "reconnecting" | "offline";
 
@@ -79,6 +122,26 @@ export function ChatWidget() {
   );
   // ÉTAPE 6 — vrai/faux pour l'écran d'autorisation (immanquable).
   const [showPushPrompt, setShowPushPrompt] = useState(false);
+
+  // ── Parcours post-commande (quiz A→G) ──
+  const [survey, setSurvey] = useState<SurveyState | null>(null);
+  // Saisie : formulaire adresse (Step D) / téléphone (Step E) ouvert → le chrono
+  // se fige tant que le client n'a pas validé (✕ Cancel / ✓ Confirm).
+  const [addrOpen, setAddrOpen] = useState(false);
+  const [phoneOpen, setPhoneOpen] = useState(false);
+  const [aStreet, setAStreet] = useState("");
+  const [aCity, setACity] = useState("");
+  const [aPostcode, setAPostcode] = useState("");
+  const [addrErr, setAddrErr] = useState<string | null>(null);
+  const [phoneVal, setPhoneVal] = useState("");
+  const [phoneErr, setPhoneErr] = useState<string | null>(null);
+  // Chrono : temps restant (s) pour l'étape en cours ; 0 + non saisi → rappel doux
+  // puis avance-auto. null si aucune étape active.
+  const [stepMs, setStepMs] = useState<number | null>(null);
+  // Le chrono est FIGÉ quand un formulaire (adresse/téléphone) est ouvert.
+  const [surveyPaused, setSurveyPaused] = useState(false);
+  const startedRef = useRef<string | null>(null); // étape pour laquelle le chrono tourne
+  const autoFiredRef = useRef<string | null>(null); // rappel-auto déjà envoyé pour cette étape
 
   const wsRef = useRef<WebSocket | null>(null);
   const shouldConnectRef = useRef(false);
@@ -170,6 +233,32 @@ export function ChatWidget() {
           setReadUpto((u) => Math.max(u, d.upto));
         } else if (d.type === "delete") {
           setMessages((m) => m.filter((x) => x.seq !== d.seq));
+        } else if (d.type === "survey") {
+          // Parcours post-commande : nouvelle étape (chips) / fin de quiz / retour panier.
+          if (d.step === "done") {
+            setSurvey(null);
+          } else if (d.step === "cart") {
+            // Le client a demandé à revenir au panier (Step C « I need a change »).
+            // On ferme le chat et on le ramène au panier en navigation client-side.
+            setSurvey(null);
+            setOpen(false);
+            shouldConnectRef.current = false;
+            try {
+              wsRef.current?.close();
+            } catch {
+              /* ignoré */
+            }
+            wsRef.current = null;
+            justPlacedRef.current = false;
+            navigate({ to: "/my-list" });
+          } else {
+            setSurvey({
+              step: d.step,
+              options: d.options || [],
+              address: d.address || "",
+              since: Date.now(),
+            });
+          }
         } else if (d.type === "history") {
           const msgs = d.messages || [];
           setMessages(msgs);
@@ -184,13 +273,15 @@ export function ChatWidget() {
           // on offre le push si l'historique contient le « please wait » de l'admin
           // et AUCUN vrai message tapé par le client.
           if (!pushPromptShownRef.current && justPlacedRef.current) {
-            const hasWait = msgs.some(
-              (mm) => mm.from === "admin" && /\bhas been received\b/.test(mm.text || ""),
+            const hasStepA = msgs.some(
+              (mm) =>
+                mm.from === "system" && /✅ Order placed/.test(mm.text || ""),
             );
             const typedByClient = msgs.some(
-              (mm) => mm.from === "client" && !/\bhas been placed\b/.test(mm.text || ""),
+              (mm) =>
+                mm.from === "client" && !/\bhas been placed\b/.test(mm.text || ""),
             );
-            if (hasWait && !typedByClient) offerPushAfterClientMsgRef.current();
+            if (hasStepA && !typedByClient) offerPushAfterClientMsgRef.current();
           }
         } else if (d.type === "message" && d.message) {
           const m = d.message;
@@ -204,16 +295,18 @@ export function ChatWidget() {
               clearTimeout(typingClearRef.current);
               typingClearRef.current = null;
             }
-            // ÉTAPE 6 — cas commande SANS écrire : le popup apparaît après le message
-            // auto « please wait for details » (from:admin, « has been received »),
-            // et uniquement si le client n'a pas tapé de message avant.
-            if (
-              !clientTypedRef.current &&
-              m.kind === "text" &&
-              /\bhas been received\b/.test(m.text || "")
-            ) {
-              offerPushAfterClientMsgRef.current();
-            }
+            // ÉTAPE 6 — (RASSURANCE ADMIN SUPPRIMÉE 12/12 : l'ancien « has been
+            // received » n'existe plus — Step A gère la rassurance). Le popup push
+            // est offert sur le message SYSTÈME de Step A juste après la commande.
+          }
+          // ÉTAPE 6 — cas commande SANS écrire : le popup apparaît après la
+          // rassurance auto de Step A (from:"system", « ✅ Order placed — »).
+          if (
+            m.from === "system" &&
+            m.kind === "text" &&
+            /✅ Order placed/.test(m.text || "")
+          ) {
+            offerPushAfterClientMsgRef.current();
           }
           // ÉTAPE 6 — message RÉEL tapé par le client (écho) → on offre le popup après
           // son 1er message. Le message auto « Order … has been placed » (client sans
@@ -520,6 +613,164 @@ export function ChatWidget() {
     setStagedImages((s) => s.filter((_, idx) => idx !== i));
   };
 
+  // ── Parcours post-commande : réponses + chrono + formulaires ──
+
+  // Envoie la réponse du client à l'étape active au DO ({kind:"step"}).
+  const sendStep = (pick: string, value?: string) => {
+    const st = survey;
+    const ws = wsRef.current;
+    if (!st || !ws || ws.readyState !== 1) return;
+    try {
+      ws.send(JSON.stringify({ kind: "step", step: st.step, pick, value }));
+    } catch {
+      /* ignoré */
+    }
+  };
+
+  // Clic sur une chip d'étape. Pour Step D « Change address » / Step E « Add my
+  // number », on ouvre le formulaire (et on fige le chrono) au lieu d'envoyer :
+  // la réponse part seulement à la validation.
+  const onAnswer = (opt: SurveyOption) => {
+    const st = survey;
+    if (!st) return;
+    if (st.step === "D" && opt.key === "change" && opt.value === "form") {
+      setSurveyPaused(true);
+      setAddrOpen(true);
+      return;
+    }
+    if (st.step === "E" && opt.key === "phone" && opt.value === "type") {
+      setSurveyPaused(true);
+      setPhoneOpen(true);
+      return;
+    }
+    // ⚠️ On transmet opt.value : le DO au Step B exige `pick==="method" && value`
+    // (sinon le clic n'entre dans aucune branche → bouton « figé », rien n'avance).
+    sendStep(opt.key, opt.value);
+  };
+
+  // Découpe "21 Marina Drive, Ascot WA" en street / city / postcode pour pré-remplir
+  // le formulaire d'adresse du Step D.
+  const splitAddr = (addr: string) => {
+    const parts = addr.split(",").map((s) => s.trim());
+    let street = parts[0] || "";
+    let city = "";
+    let postcode = "";
+    if (parts.length >= 2) {
+      const seg = parts.slice(1).join(" ").trim().split(/\s+/);
+      if (seg.length && /^\d{4}$/.test(seg[seg.length - 1])) postcode = seg.pop()!;
+      city = seg.join(" ") || "";
+    }
+    return { street, city, postcode };
+  };
+
+  const confirmAddr = () => {
+    const street = aStreet.trim();
+    const city = aCity.trim();
+    const postcode = aPostcode.trim();
+    // Validation « raisonnable » — DANS le chat uniquement (le site reste inchangé).
+    if (street.length < 5 || !/\d/.test(street)) {
+      setAddrErr("Please check: street name with a number (e.g. 21 Marina Dr)");
+      return;
+    }
+    if (city.replace(/[^A-Za-z]/g, "").length < 2) {
+      setAddrErr("Please check the city / suburb");
+      return;
+    }
+    if (postcode && !/^\d{4}$/.test(postcode)) {
+      setAddrErr("Postcode (optional) must be 4 digits");
+      return;
+    }
+    const formatted = postcode ? `${street}, ${city} ${postcode}` : `${street}, ${city}`;
+    setAddrErr(null);
+    setSurveyPaused(false);
+    setAddrOpen(false);
+    sendStep("change", formatted); // nouvelle adresse → récap + notif TG
+  };
+  const cancelAddr = () => {
+    setSurveyPaused(false);
+    setAddrOpen(false);
+    setAddrErr(null);
+  };
+
+  const confirmPhone = () => {
+    const p = phoneVal.trim();
+    const digits = p.replace(/\D/g, "");
+    if (digits.length < 8 || digits.length > 12) {
+      setPhoneErr("Please enter a valid phone number (e.g. 04XX XXX XXX)");
+      return;
+    }
+    setPhoneErr(null);
+    setSurveyPaused(false);
+    setPhoneOpen(false);
+    sendStep("phone", p);
+  };
+  const cancelPhone = () => {
+    setSurveyPaused(false);
+    setPhoneOpen(false);
+    setPhoneErr(null);
+  };
+
+  // Rappel doux : après 60 s sans réponse, on avance avec un défaut (l'étape ne
+  // bloque jamais, conformément au cahier des charges). Le DO ignore toute réponse
+  // périmée, donc un double envoi est sans risque.
+  const autoAdvance = (step: string) => {
+    if (step === "B") sendStep("none");
+    else if (step === "C") sendStep("confirm");
+    else if (step === "D") sendStep("confirm");
+    else if (step === "E") sendStep("skip");
+  };
+
+  // Chrono de chaque étape : 60 s, progrès affiché en barre. Figé quand un
+  // formulaire est ouvert. À 0 → rappel doux puis avance-auto une seule fois.
+  useEffect(() => {
+    if (!survey) {
+      setStepMs(null);
+      startedRef.current = null;
+      autoFiredRef.current = null;
+      setSurveyPaused(false);
+      return;
+    }
+    if (startedRef.current !== survey.step) {
+      startedRef.current = survey.step;
+      autoFiredRef.current = null;
+      setSurveyPaused(false);
+      setAddrOpen(false);
+      setPhoneOpen(false);
+      setAddrErr(null);
+      setPhoneErr(null);
+      if (survey.step === "D") {
+        const { street, city, postcode } = splitAddr(survey.address);
+        setAStreet(street);
+        setACity(city);
+        setAPostcode(postcode);
+      }
+      setStepMs(60000);
+      return;
+    }
+    if (surveyPaused) return; // formulaire ouvert → chrono figé
+    if (stepMs === null) return;
+    if (stepMs <= 0) {
+      if (autoFiredRef.current !== survey.step) {
+        autoFiredRef.current = survey.step; // une seule fois par étape
+        autoAdvance(survey.step);
+      }
+      return;
+    }
+    const t = setTimeout(() => setStepMs((s) => (s === null ? null : s - 1000)), 1000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [survey, stepMs, surveyPaused]);
+
+  // Remise à zéro du chrono si l'utilisateur ferme le chat.
+  useEffect(() => {
+    if (!open) {
+      setSurvey(null);
+      setAddrOpen(false);
+      setPhoneOpen(false);
+      setSurveyPaused(false);
+    }
+  }, [open]);
+
   const isOpen = open;
 
   return (
@@ -713,6 +964,150 @@ export function ChatWidget() {
               </div>
             )}
           </div>
+
+          {/* ── Parcours post-commande : étape active (chips) / formulaires ── */}
+          {survey && addrOpen && (
+            <div className="border-t border-[#26262E] bg-[#0B0B0F] px-3 py-2.5">
+              <p className="mb-2 text-[11px] text-[#9CA3AF]">
+                ⏸ Countdown paused — take your time. Update your delivery address:
+              </p>
+              <div className="space-y-2">
+                <input
+                  value={aStreet}
+                  onChange={(e) => setAStreet(e.target.value)}
+                  placeholder="Street &amp; number"
+                  className={`w-full rounded-lg border bg-[#14141A] px-2.5 py-1.5 text-[13px] text-[#F4F4F5] placeholder:text-[#71717A] focus:outline-none focus:border-[#FFC72C] ${
+                    addrErr ? "border-[#F87171]" : "border-[#2A2A33]"
+                  }`}
+                />
+                <div className="grid grid-cols-2 gap-2">
+                  <input
+                    value={aCity}
+                    onChange={(e) => setACity(e.target.value)}
+                    placeholder="City / suburb"
+                    className="w-full rounded-lg border border-[#2A2A33] bg-[#14141A] px-2.5 py-1.5 text-[13px] text-[#F4F4F5] placeholder:text-[#71717A] focus:outline-none focus:border-[#FFC72C]"
+                  />
+                  <input
+                    value={aPostcode}
+                    onChange={(e) => setAPostcode(e.target.value)}
+                    placeholder="Postcode (optional)"
+                    className="w-full rounded-lg border border-[#2A2A33] bg-[#14141A] px-2.5 py-1.5 text-[13px] text-[#F4F4F5] placeholder:text-[#71717A] focus:outline-none focus:border-[#FFC72C]"
+                  />
+                </div>
+                {addrErr && (
+                  <p className="text-[11.5px] text-[#F87171]">{addrErr}</p>
+                )}
+                <div className="flex gap-2">
+                  <button
+                    type="button"
+                    onClick={cancelAddr}
+                    className="flex-1 rounded-lg border border-[#2A2A33] bg-[#14141A] px-3 py-2 text-[13px] text-[#9CA3AF] hover:bg-[#1C1C24]"
+                  >
+                    ✕ Cancel
+                  </button>
+                  <button
+                    type="button"
+                    onClick={confirmAddr}
+                    className="flex-1 rounded-lg bg-[#FFC72C] px-3 py-2 text-[13px] font-semibold text-[#0B0B0F] hover:bg-[#E6B324]"
+                  >
+                    ✓ Confirm
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {survey && phoneOpen && (
+            <div className="border-t border-[#26262E] bg-[#0B0B0F] px-3 py-2.5">
+              <p className="mb-2 text-[11px] text-[#9CA3AF]">
+                ⏸ Countdown paused — take your time. Your phone number (in case the courier needs you):
+              </p>
+              <input
+                value={phoneVal}
+                onChange={(e) => setPhoneVal(e.target.value)}
+                onKeyDown={(e) => e.key === "Enter" && confirmPhone()}
+                placeholder="04XX XXX XXX"
+                inputMode="tel"
+                className={`w-full rounded-lg border bg-[#14141A] px-2.5 py-1.5 text-[13px] text-[#F4F4F5] placeholder:text-[#71717A] focus:outline-none focus:border-[#FFC72C] ${
+                  phoneErr ? "border-[#F87171]" : "border-[#2A2A33]"
+                }`}
+              />
+              {phoneErr && <p className="mt-1 text-[11.5px] text-[#F87171]">{phoneErr}</p>}
+              <div className="mt-2 flex gap-2">
+                <button
+                  type="button"
+                  onClick={cancelPhone}
+                  className="flex-1 rounded-lg border border-[#2A2A33] bg-[#14141A] px-3 py-2 text-[13px] text-[#9CA3AF] hover:bg-[#1C1C24]"
+                >
+                  ✕ Cancel
+                </button>
+                <button
+                  type="button"
+                  onClick={confirmPhone}
+                  className="flex-1 rounded-lg bg-[#FFC72C] px-3 py-2 text-[13px] font-semibold text-[#0B0B0F] hover:bg-[#E6B324]"
+                >
+                  ✓ Confirm
+                </button>
+              </div>
+            </div>
+          )}
+
+          {survey && !addrOpen && !phoneOpen && (
+            <div className="border-t border-[#26262E] bg-[#0B0B0F] px-3 py-2.5">
+              <div className="mb-2 flex items-center gap-2">
+                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#1C1C24]">
+                  <div
+                    className="h-full rounded-full bg-[#FFC72C] transition-all duration-1000 ease-linear"
+                    style={{
+                      width: `${
+                        surveyPaused ? 100 : Math.max(0, ((stepMs ?? 0) / 60000) * 100)
+                      }%`,
+                    }}
+                  />
+                </div>
+                {stepMs != null && stepMs <= 30000 && !surveyPaused ? (
+                  <span className="whitespace-nowrap text-[10.5px] text-[#9CA3AF]">
+                    Still here — tap an option when you&apos;re ready
+                  </span>
+                ) : (
+                  <span className="whitespace-nowrap text-[10.5px] text-[#F5B91F]">
+                    {surveyPaused ? "⏸ Paused" : `${Math.ceil((stepMs ?? 0) / 1000)}s`}
+                  </span>
+                )}
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                {survey.options.map((opt, i) => {
+                  // Step B = choix de méthode → on affiche l'icône en pastille ronde,
+                  // façon paiement Vapor Lane (or/noir), au lieu des emoji du DO.
+                  const method = survey.step === "B" ? METHOD_ICONS[opt.value || ""] : null;
+                  const isMethod = Boolean(method);
+                  return (
+                    <button
+                      key={i}
+                      type="button"
+                      onClick={() => onAnswer(opt)}
+                      className={`rounded-lg border px-3 py-2.5 text-center text-[13px] font-medium transition-colors ${
+                        survey.options.length > 2
+                          ? "border-[#2A2A33] bg-[#1C1C24] text-[#F4F4F5] hover:border-[#FFC72C] hover:bg-[#26262E]"
+                          : "border-[#FFC72C]/30 bg-[#FFC72C]/10 text-[#FFC72C] hover:bg-[#FFC72C]/20"
+                      } ${isMethod ? "flex items-center justify-center gap-2 py-2.5" : ""}`}
+                    >
+                      {method ? (
+                        <>
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFC72C] text-[#0B0B0F]">
+                            <method.Icon className="h-4 w-4" />
+                          </span>
+                          <span className="text-left">{method.label}</span>
+                        </>
+                      ) : (
+                        opt.label
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
 
           {/* Input */}
           <div className="p-3 border-t border-[#26262E]">

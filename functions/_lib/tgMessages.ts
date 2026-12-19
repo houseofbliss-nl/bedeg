@@ -104,18 +104,85 @@ export function tgPaymentInstructions(o: Order, pay: PaymentOptions): string {
  * Emojis, séparateurs, en-têtes de bloc conservés → l'aperçu admin ressemble au
  * preview/Telegram, et le client reçoit un message propre et lisible.
  */
-export function chatPaymentInstructions(o: Order, pay: PaymentOptions): string {
+// Libellés courts des moyens de paiement — affichés par l'admin (op-[slug]) pour
+// le badge « 🎯 Client chose » et par le ② sur-mesure (intro annoncée seule).
+export const METHOD_LABELS: Record<string, string> = {
+  payid: "💠 PayID",
+  bank: "🏦 Bank transfer",
+  crypto: "🪙 Crypto −15%",
+  gift: "🎁 Gift card",
+};
+
+// Bloc plain d'UNE méthode remplie (réutilisé par ② sur-mesure ET toutes-méthodes).
+// `gift` n'a pas de coordonnées à afficher : le client envoie simplement son code.
+function chatPayBlock(pay: PaymentOptions, totalAud: number, key: string): string[] | null {
+  if (key === "gift") {
+    return [`🎁 GIFT CARD`, `Reply with your gift card code to apply it to your order.`];
+  }
+  if (key === "payid" && pay.payid && (pay.payid.name || pay.payid.payid)) {
+    const l: string[] = [`① PAYID`];
+    if (pay.payid.name) l.push(`Name: ${pay.payid.name}`);
+    if (pay.payid.payid) l.push(`PayID: ${pay.payid.payid}`);
+    l.push(`Osko payments`, `Description: Osko · Reference: OSKO`);
+    return l;
+  }
+  if (key === "bank" && pay.bank && (pay.bank.bsb || pay.bank.account || pay.bank.name)) {
+    const l: string[] = [`② BANK TRANSFER`];
+    if (pay.bank.bsb) l.push(`BSB: ${pay.bank.bsb}`);
+    if (pay.bank.account) l.push(`Account: ${pay.bank.account}`);
+    if (pay.bank.name) l.push(`Account name: ${pay.bank.name}`);
+    l.push(`Osko payments`, `Description: Osko · Reference: OSKO`);
+    return l;
+  }
+  if (key === "crypto" && (pay.btc || pay.usdt)) {
+    const disc = Math.ceil(totalAud * 0.85);
+    const l: string[] = [
+      `③ CRYPTO — SAVE 15% 🪙`,
+      `Pay ${fmtAud(disc)} instead of ${fmtAud(totalAud)} — you save ${fmtAud(totalAud - disc)}.`,
+    ];
+    if (pay.btc && (pay.btc.address || pay.btc.network)) {
+      l.push(`Bitcoin (BTC)`);
+      if (pay.btc.address) l.push(`  Address: ${pay.btc.address}`);
+      if (pay.btc.network) l.push(`  Network: ${pay.btc.network}`);
+    }
+    if (pay.usdt && (pay.usdt.address || pay.usdt.network)) {
+      l.push(`USDT (TRC-20)`);
+      if (pay.usdt.address) l.push(`  Address: ${pay.usdt.address}`);
+      if (pay.usdt.network) l.push(`  Network: ${pay.usdt.network}`);
+    }
+    l.push(`⚠️ Crypto payments are handled in two separate networks. Send on the correct network only — funds sent on the wrong network can be lost.`);
+    return l;
+  }
+  return null;
+}
+
+// Chronologie complète (status, order, adresse, 30 min, screenshot, footer) en
+// n'exposant qu'UNE méthode (② sur-mesure) ou toutes. `onlyKey` = la méthode
+// choisie par le client pendant le quiz post-commande (payid|bank|crypto|gift).
+function buildChatInstructions(o: Order, pay: PaymentOptions, onlyKey?: string): string {
   const CDIV = "─────────────────────────────";
   const name = o.customerName ? " " + o.customerName.split(" ")[0] : "";
-
-  // Chaque bloc est construit seul, puis on les relie tous par un séparateur.
+  const total = o.totalAud;
   const blocks: string[][] = [];
 
-  // 1. Intro
-  blocks.push([
-    `💳 Pay for your order ${o.id}`,
-    `Hi${name} — your order is reserved. Send ${fmtAud(o.totalAud)} with any of the options below — whichever suits you best.`,
-  ]);
+  // Si la méthode choisie n'est PAS renseignée chez l'admin → repli sur TOUTES
+  // (option B) : on ne doit pas annoncer « Send with X » si X est vide.
+  if (onlyKey && !chatPayBlock(pay, total, onlyKey)) onlyKey = undefined;
+  const soloAmount = onlyKey === "crypto" ? Math.ceil(total * 0.85) : total;
+
+  // 1. Intro — si seule méthode, on l'annonce, SANS « whichever suits you best ».
+  if (onlyKey) {
+    const label = METHOD_LABELS[onlyKey] ?? onlyKey;
+    blocks.push([
+      `💳 Pay for your order ${o.id}`,
+      `Hi${name} — your order is reserved. Send ${fmtAud(soloAmount)} with ${label} to confirm.`,
+    ]);
+  } else {
+    blocks.push([
+      `💳 Pay for your order ${o.id}`,
+      `Hi${name} — your order is reserved. Send ${fmtAud(total)} with any of the options below — whichever suits you best.`,
+    ]);
+  }
 
   // 1b. Statut — bloc à part
   blocks.push([`Status: payment pending`]);
@@ -124,8 +191,12 @@ export function chatPaymentInstructions(o: Order, pay: PaymentOptions): string {
   blocks.push([
     `📦 ORDER`,
     o.items.map((it) => `${it.name} ×${it.quantity} — ${fmtAud(it.priceAud * it.quantity)}`).join("\n"),
-    `TOTAL: ${fmtAud(o.totalAud)}`,
+    `TOTAL: ${fmtAud(total)}`,
   ]);
+
+  // 2b. ADRESSE DE LIVRAISON — reflète l'adresse éditée au quiz (FIX 12/12).
+  const deliveryAddr = String(o.deliveryAddress || "").trim();
+  if (deliveryAddr) blocks.push([`📍 DELIVERY`, deliveryAddr]);
 
   // 3. 30 min
   blocks.push([
@@ -141,45 +212,36 @@ export function chatPaymentInstructions(o: Order, pay: PaymentOptions): string {
     `Reply to this message with a screenshot of the payment and the name of the account it came from. We match it to your order and dispatch immediately.`,
   ]);
 
-  // 5. Méthodes de paiement — CHAQUE méthode est un bloc séparé.
-  if (pay.payid && (pay.payid.name || pay.payid.payid)) {
-    const l: string[] = [`① PAYID`];
-    if (pay.payid.name) l.push(`Name: ${pay.payid.name}`);
-    if (pay.payid.payid) l.push(`PayID: ${pay.payid.payid}`);
-    l.push(`Osko payments`);
-    l.push(`Description: Osko · Reference: OSKO`);
-    blocks.push(l);
-  }
-  if (pay.bank && (pay.bank.bsb || pay.bank.account || pay.bank.name)) {
-    const l: string[] = [`② BANK TRANSFER`];
-    if (pay.bank.bsb) l.push(`BSB: ${pay.bank.bsb}`);
-    if (pay.bank.account) l.push(`Account: ${pay.bank.account}`);
-    if (pay.bank.name) l.push(`Account name: ${pay.bank.name}`);
-    l.push(`Osko payments`);
-    l.push(`Description: Osko · Reference: OSKO`);
-    blocks.push(l);
-  }
-  if (pay.btc || pay.usdt) {
-    const disc = Math.ceil(o.totalAud * 0.85);
-    const l: string[] = [`③ CRYPTO — SAVE 15% 🪙`, `Pay ${fmtAud(disc)} instead of ${fmtAud(o.totalAud)} — you save ${fmtAud(o.totalAud - disc)}.`];
-    if (pay.btc && (pay.btc.address || pay.btc.network)) {
-      l.push(`Bitcoin (BTC)`);
-      if (pay.btc.address) l.push(`  Address: ${pay.btc.address}`);
-      if (pay.btc.network) l.push(`  Network: ${pay.btc.network}`);
+  // 5. Méthodes de paiement — UNE (sur-mesure) ou TOUTES (repli / option B).
+  if (onlyKey) {
+    const one = chatPayBlock(pay, total, onlyKey);
+    if (one) blocks.push(one);
+  } else {
+    for (const k of [`payid`, `bank`, `crypto`, `gift`]) {
+      const b = chatPayBlock(pay, total, k);
+      if (b) blocks.push(b);
     }
-    if (pay.usdt && (pay.usdt.address || pay.usdt.network)) {
-      l.push(`USDT (TRC-20)`);
-      if (pay.usdt.address) l.push(`  Address: ${pay.usdt.address}`);
-      if (pay.usdt.network) l.push(`  Network: ${pay.usdt.network}`);
-    }
-    l.push(`⚠️ Crypto payments are handled in two separate networks. Send on the correct network only — funds sent on the wrong network can be lost.`);
-    blocks.push(l);
   }
 
   // 6. Footer
   blocks.push([`Questions? Reply to this message — a real person at Vapor Lane will get back to you.`]);
 
   return blocks.map((b) => b.join("\n")).join(`\n${CDIV}\n`);
+}
+
+export function chatPaymentInstructions(o: Order, pay: PaymentOptions): string {
+  return buildChatInstructions(o, pay);
+}
+
+/**
+ * ② SUR-MESURE (chat, plain) : `onlyKey` = la méthode choisie par le client
+ * pendant le quiz post-commande. Chronologie COMPLÈTE conservée (status, order,
+ * adresse, 30 min, screenshot, footer). Si onlyKey défini → UNE seule méthode,
+ * sans « choose between ». Sinon → toutes. Si la méthode choisie n'est pas
+ * remplie par l'admin → repli sur toutes (option B).
+ */
+export function chatPaymentInstructionsSelective(o: Order, pay: PaymentOptions, onlyKey?: string): string {
+  return buildChatInstructions(o, pay, onlyKey);
 }
 
 /** ③ Félicitations + lien de suivi — jamais de $300. */
